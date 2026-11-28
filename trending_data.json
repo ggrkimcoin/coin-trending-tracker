@@ -1043997,5 +1043997,112 @@
       "price_btc": 0.0011890073342883762,
       "timestamp": "2026-11-28 13:56"
     }
+  ],
+  "2026-11-28 21:37": [
+    {
+      "rank": 1,
+      "name": "World Liberty Financial",
+      "symbol": "WLFI",
+      "price_btc": 2.868686242002173e-07,
+      "timestamp": "2026-11-28 21:37"
+    },
+    {
+      "rank": 2,
+      "name": "Variational X",
+      "symbol": "VAR",
+      "price_btc": 2.141592930133667e-07,
+      "timestamp": "2026-11-28 21:37"
+    },
+    {
+      "rank": 3,
+      "name": "Zylo Ecosystem",
+      "symbol": "ZYLO",
+      "price_btc": 4.144847264442207e-07,
+      "timestamp": "2026-11-28 21:37"
+    },
+    {
+      "rank": 4,
+      "name": "USD1",
+      "symbol": "USD1",
+      "price_btc": 1.6841037818856462e-05,
+      "timestamp": "2026-11-28 21:37"
+    },
+    {
+      "rank": 5,
+      "name": "PumpChan",
+      "symbol": "PUMPCHAN",
+      "price_btc": 1.9847617391177679e-07,
+      "timestamp": "2026-11-28 21:37"
+    },
+    {
+      "rank": 6,
+      "name": "Pudgy Penguins",
+      "symbol": "PENGU",
+      "price_btc": 7.174098448084118e-08,
+      "timestamp": "2026-11-28 21:37"
+    },
+    {
+      "rank": 7,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 0.998565613660714,
+      "timestamp": "2026-11-28 21:37"
+    },
+    {
+      "rank": 8,
+      "name": "Pearl",
+      "symbol": "PEARL",
+      "price_btc": 2.9490087561440693e-05,
+      "timestamp": "2026-11-28 21:37"
+    },
+    {
+      "rank": 9,
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "price_btc": 0.0004422489856868202,
+      "timestamp": "2026-11-28 21:37"
+    },
+    {
+      "rank": 10,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "price_btc": 0.012017478174105737,
+      "timestamp": "2026-11-28 21:37"
+    },
+    {
+      "rank": 11,
+      "name": "Pons",
+      "symbol": "PONS",
+      "price_btc": 1.739176237415349e-06,
+      "timestamp": "2026-11-28 21:37"
+    },
+    {
+      "rank": 12,
+      "name": "Stellar",
+      "symbol": "XLM",
+      "price_btc": 2.074410983111127e-06,
+      "timestamp": "2026-11-28 21:37"
+    },
+    {
+      "rank": 13,
+      "name": "Chainlink",
+      "symbol": "LINK",
+      "price_btc": 0.00015210689009728773,
+      "timestamp": "2026-11-28 21:37"
+    },
+    {
+      "rank": 14,
+      "name": "Artificial Superintelligence Alliance",
+      "symbol": "FET",
+      "price_btc": 2.064139203158554e-06,
+      "timestamp": "2026-11-28 21:37"
+    },
+    {
+      "rank": 15,
+      "name": "Pump.fun",
+      "symbol": "PUMP",
+      "price_btc": 4.240069718757093e-08,
+      "timestamp": "2026-11-28 21:37"
+    }
   ]
 }
