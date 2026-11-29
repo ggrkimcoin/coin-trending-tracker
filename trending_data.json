@@ -1044104,5 +1044104,112 @@
       "price_btc": 4.240069718757093e-08,
       "timestamp": "2026-11-28 21:37"
     }
+  ],
+  "2026-11-29 02:52": [
+    {
+      "rank": 1,
+      "name": "World Liberty Financial",
+      "symbol": "WLFI",
+      "price_btc": 2.8518480607928253e-07,
+      "timestamp": "2026-11-29 02:52"
+    },
+    {
+      "rank": 2,
+      "name": "USD1",
+      "symbol": "USD1",
+      "price_btc": 1.6858485379533167e-05,
+      "timestamp": "2026-11-29 02:52"
+    },
+    {
+      "rank": 3,
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "price_btc": 0.00043343784470858726,
+      "timestamp": "2026-11-29 02:52"
+    },
+    {
+      "rank": 4,
+      "name": "Zylo Ecosystem",
+      "symbol": "ZYLO",
+      "price_btc": 4.151951295061718e-07,
+      "timestamp": "2026-11-29 02:52"
+    },
+    {
+      "rank": 5,
+      "name": "NEAR Protocol",
+      "symbol": "NEAR",
+      "price_btc": 4.9663997828781924e-05,
+      "timestamp": "2026-11-29 02:52"
+    },
+    {
+      "rank": 6,
+      "name": "Hedera",
+      "symbol": "HBAR",
+      "price_btc": 8.764132332295241e-07,
+      "timestamp": "2026-11-29 02:52"
+    },
+    {
+      "rank": 7,
+      "name": "Beldex",
+      "symbol": "BDX",
+      "price_btc": 9.737293954631545e-07,
+      "timestamp": "2026-11-29 02:52"
+    },
+    {
+      "rank": 8,
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "price_btc": 0.0010561760745665424,
+      "timestamp": "2026-11-29 02:52"
+    },
+    {
+      "rank": 9,
+      "name": "Sui",
+      "symbol": "SUI",
+      "price_btc": 1.1011714689396226e-05,
+      "timestamp": "2026-11-29 02:52"
+    },
+    {
+      "rank": 10,
+      "name": "Pudgy Penguins",
+      "symbol": "PENGU",
+      "price_btc": 7.189915034354661e-08,
+      "timestamp": "2026-11-29 02:52"
+    },
+    {
+      "rank": 11,
+      "name": "Optimism",
+      "symbol": "OP",
+      "price_btc": 1.1209231019368798e-06,
+      "timestamp": "2026-11-29 02:52"
+    },
+    {
+      "rank": 12,
+      "name": "Render",
+      "symbol": "RENDER",
+      "price_btc": 2.2126146373137167e-05,
+      "timestamp": "2026-11-29 02:52"
+    },
+    {
+      "rank": 13,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 1.0007410837716546,
+      "timestamp": "2026-11-29 02:52"
+    },
+    {
+      "rank": 14,
+      "name": "Aave",
+      "symbol": "AAVE",
+      "price_btc": 0.0015481935799518962,
+      "timestamp": "2026-11-29 02:52"
+    },
+    {
+      "rank": 15,
+      "name": "Pearl",
+      "symbol": "PEARL",
+      "price_btc": 2.874784121343822e-05,
+      "timestamp": "2026-11-29 02:52"
+    }
   ]
 }
