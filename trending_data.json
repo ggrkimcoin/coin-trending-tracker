@@ -1044211,5 +1044211,112 @@
       "price_btc": 2.874784121343822e-05,
       "timestamp": "2026-11-29 02:52"
     }
+  ],
+  "2026-11-29 11:37": [
+    {
+      "rank": 1,
+      "name": "World Liberty Financial",
+      "symbol": "WLFI",
+      "price_btc": 2.842745402362654e-07,
+      "timestamp": "2026-11-29 11:37"
+    },
+    {
+      "rank": 2,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 1.0016894135203762,
+      "timestamp": "2026-11-29 11:37"
+    },
+    {
+      "rank": 3,
+      "name": "Zylo Ecosystem",
+      "symbol": "ZYLO",
+      "price_btc": 4.203202331926887e-07,
+      "timestamp": "2026-11-29 11:37"
+    },
+    {
+      "rank": 4,
+      "name": "Pudgy Penguins",
+      "symbol": "PENGU",
+      "price_btc": 7.08460576669606e-08,
+      "timestamp": "2026-11-29 11:37"
+    },
+    {
+      "rank": 5,
+      "name": "Sui",
+      "symbol": "SUI",
+      "price_btc": 1.0934485116280575e-05,
+      "timestamp": "2026-11-29 11:37"
+    },
+    {
+      "rank": 6,
+      "name": "Official Trump",
+      "symbol": "TRUMP",
+      "price_btc": 1.2271308515916744e-05,
+      "timestamp": "2026-11-29 11:37"
+    },
+    {
+      "rank": 7,
+      "name": "Bittensor",
+      "symbol": "TAO",
+      "price_btc": 0.00302736027358732,
+      "timestamp": "2026-11-29 11:37"
+    },
+    {
+      "rank": 8,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.0011912632425034393,
+      "timestamp": "2026-11-29 11:37"
+    },
+    {
+      "rank": 9,
+      "name": "Monad",
+      "symbol": "MON",
+      "price_btc": 1.6061829769868027e-07,
+      "timestamp": "2026-11-29 11:37"
+    },
+    {
+      "rank": 10,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "price_btc": 0.027695973901349435,
+      "timestamp": "2026-11-29 11:37"
+    },
+    {
+      "rank": 11,
+      "name": "Ondo",
+      "symbol": "ONDO",
+      "price_btc": 4.622255189755295e-06,
+      "timestamp": "2026-11-29 11:37"
+    },
+    {
+      "rank": 12,
+      "name": "Artificial Superintelligence Alliance",
+      "symbol": "FET",
+      "price_btc": 2.011727239470611e-06,
+      "timestamp": "2026-11-29 11:37"
+    },
+    {
+      "rank": 13,
+      "name": "LayerZero",
+      "symbol": "ZRO",
+      "price_btc": 1.772629668305674e-05,
+      "timestamp": "2026-11-29 11:37"
+    },
+    {
+      "rank": 14,
+      "name": "XRP",
+      "symbol": "XRP",
+      "price_btc": 1.5681205715542597e-05,
+      "timestamp": "2026-11-29 11:37"
+    },
+    {
+      "rank": 15,
+      "name": "Pearl",
+      "symbol": "PEARL",
+      "price_btc": 2.7875429674945516e-05,
+      "timestamp": "2026-11-29 11:37"
+    }
   ]
 }
