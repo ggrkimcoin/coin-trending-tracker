@@ -1044425,5 +1044425,112 @@
       "price_btc": 0.02760752616076651,
       "timestamp": "2026-11-29 20:02"
     }
+  ],
+  "2026-11-30 02:29": [
+    {
+      "rank": 1,
+      "name": "World Liberty Financial",
+      "symbol": "WLFI",
+      "price_btc": 2.249244695474484e-07,
+      "timestamp": "2026-11-30 02:29"
+    },
+    {
+      "rank": 2,
+      "name": "EVAA Protocol",
+      "symbol": "EVAA",
+      "price_btc": 0.00018396659642045627,
+      "timestamp": "2026-11-30 02:29"
+    },
+    {
+      "rank": 3,
+      "name": "Lighter",
+      "symbol": "LIT",
+      "price_btc": 4.7426644490247563e-05,
+      "timestamp": "2026-11-30 02:29"
+    },
+    {
+      "rank": 4,
+      "name": "Pudgy Penguins",
+      "symbol": "PENGU",
+      "price_btc": 7.2179390198338e-08,
+      "timestamp": "2026-11-30 02:29"
+    },
+    {
+      "rank": 5,
+      "name": "FIGHT",
+      "symbol": "FIGHT",
+      "price_btc": 2.3583113283731792e-07,
+      "timestamp": "2026-11-30 02:29"
+    },
+    {
+      "rank": 6,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.0011893305691033178,
+      "timestamp": "2026-11-30 02:29"
+    },
+    {
+      "rank": 7,
+      "name": "Official Trump",
+      "symbol": "TRUMP",
+      "price_btc": 1.1651081413424997e-05,
+      "timestamp": "2026-11-30 02:29"
+    },
+    {
+      "rank": 8,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "price_btc": 0.012712432363267086,
+      "timestamp": "2026-11-30 02:29"
+    },
+    {
+      "rank": 9,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 1.000624016170158,
+      "timestamp": "2026-11-30 02:29"
+    },
+    {
+      "rank": 10,
+      "name": "Monad",
+      "symbol": "MON",
+      "price_btc": 1.4680101928263786e-07,
+      "timestamp": "2026-11-30 02:29"
+    },
+    {
+      "rank": 11,
+      "name": "USD1",
+      "symbol": "USD1",
+      "price_btc": 1.6669338197113288e-05,
+      "timestamp": "2026-11-30 02:29"
+    },
+    {
+      "rank": 12,
+      "name": "NEAR Protocol",
+      "symbol": "NEAR",
+      "price_btc": 4.934231692356243e-05,
+      "timestamp": "2026-11-30 02:29"
+    },
+    {
+      "rank": 13,
+      "name": "Monero",
+      "symbol": "XMR",
+      "price_btc": 0.006857971912097472,
+      "timestamp": "2026-11-30 02:29"
+    },
+    {
+      "rank": 14,
+      "name": "Kinetiq",
+      "symbol": "KNTQ",
+      "price_btc": 4.060661618679925e-06,
+      "timestamp": "2026-11-30 02:29"
+    },
+    {
+      "rank": 15,
+      "name": "Sui",
+      "symbol": "SUI",
+      "price_btc": 1.091615779553153e-05,
+      "timestamp": "2026-11-30 02:29"
+    }
   ]
 }
