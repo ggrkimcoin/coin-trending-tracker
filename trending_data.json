@@ -1044639,5 +1044639,112 @@
       "price_btc": 5.042444540762631e-05,
       "timestamp": "2026-11-30 13:03"
     }
+  ],
+  "2026-12-01 04:29": [
+    {
+      "rank": 1,
+      "name": "World Liberty Financial",
+      "symbol": "WLFI",
+      "price_btc": 2.3624081317954673e-07,
+      "timestamp": "2026-12-01 04:29"
+    },
+    {
+      "rank": 2,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 0.9973539007470996,
+      "timestamp": "2026-12-01 04:29"
+    },
+    {
+      "rank": 3,
+      "name": "EVAA Protocol",
+      "symbol": "EVAA",
+      "price_btc": 0.0002269051987083728,
+      "timestamp": "2026-12-01 04:29"
+    },
+    {
+      "rank": 4,
+      "name": "Pudgy Penguins",
+      "symbol": "PENGU",
+      "price_btc": 7.517587463106272e-08,
+      "timestamp": "2026-12-01 04:29"
+    },
+    {
+      "rank": 5,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "price_btc": 0.02802291572948248,
+      "timestamp": "2026-12-01 04:29"
+    },
+    {
+      "rank": 6,
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "price_btc": 0.0004322444385437197,
+      "timestamp": "2026-12-01 04:29"
+    },
+    {
+      "rank": 7,
+      "name": "Derive",
+      "symbol": "DRV",
+      "price_btc": 6.988119439202323e-06,
+      "timestamp": "2026-12-01 04:29"
+    },
+    {
+      "rank": 8,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.0012149495584933125,
+      "timestamp": "2026-12-01 04:29"
+    },
+    {
+      "rank": 9,
+      "name": "Sky",
+      "symbol": "SKY",
+      "price_btc": 8.446621433405225e-07,
+      "timestamp": "2026-12-01 04:29"
+    },
+    {
+      "rank": 10,
+      "name": "LayerZero",
+      "symbol": "ZRO",
+      "price_btc": 1.881250728644886e-05,
+      "timestamp": "2026-12-01 04:29"
+    },
+    {
+      "rank": 11,
+      "name": "Kinetiq",
+      "symbol": "KNTQ",
+      "price_btc": 4.606161765854734e-06,
+      "timestamp": "2026-12-01 04:29"
+    },
+    {
+      "rank": 12,
+      "name": "Euler",
+      "symbol": "EUL",
+      "price_btc": 1.883497989505055e-05,
+      "timestamp": "2026-12-01 04:29"
+    },
+    {
+      "rank": 13,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "price_btc": 0.013841866583969726,
+      "timestamp": "2026-12-01 04:29"
+    },
+    {
+      "rank": 14,
+      "name": "Pump.fun",
+      "symbol": "PUMP",
+      "price_btc": 4.9040322577193785e-08,
+      "timestamp": "2026-12-01 04:29"
+    },
+    {
+      "rank": 15,
+      "name": "Pepe",
+      "symbol": "PEPE",
+      "price_btc": 6.28899672236543e-11,
+      "timestamp": "2026-12-01 04:29"
+    }
   ]
 }
