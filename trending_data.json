@@ -1044853,5 +1044853,112 @@
       "price_btc": 4.58486845454149e-07,
       "timestamp": "2026-12-01 23:31"
     }
+  ],
+  "2026-12-02 20:33": [
+    {
+      "rank": 1,
+      "name": "Super Inu",
+      "symbol": "SI",
+      "price_btc": 2.585397894876522e-07,
+      "timestamp": "2026-12-02 20:33"
+    },
+    {
+      "rank": 2,
+      "name": "ApeCoin",
+      "symbol": "APE",
+      "price_btc": 9.611666828120639e-07,
+      "timestamp": "2026-12-02 20:33"
+    },
+    {
+      "rank": 3,
+      "name": "EVAA Protocol",
+      "symbol": "EVAA",
+      "price_btc": 0.00028688616813880857,
+      "timestamp": "2026-12-02 20:33"
+    },
+    {
+      "rank": 4,
+      "name": "Ritual",
+      "symbol": "RITUAL",
+      "price_btc": 4.051415781694453e-06,
+      "timestamp": "2026-12-02 20:33"
+    },
+    {
+      "rank": 5,
+      "name": "Monad",
+      "symbol": "MON",
+      "price_btc": 1.509741159014075e-07,
+      "timestamp": "2026-12-02 20:33"
+    },
+    {
+      "rank": 6,
+      "name": "Extended",
+      "symbol": "XTEN",
+      "price_btc": 2.1092225162780708e-06,
+      "timestamp": "2026-12-02 20:33"
+    },
+    {
+      "rank": 7,
+      "name": "Pump.fun",
+      "symbol": "PUMP",
+      "price_btc": 4.9105277623883237e-08,
+      "timestamp": "2026-12-02 20:33"
+    },
+    {
+      "rank": 8,
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "price_btc": 0.0011252790462504775,
+      "timestamp": "2026-12-02 20:33"
+    },
+    {
+      "rank": 9,
+      "name": "QANplatform",
+      "symbol": "QANX",
+      "price_btc": 3.1998146459534124e-07,
+      "timestamp": "2026-12-02 20:33"
+    },
+    {
+      "rank": 10,
+      "name": "Pudgy Penguins",
+      "symbol": "PENGU",
+      "price_btc": 7.496285070511266e-08,
+      "timestamp": "2026-12-02 20:33"
+    },
+    {
+      "rank": 11,
+      "name": "Pearl",
+      "symbol": "PEARL",
+      "price_btc": 2.7045081041602438e-05,
+      "timestamp": "2026-12-02 20:33"
+    },
+    {
+      "rank": 12,
+      "name": "Uniswap",
+      "symbol": "UNI",
+      "price_btc": 8.165750263534634e-05,
+      "timestamp": "2026-12-02 20:33"
+    },
+    {
+      "rank": 13,
+      "name": "Memecoin",
+      "symbol": "MEME",
+      "price_btc": 9.158800582711906e-09,
+      "timestamp": "2026-12-02 20:33"
+    },
+    {
+      "rank": 14,
+      "name": "World Liberty Financial",
+      "symbol": "WLFI",
+      "price_btc": 2.2089299441990938e-07,
+      "timestamp": "2026-12-02 20:33"
+    },
+    {
+      "rank": 15,
+      "name": "STONK",
+      "symbol": "STONK",
+      "price_btc": 9.484577666610382e-07,
+      "timestamp": "2026-12-02 20:33"
+    }
   ]
 }
