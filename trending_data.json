@@ -1045388,5 +1045388,112 @@
       "price_btc": 8.442658956464279e-05,
       "timestamp": "2026-12-05 02:18"
     }
+  ],
+  "2026-12-05 11:35": [
+    {
+      "rank": 1,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 0.9977551653374241,
+      "timestamp": "2026-12-05 11:35"
+    },
+    {
+      "rank": 2,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.001293836031431812,
+      "timestamp": "2026-12-05 11:35"
+    },
+    {
+      "rank": 3,
+      "name": "Starknet",
+      "symbol": "STRK",
+      "price_btc": 9.145291004447848e-07,
+      "timestamp": "2026-12-05 11:35"
+    },
+    {
+      "rank": 4,
+      "name": "Quantus",
+      "symbol": "QTC",
+      "price_btc": 0.0012412262535463142,
+      "timestamp": "2026-12-05 11:35"
+    },
+    {
+      "rank": 5,
+      "name": "Algorand",
+      "symbol": "ALGO",
+      "price_btc": 2.367287784949211e-06,
+      "timestamp": "2026-12-05 11:35"
+    },
+    {
+      "rank": 6,
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "price_btc": 0.0012932358494296928,
+      "timestamp": "2026-12-05 11:35"
+    },
+    {
+      "rank": 7,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "price_btc": 0.018428903675860756,
+      "timestamp": "2026-12-05 11:35"
+    },
+    {
+      "rank": 8,
+      "name": "Quantum Resistant Ledger",
+      "symbol": "QRL",
+      "price_btc": 3.736637401049579e-05,
+      "timestamp": "2026-12-05 11:35"
+    },
+    {
+      "rank": 9,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "price_btc": 0.03183112861329967,
+      "timestamp": "2026-12-05 11:35"
+    },
+    {
+      "rank": 10,
+      "name": "Bittensor",
+      "symbol": "TAO",
+      "price_btc": 0.0033147339668426977,
+      "timestamp": "2026-12-05 11:35"
+    },
+    {
+      "rank": 11,
+      "name": "NEAR Protocol",
+      "symbol": "NEAR",
+      "price_btc": 6.234098865670208e-05,
+      "timestamp": "2026-12-05 11:35"
+    },
+    {
+      "rank": 12,
+      "name": "Chainlink",
+      "symbol": "LINK",
+      "price_btc": 0.00016907637123466122,
+      "timestamp": "2026-12-05 11:35"
+    },
+    {
+      "rank": 13,
+      "name": "Monad",
+      "symbol": "MON",
+      "price_btc": 1.7680426711095818e-07,
+      "timestamp": "2026-12-05 11:35"
+    },
+    {
+      "rank": 14,
+      "name": "Ondo",
+      "symbol": "ONDO",
+      "price_btc": 5.016415070537699e-06,
+      "timestamp": "2026-12-05 11:35"
+    },
+    {
+      "rank": 15,
+      "name": "Raydium",
+      "symbol": "RAY",
+      "price_btc": 2.4162717522497696e-05,
+      "timestamp": "2026-12-05 11:35"
+    }
   ]
 }
