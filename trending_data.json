@@ -1045281,5 +1045281,112 @@
       "price_btc": 2.4780542628117654e-06,
       "timestamp": "2026-12-04 19:37"
     }
+  ],
+  "2026-12-05 02:18": [
+    {
+      "rank": 1,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 1.0084200290864709,
+      "timestamp": "2026-12-05 02:18"
+    },
+    {
+      "rank": 2,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.0012792979842874775,
+      "timestamp": "2026-12-05 02:18"
+    },
+    {
+      "rank": 3,
+      "name": "Quantus",
+      "symbol": "QTC",
+      "price_btc": 0.0011816494068043147,
+      "timestamp": "2026-12-05 02:18"
+    },
+    {
+      "rank": 4,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "price_btc": 0.018885407582460156,
+      "timestamp": "2026-12-05 02:18"
+    },
+    {
+      "rank": 5,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "price_btc": 0.03163918541757314,
+      "timestamp": "2026-12-05 02:18"
+    },
+    {
+      "rank": 6,
+      "name": "NEAR Protocol",
+      "symbol": "NEAR",
+      "price_btc": 6.247304626817176e-05,
+      "timestamp": "2026-12-05 02:18"
+    },
+    {
+      "rank": 7,
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "price_btc": 0.001347625504739137,
+      "timestamp": "2026-12-05 02:18"
+    },
+    {
+      "rank": 8,
+      "name": "Algorand",
+      "symbol": "ALGO",
+      "price_btc": 2.2458304202238826e-06,
+      "timestamp": "2026-12-05 02:18"
+    },
+    {
+      "rank": 9,
+      "name": "Compound",
+      "symbol": "COMP",
+      "price_btc": 0.0002516261128303117,
+      "timestamp": "2026-12-05 02:18"
+    },
+    {
+      "rank": 10,
+      "name": "Plasma",
+      "symbol": "XPL",
+      "price_btc": 6.158483022882524e-07,
+      "timestamp": "2026-12-05 02:18"
+    },
+    {
+      "rank": 11,
+      "name": "Quantum Resistant Ledger",
+      "symbol": "QRL",
+      "price_btc": 3.407067052304479e-05,
+      "timestamp": "2026-12-05 02:18"
+    },
+    {
+      "rank": 12,
+      "name": "XRP",
+      "symbol": "XRP",
+      "price_btc": 1.6434707911098426e-05,
+      "timestamp": "2026-12-05 02:18"
+    },
+    {
+      "rank": 13,
+      "name": "Bittensor",
+      "symbol": "TAO",
+      "price_btc": 0.0032053500002042494,
+      "timestamp": "2026-12-05 02:18"
+    },
+    {
+      "rank": 14,
+      "name": "Sui",
+      "symbol": "SUI",
+      "price_btc": 1.240653584168096e-05,
+      "timestamp": "2026-12-05 02:18"
+    },
+    {
+      "rank": 15,
+      "name": "Uniswap",
+      "symbol": "UNI",
+      "price_btc": 8.442658956464279e-05,
+      "timestamp": "2026-12-05 02:18"
+    }
   ]
 }
