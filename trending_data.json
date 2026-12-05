@@ -1045495,5 +1045495,112 @@
       "price_btc": 2.4162717522497696e-05,
       "timestamp": "2026-12-05 11:35"
     }
+  ],
+  "2026-12-05 19:59": [
+    {
+      "rank": 1,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 1.0026378753968952,
+      "timestamp": "2026-12-05 19:59"
+    },
+    {
+      "rank": 2,
+      "name": "Algorand",
+      "symbol": "ALGO",
+      "price_btc": 2.940671596037338e-06,
+      "timestamp": "2026-12-05 19:59"
+    },
+    {
+      "rank": 3,
+      "name": "Nervos Network",
+      "symbol": "CKB",
+      "price_btc": 3.857834190327178e-08,
+      "timestamp": "2026-12-05 19:59"
+    },
+    {
+      "rank": 4,
+      "name": "Starknet",
+      "symbol": "STRK",
+      "price_btc": 1.152388281898442e-06,
+      "timestamp": "2026-12-05 19:59"
+    },
+    {
+      "rank": 5,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "price_btc": 0.030490809742978648,
+      "timestamp": "2026-12-05 19:59"
+    },
+    {
+      "rank": 6,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "price_btc": 0.01897514662365037,
+      "timestamp": "2026-12-05 19:59"
+    },
+    {
+      "rank": 7,
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "price_btc": 0.0013661326718067237,
+      "timestamp": "2026-12-05 19:59"
+    },
+    {
+      "rank": 8,
+      "name": "Quantum Resistant Ledger",
+      "symbol": "QRL",
+      "price_btc": 4.03802443087059e-05,
+      "timestamp": "2026-12-05 19:59"
+    },
+    {
+      "rank": 9,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.0013049603021754407,
+      "timestamp": "2026-12-05 19:59"
+    },
+    {
+      "rank": 10,
+      "name": "Quantus",
+      "symbol": "QTC",
+      "price_btc": 0.001468322225955161,
+      "timestamp": "2026-12-05 19:59"
+    },
+    {
+      "rank": 11,
+      "name": "Dogecoin",
+      "symbol": "DOGE",
+      "price_btc": 1.0209651969954649e-06,
+      "timestamp": "2026-12-05 19:59"
+    },
+    {
+      "rank": 12,
+      "name": "Lighter",
+      "symbol": "LIT",
+      "price_btc": 4.877874143975051e-05,
+      "timestamp": "2026-12-05 19:59"
+    },
+    {
+      "rank": 13,
+      "name": "XRP",
+      "symbol": "XRP",
+      "price_btc": 1.704571081684677e-05,
+      "timestamp": "2026-12-05 19:59"
+    },
+    {
+      "rank": 14,
+      "name": "World Liberty Financial",
+      "symbol": "WLFI",
+      "price_btc": 1.70631302584098e-07,
+      "timestamp": "2026-12-05 19:59"
+    },
+    {
+      "rank": 15,
+      "name": "Pearl",
+      "symbol": "PEARL",
+      "price_btc": 3.318175912027078e-05,
+      "timestamp": "2026-12-05 19:59"
+    }
   ]
 }
