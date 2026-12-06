@@ -1045816,5 +1045816,112 @@
       "price_btc": 1.6128613788569953e-05,
       "timestamp": "2026-12-06 09:59"
     }
+  ],
+  "2026-12-06 18:40": [
+    {
+      "rank": 1,
+      "name": "Official Trump",
+      "symbol": "TRUMP",
+      "price_btc": 1.6296941189210706e-05,
+      "timestamp": "2026-12-06 18:40"
+    },
+    {
+      "rank": 2,
+      "name": "Starknet",
+      "symbol": "STRK",
+      "price_btc": 1.4546175100356925e-06,
+      "timestamp": "2026-12-06 18:40"
+    },
+    {
+      "rank": 3,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 0.9980805253483975,
+      "timestamp": "2026-12-06 18:40"
+    },
+    {
+      "rank": 4,
+      "name": "Algorand",
+      "symbol": "ALGO",
+      "price_btc": 2.954745824471569e-06,
+      "timestamp": "2026-12-06 18:40"
+    },
+    {
+      "rank": 5,
+      "name": "Pudgy Penguins",
+      "symbol": "PENGU",
+      "price_btc": 7.635645140763676e-08,
+      "timestamp": "2026-12-06 18:40"
+    },
+    {
+      "rank": 6,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.0013331608474402875,
+      "timestamp": "2026-12-06 18:40"
+    },
+    {
+      "rank": 7,
+      "name": "Quantus",
+      "symbol": "QTC",
+      "price_btc": 0.000862153624305611,
+      "timestamp": "2026-12-06 18:40"
+    },
+    {
+      "rank": 8,
+      "name": "Tornado Cash",
+      "symbol": "TORN",
+      "price_btc": 6.888229638343415e-05,
+      "timestamp": "2026-12-06 18:40"
+    },
+    {
+      "rank": 9,
+      "name": "NEAR Protocol",
+      "symbol": "NEAR",
+      "price_btc": 6.441538805967937e-05,
+      "timestamp": "2026-12-06 18:40"
+    },
+    {
+      "rank": 10,
+      "name": "Bittensor",
+      "symbol": "TAO",
+      "price_btc": 0.0033773172214583867,
+      "timestamp": "2026-12-06 18:40"
+    },
+    {
+      "rank": 11,
+      "name": "Quantum Resistant Ledger",
+      "symbol": "QRL",
+      "price_btc": 3.362139112677783e-05,
+      "timestamp": "2026-12-06 18:40"
+    },
+    {
+      "rank": 12,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "price_btc": 0.03122076443321504,
+      "timestamp": "2026-12-06 18:40"
+    },
+    {
+      "rank": 13,
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "price_btc": 0.0013437255385403712,
+      "timestamp": "2026-12-06 18:40"
+    },
+    {
+      "rank": 14,
+      "name": "QANplatform",
+      "symbol": "QANX",
+      "price_btc": 4.060728820589881e-07,
+      "timestamp": "2026-12-06 18:40"
+    },
+    {
+      "rank": 15,
+      "name": "Kaspa",
+      "symbol": "KAS",
+      "price_btc": 5.578026559102861e-07,
+      "timestamp": "2026-12-06 18:40"
+    }
   ]
 }
