@@ -1045709,5 +1045709,112 @@
       "price_btc": 0.005845161519252835,
       "timestamp": "2026-12-06 01:36"
     }
+  ],
+  "2026-12-06 09:59": [
+    {
+      "rank": 1,
+      "name": "Starknet",
+      "symbol": "STRK",
+      "price_btc": 1.4936453041141957e-06,
+      "timestamp": "2026-12-06 09:59"
+    },
+    {
+      "rank": 2,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 1.0072382872202494,
+      "timestamp": "2026-12-06 09:59"
+    },
+    {
+      "rank": 3,
+      "name": "Algorand",
+      "symbol": "ALGO",
+      "price_btc": 2.7950727458652283e-06,
+      "timestamp": "2026-12-06 09:59"
+    },
+    {
+      "rank": 4,
+      "name": "Nervos Network",
+      "symbol": "CKB",
+      "price_btc": 3.513875448160848e-08,
+      "timestamp": "2026-12-06 09:59"
+    },
+    {
+      "rank": 5,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.001340760069731421,
+      "timestamp": "2026-12-06 09:59"
+    },
+    {
+      "rank": 6,
+      "name": "Pudgy Penguins",
+      "symbol": "PENGU",
+      "price_btc": 7.740610306908643e-08,
+      "timestamp": "2026-12-06 09:59"
+    },
+    {
+      "rank": 7,
+      "name": "Quantus",
+      "symbol": "QTC",
+      "price_btc": 0.001207522843277389,
+      "timestamp": "2026-12-06 09:59"
+    },
+    {
+      "rank": 8,
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "price_btc": 0.0013838543967807668,
+      "timestamp": "2026-12-06 09:59"
+    },
+    {
+      "rank": 9,
+      "name": "Quantum Resistant Ledger",
+      "symbol": "QRL",
+      "price_btc": 3.668710431011677e-05,
+      "timestamp": "2026-12-06 09:59"
+    },
+    {
+      "rank": 10,
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "price_btc": 0.0005239892591751645,
+      "timestamp": "2026-12-06 09:59"
+    },
+    {
+      "rank": 11,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "price_btc": 0.018327308322436838,
+      "timestamp": "2026-12-06 09:59"
+    },
+    {
+      "rank": 12,
+      "name": "Kaspa",
+      "symbol": "KAS",
+      "price_btc": 5.221716327735672e-07,
+      "timestamp": "2026-12-06 09:59"
+    },
+    {
+      "rank": 13,
+      "name": "Akedo",
+      "symbol": "AKE",
+      "price_btc": 1.1391500812761554e-08,
+      "timestamp": "2026-12-06 09:59"
+    },
+    {
+      "rank": 14,
+      "name": "Pepe",
+      "symbol": "PEPE",
+      "price_btc": 7.166410494087601e-11,
+      "timestamp": "2026-12-06 09:59"
+    },
+    {
+      "rank": 15,
+      "name": "LayerZero",
+      "symbol": "ZRO",
+      "price_btc": 1.6128613788569953e-05,
+      "timestamp": "2026-12-06 09:59"
+    }
   ]
 }
