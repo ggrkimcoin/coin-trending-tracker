@@ -1045602,5 +1045602,112 @@
       "price_btc": 3.318175912027078e-05,
       "timestamp": "2026-12-05 19:59"
     }
+  ],
+  "2026-12-06 01:36": [
+    {
+      "rank": 1,
+      "name": "Starknet",
+      "symbol": "STRK",
+      "price_btc": 1.5963757253354545e-06,
+      "timestamp": "2026-12-06 01:36"
+    },
+    {
+      "rank": 2,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 1.0001183525616244,
+      "timestamp": "2026-12-06 01:36"
+    },
+    {
+      "rank": 3,
+      "name": "Algorand",
+      "symbol": "ALGO",
+      "price_btc": 2.9108251434126596e-06,
+      "timestamp": "2026-12-06 01:36"
+    },
+    {
+      "rank": 4,
+      "name": "Quantus",
+      "symbol": "QTC",
+      "price_btc": 0.0013077421551063733,
+      "timestamp": "2026-12-06 01:36"
+    },
+    {
+      "rank": 5,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.0013367781947686678,
+      "timestamp": "2026-12-06 01:36"
+    },
+    {
+      "rank": 6,
+      "name": "Nervos Network",
+      "symbol": "CKB",
+      "price_btc": 4.0065157152553184e-08,
+      "timestamp": "2026-12-06 01:36"
+    },
+    {
+      "rank": 7,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "price_btc": 0.03100310329912554,
+      "timestamp": "2026-12-06 01:36"
+    },
+    {
+      "rank": 8,
+      "name": "Sui",
+      "symbol": "SUI",
+      "price_btc": 1.3032980509853028e-05,
+      "timestamp": "2026-12-06 01:36"
+    },
+    {
+      "rank": 9,
+      "name": "Hedera",
+      "symbol": "HBAR",
+      "price_btc": 1.1912610356904427e-06,
+      "timestamp": "2026-12-06 01:36"
+    },
+    {
+      "rank": 10,
+      "name": "Quant",
+      "symbol": "QNT",
+      "price_btc": 0.002590471410519348,
+      "timestamp": "2026-12-06 01:36"
+    },
+    {
+      "rank": 11,
+      "name": "Ethena",
+      "symbol": "ENA",
+      "price_btc": 2.0499514635648173e-06,
+      "timestamp": "2026-12-06 01:36"
+    },
+    {
+      "rank": 12,
+      "name": "Derive",
+      "symbol": "DRV",
+      "price_btc": 7.736371050940755e-06,
+      "timestamp": "2026-12-06 01:36"
+    },
+    {
+      "rank": 13,
+      "name": "NEAR Protocol",
+      "symbol": "NEAR",
+      "price_btc": 6.521897163641176e-05,
+      "timestamp": "2026-12-06 01:36"
+    },
+    {
+      "rank": 14,
+      "name": "Pepe",
+      "symbol": "PEPE",
+      "price_btc": 7.014354089583658e-11,
+      "timestamp": "2026-12-06 01:36"
+    },
+    {
+      "rank": 15,
+      "name": "Monero",
+      "symbol": "XMR",
+      "price_btc": 0.005845161519252835,
+      "timestamp": "2026-12-06 01:36"
+    }
   ]
 }
