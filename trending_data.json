@@ -1046030,5 +1046030,112 @@
       "price_btc": 5.0574978288787725e-08,
       "timestamp": "2026-12-07 01:00"
     }
+  ],
+  "2026-12-07 11:06": [
+    {
+      "rank": 1,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 1.0015529531600436,
+      "timestamp": "2026-12-07 11:06"
+    },
+    {
+      "rank": 2,
+      "name": "Official Trump",
+      "symbol": "TRUMP",
+      "price_btc": 1.5713224339515105e-05,
+      "timestamp": "2026-12-07 11:06"
+    },
+    {
+      "rank": 3,
+      "name": "Pudgy Penguins",
+      "symbol": "PENGU",
+      "price_btc": 7.412093153359589e-08,
+      "timestamp": "2026-12-07 11:06"
+    },
+    {
+      "rank": 4,
+      "name": "Starknet",
+      "symbol": "STRK",
+      "price_btc": 1.1840616691737997e-06,
+      "timestamp": "2026-12-07 11:06"
+    },
+    {
+      "rank": 5,
+      "name": "Aztec",
+      "symbol": "AZTEC",
+      "price_btc": 2.1682979144760935e-07,
+      "timestamp": "2026-12-07 11:06"
+    },
+    {
+      "rank": 6,
+      "name": "Quantus",
+      "symbol": "QTC",
+      "price_btc": 0.0007222795484104884,
+      "timestamp": "2026-12-07 11:06"
+    },
+    {
+      "rank": 7,
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "price_btc": 0.0012883771773194407,
+      "timestamp": "2026-12-07 11:06"
+    },
+    {
+      "rank": 8,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "price_btc": 0.01708090222634439,
+      "timestamp": "2026-12-07 11:06"
+    },
+    {
+      "rank": 9,
+      "name": "NEAR Protocol",
+      "symbol": "NEAR",
+      "price_btc": 5.931269639572723e-05,
+      "timestamp": "2026-12-07 11:06"
+    },
+    {
+      "rank": 10,
+      "name": "Algorand",
+      "symbol": "ALGO",
+      "price_btc": 2.476794951479037e-06,
+      "timestamp": "2026-12-07 11:06"
+    },
+    {
+      "rank": 11,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "price_btc": 0.031231376019856733,
+      "timestamp": "2026-12-07 11:06"
+    },
+    {
+      "rank": 12,
+      "name": "Sui",
+      "symbol": "SUI",
+      "price_btc": 1.2521784246684482e-05,
+      "timestamp": "2026-12-07 11:06"
+    },
+    {
+      "rank": 13,
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "price_btc": 0.0005195843103063963,
+      "timestamp": "2026-12-07 11:06"
+    },
+    {
+      "rank": 14,
+      "name": "Bittensor",
+      "symbol": "TAO",
+      "price_btc": 0.0032932586281319105,
+      "timestamp": "2026-12-07 11:06"
+    },
+    {
+      "rank": 15,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.0013085309899444084,
+      "timestamp": "2026-12-07 11:06"
+    }
   ]
 }
