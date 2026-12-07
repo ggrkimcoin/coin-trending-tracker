@@ -1045923,5 +1045923,112 @@
       "price_btc": 5.578026559102861e-07,
       "timestamp": "2026-12-06 18:40"
     }
+  ],
+  "2026-12-07 01:00": [
+    {
+      "rank": 1,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 0.9934537513767208,
+      "timestamp": "2026-12-07 01:00"
+    },
+    {
+      "rank": 2,
+      "name": "Official Trump",
+      "symbol": "TRUMP",
+      "price_btc": 1.566957904799059e-05,
+      "timestamp": "2026-12-07 01:00"
+    },
+    {
+      "rank": 3,
+      "name": "Pudgy Penguins",
+      "symbol": "PENGU",
+      "price_btc": 7.49897460518417e-08,
+      "timestamp": "2026-12-07 01:00"
+    },
+    {
+      "rank": 4,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "price_btc": 0.01739311139921614,
+      "timestamp": "2026-12-07 01:00"
+    },
+    {
+      "rank": 5,
+      "name": "Sui",
+      "symbol": "SUI",
+      "price_btc": 1.259193302891033e-05,
+      "timestamp": "2026-12-07 01:00"
+    },
+    {
+      "rank": 6,
+      "name": "Quant",
+      "symbol": "QNT",
+      "price_btc": 0.002574067685544148,
+      "timestamp": "2026-12-07 01:00"
+    },
+    {
+      "rank": 7,
+      "name": "Starknet",
+      "symbol": "STRK",
+      "price_btc": 1.1680878793315296e-06,
+      "timestamp": "2026-12-07 01:00"
+    },
+    {
+      "rank": 8,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.0013079221617768916,
+      "timestamp": "2026-12-07 01:00"
+    },
+    {
+      "rank": 9,
+      "name": "Quantus",
+      "symbol": "QTC",
+      "price_btc": 0.0008563769445090759,
+      "timestamp": "2026-12-07 01:00"
+    },
+    {
+      "rank": 10,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "price_btc": 0.0307532961423585,
+      "timestamp": "2026-12-07 01:00"
+    },
+    {
+      "rank": 11,
+      "name": "Bittensor",
+      "symbol": "TAO",
+      "price_btc": 0.003333390063321553,
+      "timestamp": "2026-12-07 01:00"
+    },
+    {
+      "rank": 12,
+      "name": "Pearl",
+      "symbol": "PEARL",
+      "price_btc": 2.976064517360478e-05,
+      "timestamp": "2026-12-07 01:00"
+    },
+    {
+      "rank": 13,
+      "name": "Algorand",
+      "symbol": "ALGO",
+      "price_btc": 2.5992304998485146e-06,
+      "timestamp": "2026-12-07 01:00"
+    },
+    {
+      "rank": 14,
+      "name": "Quantum Resistant Ledger",
+      "symbol": "QRL",
+      "price_btc": 3.338806581473008e-05,
+      "timestamp": "2026-12-07 01:00"
+    },
+    {
+      "rank": 15,
+      "name": "Pump.fun",
+      "symbol": "PUMP",
+      "price_btc": 5.0574978288787725e-08,
+      "timestamp": "2026-12-07 01:00"
+    }
   ]
 }
