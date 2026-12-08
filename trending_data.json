@@ -1046351,5 +1046351,112 @@
       "price_btc": 5.18583727442411e-08,
       "timestamp": "2026-12-08 12:54"
     }
+  ],
+  "2026-12-08 23:56": [
+    {
+      "rank": 1,
+      "name": "Official Trump",
+      "symbol": "TRUMP",
+      "price_btc": 1.5628626681397368e-05,
+      "timestamp": "2026-12-08 23:56"
+    },
+    {
+      "rank": 2,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.001266650182517439,
+      "timestamp": "2026-12-08 23:56"
+    },
+    {
+      "rank": 3,
+      "name": "Pudgy Penguins",
+      "symbol": "PENGU",
+      "price_btc": 7.150793277564125e-08,
+      "timestamp": "2026-12-08 23:56"
+    },
+    {
+      "rank": 4,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 1.0015466393440746,
+      "timestamp": "2026-12-08 23:56"
+    },
+    {
+      "rank": 5,
+      "name": "Starknet",
+      "symbol": "STRK",
+      "price_btc": 1.0289062756722426e-06,
+      "timestamp": "2026-12-08 23:56"
+    },
+    {
+      "rank": 6,
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "price_btc": 0.0012647016722233167,
+      "timestamp": "2026-12-08 23:56"
+    },
+    {
+      "rank": 7,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "price_btc": 0.030260584592864372,
+      "timestamp": "2026-12-08 23:56"
+    },
+    {
+      "rank": 8,
+      "name": "Pearl",
+      "symbol": "PEARL",
+      "price_btc": 2.8538476418152918e-05,
+      "timestamp": "2026-12-08 23:56"
+    },
+    {
+      "rank": 9,
+      "name": "NEAR Protocol",
+      "symbol": "NEAR",
+      "price_btc": 6.21916155921215e-05,
+      "timestamp": "2026-12-08 23:56"
+    },
+    {
+      "rank": 10,
+      "name": "World Liberty Financial",
+      "symbol": "WLFI",
+      "price_btc": 1.5600197093932758e-07,
+      "timestamp": "2026-12-08 23:56"
+    },
+    {
+      "rank": 11,
+      "name": "Jupiter",
+      "symbol": "JUP",
+      "price_btc": 4.20029150402668e-06,
+      "timestamp": "2026-12-08 23:56"
+    },
+    {
+      "rank": 12,
+      "name": "Injective",
+      "symbol": "INJ",
+      "price_btc": 0.00010763731565247336,
+      "timestamp": "2026-12-08 23:56"
+    },
+    {
+      "rank": 13,
+      "name": "Ethena",
+      "symbol": "ENA",
+      "price_btc": 2.3197116364124e-06,
+      "timestamp": "2026-12-08 23:56"
+    },
+    {
+      "rank": 14,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "price_btc": 0.016322324263534336,
+      "timestamp": "2026-12-08 23:56"
+    },
+    {
+      "rank": 15,
+      "name": "XRP",
+      "symbol": "XRP",
+      "price_btc": 1.671005056254948e-05,
+      "timestamp": "2026-12-08 23:56"
+    }
   ]
 }
