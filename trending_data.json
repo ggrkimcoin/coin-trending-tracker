@@ -1046244,5 +1046244,112 @@
       "price_btc": 6.619083972008061e-06,
       "timestamp": "2026-12-08 01:29"
     }
+  ],
+  "2026-12-08 12:54": [
+    {
+      "rank": 1,
+      "name": "ZetaChain",
+      "symbol": "ZETA",
+      "price_btc": 1.2770566701253382e-06,
+      "timestamp": "2026-12-08 12:54"
+    },
+    {
+      "rank": 2,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 0.99863746843656,
+      "timestamp": "2026-12-08 12:54"
+    },
+    {
+      "rank": 3,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.0012561166960551927,
+      "timestamp": "2026-12-08 12:54"
+    },
+    {
+      "rank": 4,
+      "name": "Official Trump",
+      "symbol": "TRUMP",
+      "price_btc": 1.5916213176692453e-05,
+      "timestamp": "2026-12-08 12:54"
+    },
+    {
+      "rank": 5,
+      "name": "Aave",
+      "symbol": "AAVE",
+      "price_btc": 0.001959298545809637,
+      "timestamp": "2026-12-08 12:54"
+    },
+    {
+      "rank": 6,
+      "name": "Starknet",
+      "symbol": "STRK",
+      "price_btc": 1.1002987609776124e-06,
+      "timestamp": "2026-12-08 12:54"
+    },
+    {
+      "rank": 7,
+      "name": "Pudgy Penguins",
+      "symbol": "PENGU",
+      "price_btc": 7.13724202679292e-08,
+      "timestamp": "2026-12-08 12:54"
+    },
+    {
+      "rank": 8,
+      "name": "Quantus",
+      "symbol": "QTC",
+      "price_btc": 0.0006868957679214158,
+      "timestamp": "2026-12-08 12:54"
+    },
+    {
+      "rank": 9,
+      "name": "Sui",
+      "symbol": "SUI",
+      "price_btc": 1.2507736109899703e-05,
+      "timestamp": "2026-12-08 12:54"
+    },
+    {
+      "rank": 10,
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "price_btc": 0.0012467153133996533,
+      "timestamp": "2026-12-08 12:54"
+    },
+    {
+      "rank": 11,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "price_btc": 0.030405726473733116,
+      "timestamp": "2026-12-08 12:54"
+    },
+    {
+      "rank": 12,
+      "name": "OpenEden",
+      "symbol": "EDEN",
+      "price_btc": 1.4597272927875626e-06,
+      "timestamp": "2026-12-08 12:54"
+    },
+    {
+      "rank": 13,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "price_btc": 0.01583945793666349,
+      "timestamp": "2026-12-08 12:54"
+    },
+    {
+      "rank": 14,
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "price_btc": 0.0004832531935785268,
+      "timestamp": "2026-12-08 12:54"
+    },
+    {
+      "rank": 15,
+      "name": "Pump.fun",
+      "symbol": "PUMP",
+      "price_btc": 5.18583727442411e-08,
+      "timestamp": "2026-12-08 12:54"
+    }
   ]
 }
