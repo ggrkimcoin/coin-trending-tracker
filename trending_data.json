@@ -1046565,5 +1046565,112 @@
       "price_btc": 3.106282385164019e-07,
       "timestamp": "2026-12-09 10:40"
     }
+  ],
+  "2026-12-10 01:19": [
+    {
+      "rank": 1,
+      "name": "Lil' Shrub",
+      "symbol": "SHRUB",
+      "price_btc": 2.2990472557910274e-07,
+      "timestamp": "2026-12-10 01:19"
+    },
+    {
+      "rank": 2,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 1.000812317719451,
+      "timestamp": "2026-12-10 01:19"
+    },
+    {
+      "rank": 3,
+      "name": "Starknet",
+      "symbol": "STRK",
+      "price_btc": 8.56718419401043e-07,
+      "timestamp": "2026-12-10 01:19"
+    },
+    {
+      "rank": 4,
+      "name": "Ethena",
+      "symbol": "ENA",
+      "price_btc": 2.0099333658057175e-06,
+      "timestamp": "2026-12-10 01:19"
+    },
+    {
+      "rank": 5,
+      "name": "Quantus",
+      "symbol": "QTC",
+      "price_btc": 0.0006336560992818642,
+      "timestamp": "2026-12-10 01:19"
+    },
+    {
+      "rank": 6,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "price_btc": 0.030085859597466798,
+      "timestamp": "2026-12-10 01:19"
+    },
+    {
+      "rank": 7,
+      "name": "Algorand",
+      "symbol": "ALGO",
+      "price_btc": 1.8747285654911379e-06,
+      "timestamp": "2026-12-10 01:19"
+    },
+    {
+      "rank": 8,
+      "name": "Quantum Resistant Ledger",
+      "symbol": "QRL",
+      "price_btc": 3.216308541165334e-05,
+      "timestamp": "2026-12-10 01:19"
+    },
+    {
+      "rank": 9,
+      "name": "Quant",
+      "symbol": "QNT",
+      "price_btc": 0.0023877916593171697,
+      "timestamp": "2026-12-10 01:19"
+    },
+    {
+      "rank": 10,
+      "name": "Saturn",
+      "symbol": "STRN",
+      "price_btc": 2.4093637424182498e-06,
+      "timestamp": "2026-12-10 01:19"
+    },
+    {
+      "rank": 11,
+      "name": "Pons",
+      "symbol": "PONS",
+      "price_btc": 2.8813269924770413e-06,
+      "timestamp": "2026-12-10 01:19"
+    },
+    {
+      "rank": 12,
+      "name": "Pudgy Penguins",
+      "symbol": "PENGU",
+      "price_btc": 6.635538272297594e-08,
+      "timestamp": "2026-12-10 01:19"
+    },
+    {
+      "rank": 13,
+      "name": "Canton",
+      "symbol": "CC",
+      "price_btc": 1.400188445066253e-06,
+      "timestamp": "2026-12-10 01:19"
+    },
+    {
+      "rank": 14,
+      "name": "Bittensor",
+      "symbol": "TAO",
+      "price_btc": 0.0029960387518900866,
+      "timestamp": "2026-12-10 01:19"
+    },
+    {
+      "rank": 15,
+      "name": "NEAR Protocol",
+      "symbol": "NEAR",
+      "price_btc": 5.5964737996231185e-05,
+      "timestamp": "2026-12-10 01:19"
+    }
   ]
 }
