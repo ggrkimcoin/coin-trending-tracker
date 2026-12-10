@@ -1046672,5 +1046672,112 @@
       "price_btc": 5.5964737996231185e-05,
       "timestamp": "2026-12-10 01:19"
     }
+  ],
+  "2026-12-10 16:29": [
+    {
+      "rank": 1,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 1.0012810171047026,
+      "timestamp": "2026-12-10 16:29"
+    },
+    {
+      "rank": 2,
+      "name": "cat wif sword",
+      "symbol": "SWORDCAT",
+      "price_btc": 3.6320582467584317e-07,
+      "timestamp": "2026-12-10 16:29"
+    },
+    {
+      "rank": 3,
+      "name": "Pons",
+      "symbol": "PONS",
+      "price_btc": 2.306556657138499e-06,
+      "timestamp": "2026-12-10 16:29"
+    },
+    {
+      "rank": 4,
+      "name": "Pudgy Penguins",
+      "symbol": "PENGU",
+      "price_btc": 7.024671245203875e-08,
+      "timestamp": "2026-12-10 16:29"
+    },
+    {
+      "rank": 5,
+      "name": "Pearl",
+      "symbol": "PEARL",
+      "price_btc": 3.0771800081923206e-05,
+      "timestamp": "2026-12-10 16:29"
+    },
+    {
+      "rank": 6,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "price_btc": 0.016114124062129465,
+      "timestamp": "2026-12-10 16:29"
+    },
+    {
+      "rank": 7,
+      "name": "Aave",
+      "symbol": "AAVE",
+      "price_btc": 0.0019635355394837122,
+      "timestamp": "2026-12-10 16:29"
+    },
+    {
+      "rank": 8,
+      "name": "Avalanche",
+      "symbol": "AVAX",
+      "price_btc": 0.00011940911435228445,
+      "timestamp": "2026-12-10 16:29"
+    },
+    {
+      "rank": 9,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "price_btc": 0.03090510277600093,
+      "timestamp": "2026-12-10 16:29"
+    },
+    {
+      "rank": 10,
+      "name": "Ethena",
+      "symbol": "ENA",
+      "price_btc": 2.0920710985027063e-06,
+      "timestamp": "2026-12-10 16:29"
+    },
+    {
+      "rank": 11,
+      "name": "NEAR Protocol",
+      "symbol": "NEAR",
+      "price_btc": 5.71622918598409e-05,
+      "timestamp": "2026-12-10 16:29"
+    },
+    {
+      "rank": 12,
+      "name": "Bittensor",
+      "symbol": "TAO",
+      "price_btc": 0.0031306865769760712,
+      "timestamp": "2026-12-10 16:29"
+    },
+    {
+      "rank": 13,
+      "name": "XRP",
+      "symbol": "XRP",
+      "price_btc": 1.6814725191003695e-05,
+      "timestamp": "2026-12-10 16:29"
+    },
+    {
+      "rank": 14,
+      "name": "Starknet",
+      "symbol": "STRK",
+      "price_btc": 9.141769503077917e-07,
+      "timestamp": "2026-12-10 16:29"
+    },
+    {
+      "rank": 15,
+      "name": "Saturn",
+      "symbol": "STRN",
+      "price_btc": 1.958518662982169e-06,
+      "timestamp": "2026-12-10 16:29"
+    }
   ]
 }
