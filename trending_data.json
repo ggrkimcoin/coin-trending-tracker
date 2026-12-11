@@ -1046779,5 +1046779,112 @@
       "price_btc": 1.958518662982169e-06,
       "timestamp": "2026-12-10 16:29"
     }
+  ],
+  "2026-12-11 08:21": [
+    {
+      "rank": 1,
+      "name": "EVAA Protocol",
+      "symbol": "EVAA",
+      "price_btc": 1.3744586148583857e-05,
+      "timestamp": "2026-12-11 08:21"
+    },
+    {
+      "rank": 2,
+      "name": "Apro",
+      "symbol": "AT",
+      "price_btc": 2.6635959301665704e-06,
+      "timestamp": "2026-12-11 08:21"
+    },
+    {
+      "rank": 3,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 1.0015392394241518,
+      "timestamp": "2026-12-11 08:21"
+    },
+    {
+      "rank": 4,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.0012271872881389264,
+      "timestamp": "2026-12-11 08:21"
+    },
+    {
+      "rank": 5,
+      "name": "Bittensor",
+      "symbol": "TAO",
+      "price_btc": 0.003055788931611657,
+      "timestamp": "2026-12-11 08:21"
+    },
+    {
+      "rank": 6,
+      "name": "Pudgy Penguins",
+      "symbol": "PENGU",
+      "price_btc": 6.792271244795489e-08,
+      "timestamp": "2026-12-11 08:21"
+    },
+    {
+      "rank": 7,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "price_btc": 0.030982237547381112,
+      "timestamp": "2026-12-11 08:21"
+    },
+    {
+      "rank": 8,
+      "name": "Monad",
+      "symbol": "MON",
+      "price_btc": 1.322366663179176e-07,
+      "timestamp": "2026-12-11 08:21"
+    },
+    {
+      "rank": 9,
+      "name": "FIGHT",
+      "symbol": "FIGHT",
+      "price_btc": 7.876363121946906e-07,
+      "timestamp": "2026-12-11 08:21"
+    },
+    {
+      "rank": 10,
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "price_btc": 0.0012649900717916415,
+      "timestamp": "2026-12-11 08:21"
+    },
+    {
+      "rank": 11,
+      "name": "ZetaChain",
+      "symbol": "ZETA",
+      "price_btc": 6.030146060324449e-07,
+      "timestamp": "2026-12-11 08:21"
+    },
+    {
+      "rank": 12,
+      "name": "Starknet",
+      "symbol": "STRK",
+      "price_btc": 8.931713976254825e-07,
+      "timestamp": "2026-12-11 08:21"
+    },
+    {
+      "rank": 13,
+      "name": "Saturn",
+      "symbol": "STRN",
+      "price_btc": 1.8143555775830063e-06,
+      "timestamp": "2026-12-11 08:21"
+    },
+    {
+      "rank": 14,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "price_btc": 0.015404488150789606,
+      "timestamp": "2026-12-11 08:21"
+    },
+    {
+      "rank": 15,
+      "name": "Artificial Superintelligence Alliance",
+      "symbol": "FET",
+      "price_btc": 1.833336805203124e-06,
+      "timestamp": "2026-12-11 08:21"
+    }
   ]
 }
