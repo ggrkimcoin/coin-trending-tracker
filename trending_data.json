@@ -1046886,5 +1046886,112 @@
       "price_btc": 1.833336805203124e-06,
       "timestamp": "2026-12-11 08:21"
     }
+  ],
+  "2026-12-12 02:13": [
+    {
+      "rank": 1,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 1.0022056701315316,
+      "timestamp": "2026-12-12 02:13"
+    },
+    {
+      "rank": 2,
+      "name": "EVAA Protocol",
+      "symbol": "EVAA",
+      "price_btc": 1.4232377877354243e-05,
+      "timestamp": "2026-12-12 02:13"
+    },
+    {
+      "rank": 3,
+      "name": "Pudgy Penguins",
+      "symbol": "PENGU",
+      "price_btc": 6.852700823341415e-08,
+      "timestamp": "2026-12-12 02:13"
+    },
+    {
+      "rank": 4,
+      "name": "Predict.fun",
+      "symbol": "PREDICT",
+      "price_btc": 1.913634217513653e-05,
+      "timestamp": "2026-12-12 02:13"
+    },
+    {
+      "rank": 5,
+      "name": "Pearl",
+      "symbol": "PEARL",
+      "price_btc": 3.4379761303943596e-05,
+      "timestamp": "2026-12-12 02:13"
+    },
+    {
+      "rank": 6,
+      "name": "NEAR Protocol",
+      "symbol": "NEAR",
+      "price_btc": 5.412856978839825e-05,
+      "timestamp": "2026-12-12 02:13"
+    },
+    {
+      "rank": 7,
+      "name": "Bitway",
+      "symbol": "BTW",
+      "price_btc": 9.563902751351841e-05,
+      "timestamp": "2026-12-12 02:13"
+    },
+    {
+      "rank": 8,
+      "name": "Nockchain",
+      "symbol": "NOCK",
+      "price_btc": 2.8380621600783154e-07,
+      "timestamp": "2026-12-12 02:13"
+    },
+    {
+      "rank": 9,
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "price_btc": 0.000468376632029237,
+      "timestamp": "2026-12-12 02:13"
+    },
+    {
+      "rank": 10,
+      "name": "Jupiter",
+      "symbol": "JUP",
+      "price_btc": 4.122334815782573e-06,
+      "timestamp": "2026-12-12 02:13"
+    },
+    {
+      "rank": 11,
+      "name": "Aero",
+      "symbol": "AERO",
+      "price_btc": 7.055786174390347e-06,
+      "timestamp": "2026-12-12 02:13"
+    },
+    {
+      "rank": 12,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.0012167841338880955,
+      "timestamp": "2026-12-12 02:13"
+    },
+    {
+      "rank": 13,
+      "name": "Monero",
+      "symbol": "XMR",
+      "price_btc": 0.00714891374282786,
+      "timestamp": "2026-12-12 02:13"
+    },
+    {
+      "rank": 14,
+      "name": "Uniswap",
+      "symbol": "UNI",
+      "price_btc": 7.96738927301075e-05,
+      "timestamp": "2026-12-12 02:13"
+    },
+    {
+      "rank": 15,
+      "name": "Chainlink",
+      "symbol": "LINK",
+      "price_btc": 0.0001524123872920451,
+      "timestamp": "2026-12-12 02:13"
+    }
   ]
 }
