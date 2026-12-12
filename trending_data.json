@@ -1046993,5 +1046993,112 @@
       "price_btc": 0.0001524123872920451,
       "timestamp": "2026-12-12 02:13"
     }
+  ],
+  "2026-12-12 17:49": [
+    {
+      "rank": 1,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 0.9993577001099334,
+      "timestamp": "2026-12-12 17:49"
+    },
+    {
+      "rank": 2,
+      "name": "Pons",
+      "symbol": "PONS",
+      "price_btc": 3.202035995239529e-06,
+      "timestamp": "2026-12-12 17:49"
+    },
+    {
+      "rank": 3,
+      "name": "Bitway",
+      "symbol": "BTW",
+      "price_btc": 9.292315052655717e-05,
+      "timestamp": "2026-12-12 17:49"
+    },
+    {
+      "rank": 4,
+      "name": "Pearl",
+      "symbol": "PEARL",
+      "price_btc": 3.416826142506579e-05,
+      "timestamp": "2026-12-12 17:49"
+    },
+    {
+      "rank": 5,
+      "name": "Quantus",
+      "symbol": "QTC",
+      "price_btc": 0.0006692618771019161,
+      "timestamp": "2026-12-12 17:49"
+    },
+    {
+      "rank": 6,
+      "name": "Bittensor",
+      "symbol": "TAO",
+      "price_btc": 0.0030702650840640686,
+      "timestamp": "2026-12-12 17:49"
+    },
+    {
+      "rank": 7,
+      "name": "Pi Network",
+      "symbol": "PI",
+      "price_btc": 1.1294753228481635e-06,
+      "timestamp": "2026-12-12 17:49"
+    },
+    {
+      "rank": 8,
+      "name": "Starknet",
+      "symbol": "STRK",
+      "price_btc": 7.933514035160118e-07,
+      "timestamp": "2026-12-12 17:49"
+    },
+    {
+      "rank": 9,
+      "name": "Pudgy Penguins",
+      "symbol": "PENGU",
+      "price_btc": 6.711772817151945e-08,
+      "timestamp": "2026-12-12 17:49"
+    },
+    {
+      "rank": 10,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.0012057437685738454,
+      "timestamp": "2026-12-12 17:49"
+    },
+    {
+      "rank": 11,
+      "name": "XRP",
+      "symbol": "XRP",
+      "price_btc": 1.6369754231965307e-05,
+      "timestamp": "2026-12-12 17:49"
+    },
+    {
+      "rank": 12,
+      "name": "Sui",
+      "symbol": "SUI",
+      "price_btc": 1.2172992760421951e-05,
+      "timestamp": "2026-12-12 17:49"
+    },
+    {
+      "rank": 13,
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "price_btc": 0.0012402169773829358,
+      "timestamp": "2026-12-12 17:49"
+    },
+    {
+      "rank": 14,
+      "name": "Avalanche",
+      "symbol": "AVAX",
+      "price_btc": 0.0001199787760810697,
+      "timestamp": "2026-12-12 17:49"
+    },
+    {
+      "rank": 15,
+      "name": "Polkadot",
+      "symbol": "DOT",
+      "price_btc": 1.1306855104425051e-05,
+      "timestamp": "2026-12-12 17:49"
+    }
   ]
 }
