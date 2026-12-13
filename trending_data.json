@@ -1047207,5 +1047207,112 @@
       "price_btc": 2.0918576894672284e-06,
       "timestamp": "2026-12-13 07:22"
     }
+  ],
+  "2026-12-13 23:32": [
+    {
+      "rank": 1,
+      "name": "Pudgy Penguins",
+      "symbol": "PENGU",
+      "price_btc": 6.749208709397045e-08,
+      "timestamp": "2026-12-13 23:32"
+    },
+    {
+      "rank": 2,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 0.9989984325500513,
+      "timestamp": "2026-12-13 23:32"
+    },
+    {
+      "rank": 3,
+      "name": "Pi Network",
+      "symbol": "PI",
+      "price_btc": 1.2672567695690932e-06,
+      "timestamp": "2026-12-13 23:32"
+    },
+    {
+      "rank": 4,
+      "name": "Algorand",
+      "symbol": "ALGO",
+      "price_btc": 1.9490797152815757e-06,
+      "timestamp": "2026-12-13 23:32"
+    },
+    {
+      "rank": 5,
+      "name": "NEAR Protocol",
+      "symbol": "NEAR",
+      "price_btc": 5.246773504467555e-05,
+      "timestamp": "2026-12-13 23:32"
+    },
+    {
+      "rank": 6,
+      "name": "Kaspa",
+      "symbol": "KAS",
+      "price_btc": 5.057845146899885e-07,
+      "timestamp": "2026-12-13 23:32"
+    },
+    {
+      "rank": 7,
+      "name": "Pons",
+      "symbol": "PONS",
+      "price_btc": 3.0966917211047846e-06,
+      "timestamp": "2026-12-13 23:32"
+    },
+    {
+      "rank": 8,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.0012048949295631929,
+      "timestamp": "2026-12-13 23:32"
+    },
+    {
+      "rank": 9,
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "price_btc": 0.0012875242706152851,
+      "timestamp": "2026-12-13 23:32"
+    },
+    {
+      "rank": 10,
+      "name": "STONK",
+      "symbol": "STONK",
+      "price_btc": 1.2471122312193683e-06,
+      "timestamp": "2026-12-13 23:32"
+    },
+    {
+      "rank": 11,
+      "name": "Sui",
+      "symbol": "SUI",
+      "price_btc": 1.2106387969954154e-05,
+      "timestamp": "2026-12-13 23:32"
+    },
+    {
+      "rank": 12,
+      "name": "Pearl",
+      "symbol": "PEARL",
+      "price_btc": 3.349103112482596e-05,
+      "timestamp": "2026-12-13 23:32"
+    },
+    {
+      "rank": 13,
+      "name": "Bittensor",
+      "symbol": "TAO",
+      "price_btc": 0.003107478801093085,
+      "timestamp": "2026-12-13 23:32"
+    },
+    {
+      "rank": 14,
+      "name": "BitTorrent",
+      "symbol": "BTT",
+      "price_btc": 7.969236697921487e-12,
+      "timestamp": "2026-12-13 23:32"
+    },
+    {
+      "rank": 15,
+      "name": "Starknet",
+      "symbol": "STRK",
+      "price_btc": 8.066577469542635e-07,
+      "timestamp": "2026-12-13 23:32"
+    }
   ]
 }
