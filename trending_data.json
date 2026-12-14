@@ -1047314,5 +1047314,112 @@
       "price_btc": 8.066577469542635e-07,
       "timestamp": "2026-12-13 23:32"
     }
+  ],
+  "2026-12-14 12:56": [
+    {
+      "rank": 1,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 0.9995678722107075,
+      "timestamp": "2026-12-14 12:56"
+    },
+    {
+      "rank": 2,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.001221555824003124,
+      "timestamp": "2026-12-14 12:56"
+    },
+    {
+      "rank": 3,
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "price_btc": 0.0013194301704258168,
+      "timestamp": "2026-12-14 12:56"
+    },
+    {
+      "rank": 4,
+      "name": "World Liberty Financial",
+      "symbol": "WLFI",
+      "price_btc": 1.4457742370675345e-07,
+      "timestamp": "2026-12-14 12:56"
+    },
+    {
+      "rank": 5,
+      "name": "Pi Network",
+      "symbol": "PI",
+      "price_btc": 1.236177460347777e-06,
+      "timestamp": "2026-12-14 12:56"
+    },
+    {
+      "rank": 6,
+      "name": "Pudgy Penguins",
+      "symbol": "PENGU",
+      "price_btc": 6.849428614516493e-08,
+      "timestamp": "2026-12-14 12:56"
+    },
+    {
+      "rank": 7,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "price_btc": 0.015104960594805691,
+      "timestamp": "2026-12-14 12:56"
+    },
+    {
+      "rank": 8,
+      "name": "Bittensor",
+      "symbol": "TAO",
+      "price_btc": 0.0032644208376695605,
+      "timestamp": "2026-12-14 12:56"
+    },
+    {
+      "rank": 9,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "price_btc": 0.03097620001022854,
+      "timestamp": "2026-12-14 12:56"
+    },
+    {
+      "rank": 10,
+      "name": "Bitway",
+      "symbol": "BTW",
+      "price_btc": 9.126302885908022e-05,
+      "timestamp": "2026-12-14 12:56"
+    },
+    {
+      "rank": 11,
+      "name": "Pearl",
+      "symbol": "PEARL",
+      "price_btc": 3.212193698940516e-05,
+      "timestamp": "2026-12-14 12:56"
+    },
+    {
+      "rank": 12,
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "price_btc": 0.0004905604873687566,
+      "timestamp": "2026-12-14 12:56"
+    },
+    {
+      "rank": 13,
+      "name": "Initia",
+      "symbol": "INIT",
+      "price_btc": 3.5592995622325367e-06,
+      "timestamp": "2026-12-14 12:56"
+    },
+    {
+      "rank": 14,
+      "name": "Pepe",
+      "symbol": "PEPE",
+      "price_btc": 7.69476861262862e-11,
+      "timestamp": "2026-12-14 12:56"
+    },
+    {
+      "rank": 15,
+      "name": "Polkadot",
+      "symbol": "DOT",
+      "price_btc": 1.1887206619166109e-05,
+      "timestamp": "2026-12-14 12:56"
+    }
   ]
 }
