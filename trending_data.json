@@ -1047421,5 +1047421,112 @@
       "price_btc": 1.1887206619166109e-05,
       "timestamp": "2026-12-14 12:56"
     }
+  ],
+  "2026-12-15 10:40": [
+    {
+      "rank": 1,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 1.0002418442298642,
+      "timestamp": "2026-12-15 10:40"
+    },
+    {
+      "rank": 2,
+      "name": "Ethena",
+      "symbol": "ENA",
+      "price_btc": 2.259353459857531e-06,
+      "timestamp": "2026-12-15 10:40"
+    },
+    {
+      "rank": 3,
+      "name": "Pudgy Penguins",
+      "symbol": "PENGU",
+      "price_btc": 6.706740293677952e-08,
+      "timestamp": "2026-12-15 10:40"
+    },
+    {
+      "rank": 4,
+      "name": "Starknet",
+      "symbol": "STRK",
+      "price_btc": 9.399330094751521e-07,
+      "timestamp": "2026-12-15 10:40"
+    },
+    {
+      "rank": 5,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "price_btc": 0.013794126111945384,
+      "timestamp": "2026-12-15 10:40"
+    },
+    {
+      "rank": 6,
+      "name": "Pons",
+      "symbol": "PONS",
+      "price_btc": 2.9869379265930072e-06,
+      "timestamp": "2026-12-15 10:40"
+    },
+    {
+      "rank": 7,
+      "name": "Pi Network",
+      "symbol": "PI",
+      "price_btc": 1.2092385397192245e-06,
+      "timestamp": "2026-12-15 10:40"
+    },
+    {
+      "rank": 8,
+      "name": "Pearl",
+      "symbol": "PEARL",
+      "price_btc": 3.196184569741051e-05,
+      "timestamp": "2026-12-15 10:40"
+    },
+    {
+      "rank": 9,
+      "name": "Memecoin",
+      "symbol": "MEME",
+      "price_btc": 8.529585660601677e-09,
+      "timestamp": "2026-12-15 10:40"
+    },
+    {
+      "rank": 10,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "price_btc": 0.030613739748201568,
+      "timestamp": "2026-12-15 10:40"
+    },
+    {
+      "rank": 11,
+      "name": "Dogecoin",
+      "symbol": "DOGE",
+      "price_btc": 9.902658422167365e-07,
+      "timestamp": "2026-12-15 10:40"
+    },
+    {
+      "rank": 12,
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "price_btc": 0.0004834094877781888,
+      "timestamp": "2026-12-15 10:40"
+    },
+    {
+      "rank": 13,
+      "name": "Sei",
+      "symbol": "SEI",
+      "price_btc": 6.369490853244325e-07,
+      "timestamp": "2026-12-15 10:40"
+    },
+    {
+      "rank": 14,
+      "name": "Morpho",
+      "symbol": "MORPHO",
+      "price_btc": 2.8288584016216783e-05,
+      "timestamp": "2026-12-15 10:40"
+    },
+    {
+      "rank": 15,
+      "name": "NEAR Protocol",
+      "symbol": "NEAR",
+      "price_btc": 5.04977114532742e-05,
+      "timestamp": "2026-12-15 10:40"
+    }
   ]
 }
