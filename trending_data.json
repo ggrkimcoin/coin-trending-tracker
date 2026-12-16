@@ -1047635,5 +1047635,112 @@
       "price_btc": 1.1927928919726487e-05,
       "timestamp": "2026-12-16 04:57"
     }
+  ],
+  "2026-12-16 15:53": [
+    {
+      "rank": 1,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 0.9971725499124686,
+      "timestamp": "2026-12-16 15:53"
+    },
+    {
+      "rank": 2,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "price_btc": 0.030609569361631773,
+      "timestamp": "2026-12-16 15:53"
+    },
+    {
+      "rank": 3,
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "price_btc": 0.001439940291457472,
+      "timestamp": "2026-12-16 15:53"
+    },
+    {
+      "rank": 4,
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "price_btc": 0.0005542482747328213,
+      "timestamp": "2026-12-16 15:53"
+    },
+    {
+      "rank": 5,
+      "name": "NEAR Protocol",
+      "symbol": "NEAR",
+      "price_btc": 5.049814981283363e-05,
+      "timestamp": "2026-12-16 15:53"
+    },
+    {
+      "rank": 6,
+      "name": "Sui",
+      "symbol": "SUI",
+      "price_btc": 1.2036556854274126e-05,
+      "timestamp": "2026-12-16 15:53"
+    },
+    {
+      "rank": 7,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "price_btc": 0.014233057060740996,
+      "timestamp": "2026-12-16 15:53"
+    },
+    {
+      "rank": 8,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.0012551488110102418,
+      "timestamp": "2026-12-16 15:53"
+    },
+    {
+      "rank": 9,
+      "name": "Pearl",
+      "symbol": "PEARL",
+      "price_btc": 3.7261776980351716e-05,
+      "timestamp": "2026-12-16 15:53"
+    },
+    {
+      "rank": 10,
+      "name": "Starknet",
+      "symbol": "STRK",
+      "price_btc": 9.322188551448278e-07,
+      "timestamp": "2026-12-16 15:53"
+    },
+    {
+      "rank": 11,
+      "name": "XRP",
+      "symbol": "XRP",
+      "price_btc": 1.68252927373001e-05,
+      "timestamp": "2026-12-16 15:53"
+    },
+    {
+      "rank": 12,
+      "name": "Quant",
+      "symbol": "QNT",
+      "price_btc": 0.0025570594981329047,
+      "timestamp": "2026-12-16 15:53"
+    },
+    {
+      "rank": 13,
+      "name": "Bittensor",
+      "symbol": "TAO",
+      "price_btc": 0.0034297035404188807,
+      "timestamp": "2026-12-16 15:53"
+    },
+    {
+      "rank": 14,
+      "name": "Falcon Finance",
+      "symbol": "FF",
+      "price_btc": 1.0191361741934967e-06,
+      "timestamp": "2026-12-16 15:53"
+    },
+    {
+      "rank": 15,
+      "name": "Lighter",
+      "symbol": "LIT",
+      "price_btc": 4.90187531458852e-05,
+      "timestamp": "2026-12-16 15:53"
+    }
   ]
 }
