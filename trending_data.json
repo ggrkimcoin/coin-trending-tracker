@@ -1047742,5 +1047742,112 @@
       "price_btc": 4.90187531458852e-05,
       "timestamp": "2026-12-16 15:53"
     }
+  ],
+  "2026-12-16 22:55": [
+    {
+      "rank": 1,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 0.9984483297483754,
+      "timestamp": "2026-12-16 22:55"
+    },
+    {
+      "rank": 2,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.0012336184334076471,
+      "timestamp": "2026-12-16 22:55"
+    },
+    {
+      "rank": 3,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "price_btc": 0.030764997153713655,
+      "timestamp": "2026-12-16 22:55"
+    },
+    {
+      "rank": 4,
+      "name": "Quant",
+      "symbol": "QNT",
+      "price_btc": 0.0025272527571773623,
+      "timestamp": "2026-12-16 22:55"
+    },
+    {
+      "rank": 5,
+      "name": "Sui",
+      "symbol": "SUI",
+      "price_btc": 1.1943288161406772e-05,
+      "timestamp": "2026-12-16 22:55"
+    },
+    {
+      "rank": 6,
+      "name": "Backpack",
+      "symbol": "BP",
+      "price_btc": 1.2472890453847329e-05,
+      "timestamp": "2026-12-16 22:55"
+    },
+    {
+      "rank": 7,
+      "name": "Derive",
+      "symbol": "DRV",
+      "price_btc": 6.9609125886480895e-06,
+      "timestamp": "2026-12-16 22:55"
+    },
+    {
+      "rank": 8,
+      "name": "Bittensor",
+      "symbol": "TAO",
+      "price_btc": 0.0033947248777787,
+      "timestamp": "2026-12-16 22:55"
+    },
+    {
+      "rank": 9,
+      "name": "NEAR Protocol",
+      "symbol": "NEAR",
+      "price_btc": 5.080369834275752e-05,
+      "timestamp": "2026-12-16 22:55"
+    },
+    {
+      "rank": 10,
+      "name": "Algorand",
+      "symbol": "ALGO",
+      "price_btc": 2.208935769622618e-06,
+      "timestamp": "2026-12-16 22:55"
+    },
+    {
+      "rank": 11,
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "price_btc": 0.0005598441240886652,
+      "timestamp": "2026-12-16 22:55"
+    },
+    {
+      "rank": 12,
+      "name": "Chainlink",
+      "symbol": "LINK",
+      "price_btc": 0.0001569727513587594,
+      "timestamp": "2026-12-16 22:55"
+    },
+    {
+      "rank": 13,
+      "name": "Virtuals Protocol",
+      "symbol": "VIRTUAL",
+      "price_btc": 5.77389959658397e-06,
+      "timestamp": "2026-12-16 22:55"
+    },
+    {
+      "rank": 14,
+      "name": "Sei",
+      "symbol": "SEI",
+      "price_btc": 6.476525722758028e-07,
+      "timestamp": "2026-12-16 22:55"
+    },
+    {
+      "rank": 15,
+      "name": "Worldcoin",
+      "symbol": "WLD",
+      "price_btc": 4.30898082568306e-06,
+      "timestamp": "2026-12-16 22:55"
+    }
   ]
 }
