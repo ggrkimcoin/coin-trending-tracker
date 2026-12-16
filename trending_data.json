@@ -1047528,5 +1047528,112 @@
       "price_btc": 5.04977114532742e-05,
       "timestamp": "2026-12-15 10:40"
     }
+  ],
+  "2026-12-16 04:57": [
+    {
+      "rank": 1,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 0.9992030619560661,
+      "timestamp": "2026-12-16 04:57"
+    },
+    {
+      "rank": 2,
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "price_btc": 0.0014077269795123282,
+      "timestamp": "2026-12-16 04:57"
+    },
+    {
+      "rank": 3,
+      "name": "Pump.fun",
+      "symbol": "PUMP",
+      "price_btc": 5.194289565619801e-08,
+      "timestamp": "2026-12-16 04:57"
+    },
+    {
+      "rank": 4,
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "price_btc": 0.0005358970940309777,
+      "timestamp": "2026-12-16 04:57"
+    },
+    {
+      "rank": 5,
+      "name": "Algorand",
+      "symbol": "ALGO",
+      "price_btc": 2.209328411775637e-06,
+      "timestamp": "2026-12-16 04:57"
+    },
+    {
+      "rank": 6,
+      "name": "Lighter",
+      "symbol": "LIT",
+      "price_btc": 4.852911241234087e-05,
+      "timestamp": "2026-12-16 04:57"
+    },
+    {
+      "rank": 7,
+      "name": "Frax (prev. FXS)",
+      "symbol": "FRAX",
+      "price_btc": 6.336892066176851e-06,
+      "timestamp": "2026-12-16 04:57"
+    },
+    {
+      "rank": 8,
+      "name": "Peanut the Squirrel",
+      "symbol": "PNUT",
+      "price_btc": 2.919250993838308e-07,
+      "timestamp": "2026-12-16 04:57"
+    },
+    {
+      "rank": 9,
+      "name": "Pons",
+      "symbol": "PONS",
+      "price_btc": 3.293755803873312e-06,
+      "timestamp": "2026-12-16 04:57"
+    },
+    {
+      "rank": 10,
+      "name": "Plume",
+      "symbol": "PLUME",
+      "price_btc": 1.7702231230592808e-07,
+      "timestamp": "2026-12-16 04:57"
+    },
+    {
+      "rank": 11,
+      "name": "Pearl",
+      "symbol": "PEARL",
+      "price_btc": 3.607355805971275e-05,
+      "timestamp": "2026-12-16 04:57"
+    },
+    {
+      "rank": 12,
+      "name": "Ethena",
+      "symbol": "ENA",
+      "price_btc": 2.1495498402877158e-06,
+      "timestamp": "2026-12-16 04:57"
+    },
+    {
+      "rank": 13,
+      "name": "ORE",
+      "symbol": "ORE",
+      "price_btc": 0.0017191611672100857,
+      "timestamp": "2026-12-16 04:57"
+    },
+    {
+      "rank": 14,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "price_btc": 0.03125140841987904,
+      "timestamp": "2026-12-16 04:57"
+    },
+    {
+      "rank": 15,
+      "name": "Sui",
+      "symbol": "SUI",
+      "price_btc": 1.1927928919726487e-05,
+      "timestamp": "2026-12-16 04:57"
+    }
   ]
 }
