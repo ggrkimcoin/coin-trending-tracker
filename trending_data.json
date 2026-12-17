@@ -1048063,5 +1048063,112 @@
       "price_btc": 0.00010819015676536521,
       "timestamp": "2026-12-17 10:49"
     }
+  ],
+  "2026-12-17 17:06": [
+    {
+      "rank": 1,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 0.9980647974362401,
+      "timestamp": "2026-12-17 17:06"
+    },
+    {
+      "rank": 2,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "price_btc": 0.03227902698902546,
+      "timestamp": "2026-12-17 17:06"
+    },
+    {
+      "rank": 3,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "price_btc": 0.014421133271000326,
+      "timestamp": "2026-12-17 17:06"
+    },
+    {
+      "rank": 4,
+      "name": "Chainlink",
+      "symbol": "LINK",
+      "price_btc": 0.00016507107489317085,
+      "timestamp": "2026-12-17 17:06"
+    },
+    {
+      "rank": 5,
+      "name": "Starknet",
+      "symbol": "STRK",
+      "price_btc": 9.492609456560053e-07,
+      "timestamp": "2026-12-17 17:06"
+    },
+    {
+      "rank": 6,
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "price_btc": 0.0005693825703461323,
+      "timestamp": "2026-12-17 17:06"
+    },
+    {
+      "rank": 7,
+      "name": "Ethena",
+      "symbol": "ENA",
+      "price_btc": 2.555220156061146e-06,
+      "timestamp": "2026-12-17 17:06"
+    },
+    {
+      "rank": 8,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.0012564990074765403,
+      "timestamp": "2026-12-17 17:06"
+    },
+    {
+      "rank": 9,
+      "name": "Pons",
+      "symbol": "PONS",
+      "price_btc": 3.112768759941586e-06,
+      "timestamp": "2026-12-17 17:06"
+    },
+    {
+      "rank": 10,
+      "name": "XRP",
+      "symbol": "XRP",
+      "price_btc": 1.6828694457142862e-05,
+      "timestamp": "2026-12-17 17:06"
+    },
+    {
+      "rank": 11,
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "price_btc": 0.0014438577165733358,
+      "timestamp": "2026-12-17 17:06"
+    },
+    {
+      "rank": 12,
+      "name": "EigenCloud (prev. EigenLayer)",
+      "symbol": "EIGEN",
+      "price_btc": 1.5548310674877326e-06,
+      "timestamp": "2026-12-17 17:06"
+    },
+    {
+      "rank": 13,
+      "name": "Initia",
+      "symbol": "INIT",
+      "price_btc": 4.927303823346384e-06,
+      "timestamp": "2026-12-17 17:06"
+    },
+    {
+      "rank": 14,
+      "name": "Akedo",
+      "symbol": "AKE",
+      "price_btc": 1.1980015669771506e-08,
+      "timestamp": "2026-12-17 17:06"
+    },
+    {
+      "rank": 15,
+      "name": "Arbitrum",
+      "symbol": "ARB",
+      "price_btc": 2.3248629511587314e-06,
+      "timestamp": "2026-12-17 17:06"
+    }
   ]
 }
