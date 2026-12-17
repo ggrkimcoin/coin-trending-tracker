@@ -1047956,5 +1047956,112 @@
       "price_btc": 3.3392961579253774e-06,
       "timestamp": "2026-12-17 03:04"
     }
+  ],
+  "2026-12-17 10:49": [
+    {
+      "rank": 1,
+      "name": "Notcoin",
+      "symbol": "NOT",
+      "price_btc": 7.515306537177499e-09,
+      "timestamp": "2026-12-17 10:49"
+    },
+    {
+      "rank": 2,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 0.9988915311504429,
+      "timestamp": "2026-12-17 10:49"
+    },
+    {
+      "rank": 3,
+      "name": "GenLayer",
+      "symbol": "GEN",
+      "price_btc": 6.452730256057044e-07,
+      "timestamp": "2026-12-17 10:49"
+    },
+    {
+      "rank": 4,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.0012514288138795434,
+      "timestamp": "2026-12-17 10:49"
+    },
+    {
+      "rank": 5,
+      "name": "Bittensor",
+      "symbol": "TAO",
+      "price_btc": 0.0035230194240669856,
+      "timestamp": "2026-12-17 10:49"
+    },
+    {
+      "rank": 6,
+      "name": "Sui",
+      "symbol": "SUI",
+      "price_btc": 1.2318359361711214e-05,
+      "timestamp": "2026-12-17 10:49"
+    },
+    {
+      "rank": 7,
+      "name": "XRP",
+      "symbol": "XRP",
+      "price_btc": 1.678395169887927e-05,
+      "timestamp": "2026-12-17 10:49"
+    },
+    {
+      "rank": 8,
+      "name": "Pepe",
+      "symbol": "PEPE",
+      "price_btc": 8.181779566814428e-11,
+      "timestamp": "2026-12-17 10:49"
+    },
+    {
+      "rank": 9,
+      "name": "Pearl",
+      "symbol": "PEARL",
+      "price_btc": 3.543688925924933e-05,
+      "timestamp": "2026-12-17 10:49"
+    },
+    {
+      "rank": 10,
+      "name": "Dogs",
+      "symbol": "DOGS",
+      "price_btc": 4.691930871441458e-10,
+      "timestamp": "2026-12-17 10:49"
+    },
+    {
+      "rank": 11,
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "price_btc": 0.0014455557478575362,
+      "timestamp": "2026-12-17 10:49"
+    },
+    {
+      "rank": 12,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "price_btc": 0.03123174326412473,
+      "timestamp": "2026-12-17 10:49"
+    },
+    {
+      "rank": 13,
+      "name": "Pons",
+      "symbol": "PONS",
+      "price_btc": 2.94889117713679e-06,
+      "timestamp": "2026-12-17 10:49"
+    },
+    {
+      "rank": 14,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "price_btc": 0.014613573956724028,
+      "timestamp": "2026-12-17 10:49"
+    },
+    {
+      "rank": 15,
+      "name": "Injective",
+      "symbol": "INJ",
+      "price_btc": 0.00010819015676536521,
+      "timestamp": "2026-12-17 10:49"
+    }
   ]
 }
