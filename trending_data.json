@@ -1048491,5 +1048491,112 @@
       "price_btc": 7.904835400989107e-06,
       "timestamp": "2026-12-18 07:51"
     }
+  ],
+  "2026-12-18 14:45": [
+    {
+      "rank": 1,
+      "name": "Monad",
+      "symbol": "MON",
+      "price_btc": 1.8478363655227538e-07,
+      "timestamp": "2026-12-18 14:45"
+    },
+    {
+      "rank": 2,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 1.0009515770744575,
+      "timestamp": "2026-12-18 14:45"
+    },
+    {
+      "rank": 3,
+      "name": "Pi Network",
+      "symbol": "PI",
+      "price_btc": 1.2366238267386436e-06,
+      "timestamp": "2026-12-18 14:45"
+    },
+    {
+      "rank": 4,
+      "name": "AntSeed",
+      "symbol": "ANTS",
+      "price_btc": 6.357278349341534e-06,
+      "timestamp": "2026-12-18 14:45"
+    },
+    {
+      "rank": 5,
+      "name": "Impossible Cloud Network Token",
+      "symbol": "ICNT",
+      "price_btc": 1.1815806229039087e-05,
+      "timestamp": "2026-12-18 14:45"
+    },
+    {
+      "rank": 6,
+      "name": "Bittensor",
+      "symbol": "TAO",
+      "price_btc": 0.0035695565898581747,
+      "timestamp": "2026-12-18 14:45"
+    },
+    {
+      "rank": 7,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "price_btc": 0.032500805831152356,
+      "timestamp": "2026-12-18 14:45"
+    },
+    {
+      "rank": 8,
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "price_btc": 0.0014331374020986904,
+      "timestamp": "2026-12-18 14:45"
+    },
+    {
+      "rank": 9,
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "price_btc": 0.0006136413123428877,
+      "timestamp": "2026-12-18 14:45"
+    },
+    {
+      "rank": 10,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "price_btc": 0.014512498395723552,
+      "timestamp": "2026-12-18 14:45"
+    },
+    {
+      "rank": 11,
+      "name": "Lighter",
+      "symbol": "LIT",
+      "price_btc": 5.4701872978645566e-05,
+      "timestamp": "2026-12-18 14:45"
+    },
+    {
+      "rank": 12,
+      "name": "EigenCloud (prev. EigenLayer)",
+      "symbol": "EIGEN",
+      "price_btc": 1.6570605753290837e-06,
+      "timestamp": "2026-12-18 14:45"
+    },
+    {
+      "rank": 13,
+      "name": "Algorand",
+      "symbol": "ALGO",
+      "price_btc": 2.2794242272231293e-06,
+      "timestamp": "2026-12-18 14:45"
+    },
+    {
+      "rank": 14,
+      "name": "OpenEden",
+      "symbol": "EDEN",
+      "price_btc": 1.8530952323442036e-06,
+      "timestamp": "2026-12-18 14:45"
+    },
+    {
+      "rank": 15,
+      "name": "MultiversX",
+      "symbol": "EGLD",
+      "price_btc": 5.52760002366379e-05,
+      "timestamp": "2026-12-18 14:45"
+    }
   ]
 }
