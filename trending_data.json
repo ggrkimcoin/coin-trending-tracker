@@ -1048384,5 +1048384,112 @@
       "price_btc": 0.03198890153851498,
       "timestamp": "2026-12-18 01:16"
     }
+  ],
+  "2026-12-18 07:51": [
+    {
+      "rank": 1,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.0012406290593263928,
+      "timestamp": "2026-12-18 07:51"
+    },
+    {
+      "rank": 2,
+      "name": "Monad",
+      "symbol": "MON",
+      "price_btc": 1.91403282534247e-07,
+      "timestamp": "2026-12-18 07:51"
+    },
+    {
+      "rank": 3,
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "price_btc": 0.0014181236834701814,
+      "timestamp": "2026-12-18 07:51"
+    },
+    {
+      "rank": 4,
+      "name": "MultiversX",
+      "symbol": "EGLD",
+      "price_btc": 5.877996223129186e-05,
+      "timestamp": "2026-12-18 07:51"
+    },
+    {
+      "rank": 5,
+      "name": "EigenCloud (prev. EigenLayer)",
+      "symbol": "EIGEN",
+      "price_btc": 1.6540469941691916e-06,
+      "timestamp": "2026-12-18 07:51"
+    },
+    {
+      "rank": 6,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 1.000198205760296,
+      "timestamp": "2026-12-18 07:51"
+    },
+    {
+      "rank": 7,
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "price_btc": 0.0005880206090627635,
+      "timestamp": "2026-12-18 07:51"
+    },
+    {
+      "rank": 8,
+      "name": "Velo",
+      "symbol": "VELO",
+      "price_btc": 3.675245173607514e-08,
+      "timestamp": "2026-12-18 07:51"
+    },
+    {
+      "rank": 9,
+      "name": "World Liberty Financial",
+      "symbol": "WLFI",
+      "price_btc": 1.4518168301907923e-07,
+      "timestamp": "2026-12-18 07:51"
+    },
+    {
+      "rank": 10,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "price_btc": 0.014397704898605401,
+      "timestamp": "2026-12-18 07:51"
+    },
+    {
+      "rank": 11,
+      "name": "Internet Computer",
+      "symbol": "ICP",
+      "price_btc": 3.2723573212918996e-05,
+      "timestamp": "2026-12-18 07:51"
+    },
+    {
+      "rank": 12,
+      "name": "WEMIX",
+      "symbol": "WEMIX",
+      "price_btc": 3.1220425165530316e-06,
+      "timestamp": "2026-12-18 07:51"
+    },
+    {
+      "rank": 13,
+      "name": "OpenEden",
+      "symbol": "EDEN",
+      "price_btc": 1.4159278203323126e-06,
+      "timestamp": "2026-12-18 07:51"
+    },
+    {
+      "rank": 14,
+      "name": "Zilliqa",
+      "symbol": "ZIL",
+      "price_btc": 1.9468883310238846e-08,
+      "timestamp": "2026-12-18 07:51"
+    },
+    {
+      "rank": 15,
+      "name": "Aero",
+      "symbol": "AERO",
+      "price_btc": 7.904835400989107e-06,
+      "timestamp": "2026-12-18 07:51"
+    }
   ]
 }
