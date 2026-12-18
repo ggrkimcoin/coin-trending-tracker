@@ -1048598,5 +1048598,112 @@
       "price_btc": 5.52760002366379e-05,
       "timestamp": "2026-12-18 14:45"
     }
+  ],
+  "2026-12-18 19:32": [
+    {
+      "rank": 1,
+      "name": "NATIX Network",
+      "symbol": "NATIX",
+      "price_btc": 5.525837101504818e-09,
+      "timestamp": "2026-12-18 19:32"
+    },
+    {
+      "rank": 2,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 0.9992646651642293,
+      "timestamp": "2026-12-18 19:32"
+    },
+    {
+      "rank": 3,
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "price_btc": 0.001429726415791808,
+      "timestamp": "2026-12-18 19:32"
+    },
+    {
+      "rank": 4,
+      "name": "Extended",
+      "symbol": "XTEN",
+      "price_btc": 3.89089504583296e-06,
+      "timestamp": "2026-12-18 19:32"
+    },
+    {
+      "rank": 5,
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "price_btc": 0.0006041245841278045,
+      "timestamp": "2026-12-18 19:32"
+    },
+    {
+      "rank": 6,
+      "name": "Pump.fun",
+      "symbol": "PUMP",
+      "price_btc": 6.03928835792763e-08,
+      "timestamp": "2026-12-18 19:32"
+    },
+    {
+      "rank": 7,
+      "name": "GALA",
+      "symbol": "GALA",
+      "price_btc": 2.1364380726576366e-08,
+      "timestamp": "2026-12-18 19:32"
+    },
+    {
+      "rank": 8,
+      "name": "Chainlink",
+      "symbol": "LINK",
+      "price_btc": 0.00016927597958066095,
+      "timestamp": "2026-12-18 19:32"
+    },
+    {
+      "rank": 9,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "price_btc": 0.032659465654680433,
+      "timestamp": "2026-12-18 19:32"
+    },
+    {
+      "rank": 10,
+      "name": "Aave",
+      "symbol": "AAVE",
+      "price_btc": 0.0020735067527042897,
+      "timestamp": "2026-12-18 19:32"
+    },
+    {
+      "rank": 11,
+      "name": "Monad",
+      "symbol": "MON",
+      "price_btc": 1.9007777388911406e-07,
+      "timestamp": "2026-12-18 19:32"
+    },
+    {
+      "rank": 12,
+      "name": "Pons",
+      "symbol": "PONS",
+      "price_btc": 3.1213352935323777e-06,
+      "timestamp": "2026-12-18 19:32"
+    },
+    {
+      "rank": 13,
+      "name": "Algorand",
+      "symbol": "ALGO",
+      "price_btc": 2.3275642505832695e-06,
+      "timestamp": "2026-12-18 19:32"
+    },
+    {
+      "rank": 14,
+      "name": "Aero",
+      "symbol": "AERO",
+      "price_btc": 7.878194658229468e-06,
+      "timestamp": "2026-12-18 19:32"
+    },
+    {
+      "rank": 15,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "price_btc": 0.014404326730262138,
+      "timestamp": "2026-12-18 19:32"
+    }
   ]
 }
