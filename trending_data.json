@@ -1049026,5 +1049026,112 @@
       "price_btc": 8.170866375011698e-06,
       "timestamp": "2026-12-19 10:29"
     }
+  ],
+  "2026-12-19 15:42": [
+    {
+      "rank": 1,
+      "name": "Sui",
+      "symbol": "SUI",
+      "price_btc": 1.2752206842488007e-05,
+      "timestamp": "2026-12-19 15:42"
+    },
+    {
+      "rank": 2,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.001277547146796286,
+      "timestamp": "2026-12-19 15:42"
+    },
+    {
+      "rank": 3,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 1.0003161317669536,
+      "timestamp": "2026-12-19 15:42"
+    },
+    {
+      "rank": 4,
+      "name": "Starknet",
+      "symbol": "STRK",
+      "price_btc": 9.748728904773298e-07,
+      "timestamp": "2026-12-19 15:42"
+    },
+    {
+      "rank": 5,
+      "name": "GALA",
+      "symbol": "GALA",
+      "price_btc": 2.12915433063864e-08,
+      "timestamp": "2026-12-19 15:42"
+    },
+    {
+      "rank": 6,
+      "name": "Arbitrum",
+      "symbol": "ARB",
+      "price_btc": 2.324012204922083e-06,
+      "timestamp": "2026-12-19 15:42"
+    },
+    {
+      "rank": 7,
+      "name": "Pump.fun",
+      "symbol": "PUMP",
+      "price_btc": 6.021823460360369e-08,
+      "timestamp": "2026-12-19 15:42"
+    },
+    {
+      "rank": 8,
+      "name": "Virtuals Protocol",
+      "symbol": "VIRTUAL",
+      "price_btc": 6.679345693616909e-06,
+      "timestamp": "2026-12-19 15:42"
+    },
+    {
+      "rank": 9,
+      "name": "Pi Network",
+      "symbol": "PI",
+      "price_btc": 1.0929951351013682e-06,
+      "timestamp": "2026-12-19 15:42"
+    },
+    {
+      "rank": 10,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "price_btc": 0.014117487531465783,
+      "timestamp": "2026-12-19 15:42"
+    },
+    {
+      "rank": 11,
+      "name": "Bitway",
+      "symbol": "BTW",
+      "price_btc": 7.495516280008612e-05,
+      "timestamp": "2026-12-19 15:42"
+    },
+    {
+      "rank": 12,
+      "name": "World Liberty Financial",
+      "symbol": "WLFI",
+      "price_btc": 1.5319236469356096e-07,
+      "timestamp": "2026-12-19 15:42"
+    },
+    {
+      "rank": 13,
+      "name": "Aave",
+      "symbol": "AAVE",
+      "price_btc": 0.002019871382186356,
+      "timestamp": "2026-12-19 15:42"
+    },
+    {
+      "rank": 14,
+      "name": "Extended",
+      "symbol": "XTEN",
+      "price_btc": 3.805452083435395e-06,
+      "timestamp": "2026-12-19 15:42"
+    },
+    {
+      "rank": 15,
+      "name": "Bittensor",
+      "symbol": "TAO",
+      "price_btc": 0.003780098545408642,
+      "timestamp": "2026-12-19 15:42"
+    }
   ]
 }
