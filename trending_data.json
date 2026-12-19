@@ -1049133,5 +1049133,112 @@
       "price_btc": 0.003780098545408642,
       "timestamp": "2026-12-19 15:42"
     }
+  ],
+  "2026-12-19 19:34": [
+    {
+      "rank": 1,
+      "name": "NATIX Network",
+      "symbol": "NATIX",
+      "price_btc": 5.2799167010950414e-09,
+      "timestamp": "2026-12-19 19:34"
+    },
+    {
+      "rank": 2,
+      "name": "Bittensor",
+      "symbol": "TAO",
+      "price_btc": 0.003789631435159687,
+      "timestamp": "2026-12-19 19:34"
+    },
+    {
+      "rank": 3,
+      "name": "Starknet",
+      "symbol": "STRK",
+      "price_btc": 9.650958979654743e-07,
+      "timestamp": "2026-12-19 19:34"
+    },
+    {
+      "rank": 4,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 1.000362735080025,
+      "timestamp": "2026-12-19 19:34"
+    },
+    {
+      "rank": 5,
+      "name": "Morpho",
+      "symbol": "MORPHO",
+      "price_btc": 3.6556175962759236e-05,
+      "timestamp": "2026-12-19 19:34"
+    },
+    {
+      "rank": 6,
+      "name": "Aero",
+      "symbol": "AERO",
+      "price_btc": 8.471453100411619e-06,
+      "timestamp": "2026-12-19 19:34"
+    },
+    {
+      "rank": 7,
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "price_btc": 0.0006025361893508126,
+      "timestamp": "2026-12-19 19:34"
+    },
+    {
+      "rank": 8,
+      "name": "Ethena",
+      "symbol": "ENA",
+      "price_btc": 2.727180813820389e-06,
+      "timestamp": "2026-12-19 19:34"
+    },
+    {
+      "rank": 9,
+      "name": "Pons",
+      "symbol": "PONS",
+      "price_btc": 3.2001935603736074e-06,
+      "timestamp": "2026-12-19 19:34"
+    },
+    {
+      "rank": 10,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "price_btc": 0.03297352337733575,
+      "timestamp": "2026-12-19 19:34"
+    },
+    {
+      "rank": 11,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.001274638207200955,
+      "timestamp": "2026-12-19 19:34"
+    },
+    {
+      "rank": 12,
+      "name": "Useless Coin",
+      "symbol": "USELESS",
+      "price_btc": 2.4339601378369465e-06,
+      "timestamp": "2026-12-19 19:34"
+    },
+    {
+      "rank": 13,
+      "name": "AntSeed",
+      "symbol": "ANTS",
+      "price_btc": 7.60439106954686e-06,
+      "timestamp": "2026-12-19 19:34"
+    },
+    {
+      "rank": 14,
+      "name": "Pepe",
+      "symbol": "PEPE",
+      "price_btc": 8.828645977077118e-11,
+      "timestamp": "2026-12-19 19:34"
+    },
+    {
+      "rank": 15,
+      "name": "Initia",
+      "symbol": "INIT",
+      "price_btc": 6.487673397289595e-06,
+      "timestamp": "2026-12-19 19:34"
+    }
   ]
 }
