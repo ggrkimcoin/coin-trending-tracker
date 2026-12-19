@@ -1048919,5 +1048919,112 @@
       "price_btc": 0.001272038072656258,
       "timestamp": "2026-12-19 04:17"
     }
+  ],
+  "2026-12-19 10:29": [
+    {
+      "rank": 1,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 0.9978576631782878,
+      "timestamp": "2026-12-19 10:29"
+    },
+    {
+      "rank": 2,
+      "name": "Bittensor",
+      "symbol": "TAO",
+      "price_btc": 0.0038183788412882555,
+      "timestamp": "2026-12-19 10:29"
+    },
+    {
+      "rank": 3,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "price_btc": 0.03323661309898009,
+      "timestamp": "2026-12-19 10:29"
+    },
+    {
+      "rank": 4,
+      "name": "Pons",
+      "symbol": "PONS",
+      "price_btc": 3.231348018394204e-06,
+      "timestamp": "2026-12-19 10:29"
+    },
+    {
+      "rank": 5,
+      "name": "Pump.fun",
+      "symbol": "PUMP",
+      "price_btc": 6.031384698697285e-08,
+      "timestamp": "2026-12-19 10:29"
+    },
+    {
+      "rank": 6,
+      "name": "LayerZero",
+      "symbol": "ZRO",
+      "price_btc": 1.5830740278532473e-05,
+      "timestamp": "2026-12-19 10:29"
+    },
+    {
+      "rank": 7,
+      "name": "GALA",
+      "symbol": "GALA",
+      "price_btc": 2.1275798072555188e-08,
+      "timestamp": "2026-12-19 10:29"
+    },
+    {
+      "rank": 8,
+      "name": "Starknet",
+      "symbol": "STRK",
+      "price_btc": 9.748918226097775e-07,
+      "timestamp": "2026-12-19 10:29"
+    },
+    {
+      "rank": 9,
+      "name": "Pearl",
+      "symbol": "PEARL",
+      "price_btc": 3.356140346382714e-05,
+      "timestamp": "2026-12-19 10:29"
+    },
+    {
+      "rank": 10,
+      "name": "Extended",
+      "symbol": "XTEN",
+      "price_btc": 3.7824644027789553e-06,
+      "timestamp": "2026-12-19 10:29"
+    },
+    {
+      "rank": 11,
+      "name": "Aave",
+      "symbol": "AAVE",
+      "price_btc": 0.002050872604375298,
+      "timestamp": "2026-12-19 10:29"
+    },
+    {
+      "rank": 12,
+      "name": "Ethena",
+      "symbol": "ENA",
+      "price_btc": 2.64204217605417e-06,
+      "timestamp": "2026-12-19 10:29"
+    },
+    {
+      "rank": 13,
+      "name": "Render",
+      "symbol": "RENDER",
+      "price_btc": 2.3189220868676685e-05,
+      "timestamp": "2026-12-19 10:29"
+    },
+    {
+      "rank": 14,
+      "name": "Lighter",
+      "symbol": "LIT",
+      "price_btc": 5.451317725172932e-05,
+      "timestamp": "2026-12-19 10:29"
+    },
+    {
+      "rank": 15,
+      "name": "Akash Network",
+      "symbol": "AKT",
+      "price_btc": 8.170866375011698e-06,
+      "timestamp": "2026-12-19 10:29"
+    }
   ]
 }
