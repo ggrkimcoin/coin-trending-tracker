@@ -1049240,5 +1049240,112 @@
       "price_btc": 6.487673397289595e-06,
       "timestamp": "2026-12-19 19:34"
     }
+  ],
+  "2026-12-19 22:50": [
+    {
+      "rank": 1,
+      "name": "Starknet",
+      "symbol": "STRK",
+      "price_btc": 9.351849600291313e-07,
+      "timestamp": "2026-12-19 22:50"
+    },
+    {
+      "rank": 2,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 1.0010868757755889,
+      "timestamp": "2026-12-19 22:50"
+    },
+    {
+      "rank": 3,
+      "name": "NATIX Network",
+      "symbol": "NATIX",
+      "price_btc": 5.165288736038164e-09,
+      "timestamp": "2026-12-19 22:50"
+    },
+    {
+      "rank": 4,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.0012782409261621168,
+      "timestamp": "2026-12-19 22:50"
+    },
+    {
+      "rank": 5,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "price_btc": 0.033131377079231736,
+      "timestamp": "2026-12-19 22:50"
+    },
+    {
+      "rank": 6,
+      "name": "Ethena",
+      "symbol": "ENA",
+      "price_btc": 2.892536794299655e-06,
+      "timestamp": "2026-12-19 22:50"
+    },
+    {
+      "rank": 7,
+      "name": "Jelly-My-Jelly",
+      "symbol": "JELLYJELLY",
+      "price_btc": 5.155117741974404e-07,
+      "timestamp": "2026-12-19 22:50"
+    },
+    {
+      "rank": 8,
+      "name": "SPX6900",
+      "symbol": "SPX",
+      "price_btc": 5.491288886960131e-06,
+      "timestamp": "2026-12-19 22:50"
+    },
+    {
+      "rank": 9,
+      "name": "Raydium",
+      "symbol": "RAY",
+      "price_btc": 2.7327116260834606e-05,
+      "timestamp": "2026-12-19 22:50"
+    },
+    {
+      "rank": 10,
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "price_btc": 0.0014113834799711813,
+      "timestamp": "2026-12-19 22:50"
+    },
+    {
+      "rank": 11,
+      "name": "Pump.fun",
+      "symbol": "PUMP",
+      "price_btc": 6.204766202946377e-08,
+      "timestamp": "2026-12-19 22:50"
+    },
+    {
+      "rank": 12,
+      "name": "XRP",
+      "symbol": "XRP",
+      "price_btc": 1.687329882280402e-05,
+      "timestamp": "2026-12-19 22:50"
+    },
+    {
+      "rank": 13,
+      "name": "Useless Coin",
+      "symbol": "USELESS",
+      "price_btc": 2.4529835873766916e-06,
+      "timestamp": "2026-12-19 22:50"
+    },
+    {
+      "rank": 14,
+      "name": "Shiba Inu",
+      "symbol": "SHIB",
+      "price_btc": 6.992374389191178e-11,
+      "timestamp": "2026-12-19 22:50"
+    },
+    {
+      "rank": 15,
+      "name": "Injective",
+      "symbol": "INJ",
+      "price_btc": 0.00010965867780283972,
+      "timestamp": "2026-12-19 22:50"
+    }
   ]
 }
