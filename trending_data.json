@@ -1049775,5 +1049775,112 @@
       "price_btc": 3.210924062904043e-05,
       "timestamp": "2026-12-20 19:06"
     }
+  ],
+  "2026-12-20 23:08": [
+    {
+      "rank": 1,
+      "name": "Starknet",
+      "symbol": "STRK",
+      "price_btc": 1.1702206528283326e-06,
+      "timestamp": "2026-12-20 23:08"
+    },
+    {
+      "rank": 2,
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "price_btc": 0.0006695293735676128,
+      "timestamp": "2026-12-20 23:08"
+    },
+    {
+      "rank": 3,
+      "name": "Ondo",
+      "symbol": "ONDO",
+      "price_btc": 4.132745745071028e-06,
+      "timestamp": "2026-12-20 23:08"
+    },
+    {
+      "rank": 4,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 1.0037911699268047,
+      "timestamp": "2026-12-20 23:08"
+    },
+    {
+      "rank": 5,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "price_btc": 0.03329619534496219,
+      "timestamp": "2026-12-20 23:08"
+    },
+    {
+      "rank": 6,
+      "name": "Useless Coin",
+      "symbol": "USELESS",
+      "price_btc": 2.803961036317999e-06,
+      "timestamp": "2026-12-20 23:08"
+    },
+    {
+      "rank": 7,
+      "name": "Pons",
+      "symbol": "PONS",
+      "price_btc": 3.2866182154393176e-06,
+      "timestamp": "2026-12-20 23:08"
+    },
+    {
+      "rank": 8,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.001280930885068053,
+      "timestamp": "2026-12-20 23:08"
+    },
+    {
+      "rank": 9,
+      "name": "Arbitrum",
+      "symbol": "ARB",
+      "price_btc": 2.371061876455081e-06,
+      "timestamp": "2026-12-20 23:08"
+    },
+    {
+      "rank": 10,
+      "name": "Morpho",
+      "symbol": "MORPHO",
+      "price_btc": 3.699257360150895e-05,
+      "timestamp": "2026-12-20 23:08"
+    },
+    {
+      "rank": 11,
+      "name": "Lighter",
+      "symbol": "LIT",
+      "price_btc": 5.385886853592638e-05,
+      "timestamp": "2026-12-20 23:08"
+    },
+    {
+      "rank": 12,
+      "name": "Sui",
+      "symbol": "SUI",
+      "price_btc": 1.265800790088976e-05,
+      "timestamp": "2026-12-20 23:08"
+    },
+    {
+      "rank": 13,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "price_btc": 0.014337993190643132,
+      "timestamp": "2026-12-20 23:08"
+    },
+    {
+      "rank": 14,
+      "name": "Dogecoin",
+      "symbol": "DOGE",
+      "price_btc": 1.0545509449776788e-06,
+      "timestamp": "2026-12-20 23:08"
+    },
+    {
+      "rank": 15,
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "price_btc": 0.0014499445356338063,
+      "timestamp": "2026-12-20 23:08"
+    }
   ]
 }
