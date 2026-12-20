@@ -1049561,5 +1049561,112 @@
       "price_btc": 5.63063775412727e-05,
       "timestamp": "2026-12-20 07:42"
     }
+  ],
+  "2026-12-20 14:08": [
+    {
+      "rank": 1,
+      "name": "NATIX Network",
+      "symbol": "NATIX",
+      "price_btc": 4.346915138730125e-09,
+      "timestamp": "2026-12-20 14:08"
+    },
+    {
+      "rank": 2,
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "price_btc": 0.0006669848168756309,
+      "timestamp": "2026-12-20 14:08"
+    },
+    {
+      "rank": 3,
+      "name": "SkyAI",
+      "symbol": "SKYAI",
+      "price_btc": 2.376641019980734e-06,
+      "timestamp": "2026-12-20 14:08"
+    },
+    {
+      "rank": 4,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.0012836971500599429,
+      "timestamp": "2026-12-20 14:08"
+    },
+    {
+      "rank": 5,
+      "name": "Arbitrum",
+      "symbol": "ARB",
+      "price_btc": 2.4428683392860083e-06,
+      "timestamp": "2026-12-20 14:08"
+    },
+    {
+      "rank": 6,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 0.9904855326835735,
+      "timestamp": "2026-12-20 14:08"
+    },
+    {
+      "rank": 7,
+      "name": "Lighter",
+      "symbol": "LIT",
+      "price_btc": 5.556577216146055e-05,
+      "timestamp": "2026-12-20 14:08"
+    },
+    {
+      "rank": 8,
+      "name": "Ethena",
+      "symbol": "ENA",
+      "price_btc": 2.69660636271162e-06,
+      "timestamp": "2026-12-20 14:08"
+    },
+    {
+      "rank": 9,
+      "name": "Initia",
+      "symbol": "INIT",
+      "price_btc": 6.76638853453908e-06,
+      "timestamp": "2026-12-20 14:08"
+    },
+    {
+      "rank": 10,
+      "name": "Starknet",
+      "symbol": "STRK",
+      "price_btc": 1.0667888314753646e-06,
+      "timestamp": "2026-12-20 14:08"
+    },
+    {
+      "rank": 11,
+      "name": "Sui",
+      "symbol": "SUI",
+      "price_btc": 1.2681831104207425e-05,
+      "timestamp": "2026-12-20 14:08"
+    },
+    {
+      "rank": 12,
+      "name": "Algorand",
+      "symbol": "ALGO",
+      "price_btc": 2.2828147872172347e-06,
+      "timestamp": "2026-12-20 14:08"
+    },
+    {
+      "rank": 13,
+      "name": "SPX6900",
+      "symbol": "SPX",
+      "price_btc": 5.472180597777884e-06,
+      "timestamp": "2026-12-20 14:08"
+    },
+    {
+      "rank": 14,
+      "name": "NEAR Protocol",
+      "symbol": "NEAR",
+      "price_btc": 5.033283239647095e-05,
+      "timestamp": "2026-12-20 14:08"
+    },
+    {
+      "rank": 15,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "price_btc": 0.03275609209412237,
+      "timestamp": "2026-12-20 14:08"
+    }
   ]
 }
