@@ -1049347,5 +1049347,112 @@
       "price_btc": 0.00010965867780283972,
       "timestamp": "2026-12-19 22:50"
     }
+  ],
+  "2026-12-20 01:43": [
+    {
+      "rank": 1,
+      "name": "NATIX Network",
+      "symbol": "NATIX",
+      "price_btc": 5.056115664949061e-09,
+      "timestamp": "2026-12-20 01:43"
+    },
+    {
+      "rank": 2,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.0012779903440694915,
+      "timestamp": "2026-12-20 01:43"
+    },
+    {
+      "rank": 3,
+      "name": "Starknet",
+      "symbol": "STRK",
+      "price_btc": 9.419799235732401e-07,
+      "timestamp": "2026-12-20 01:43"
+    },
+    {
+      "rank": 4,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 0.9996715177777253,
+      "timestamp": "2026-12-20 01:43"
+    },
+    {
+      "rank": 5,
+      "name": "Ethena",
+      "symbol": "ENA",
+      "price_btc": 2.796725854337328e-06,
+      "timestamp": "2026-12-20 01:43"
+    },
+    {
+      "rank": 6,
+      "name": "Pons",
+      "symbol": "PONS",
+      "price_btc": 3.440732499186627e-06,
+      "timestamp": "2026-12-20 01:43"
+    },
+    {
+      "rank": 7,
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "price_btc": 0.0014190770824171685,
+      "timestamp": "2026-12-20 01:43"
+    },
+    {
+      "rank": 8,
+      "name": "Monero",
+      "symbol": "XMR",
+      "price_btc": 0.008031373303816206,
+      "timestamp": "2026-12-20 01:43"
+    },
+    {
+      "rank": 9,
+      "name": "Pump.fun",
+      "symbol": "PUMP",
+      "price_btc": 6.188727138559004e-08,
+      "timestamp": "2026-12-20 01:43"
+    },
+    {
+      "rank": 10,
+      "name": "Lighter",
+      "symbol": "LIT",
+      "price_btc": 5.5777994637706444e-05,
+      "timestamp": "2026-12-20 01:43"
+    },
+    {
+      "rank": 11,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "price_btc": 0.033294342064258964,
+      "timestamp": "2026-12-20 01:43"
+    },
+    {
+      "rank": 12,
+      "name": "Bittensor",
+      "symbol": "TAO",
+      "price_btc": 0.0037874019176054085,
+      "timestamp": "2026-12-20 01:43"
+    },
+    {
+      "rank": 13,
+      "name": "Uniswap",
+      "symbol": "UNI",
+      "price_btc": 9.573304347644694e-05,
+      "timestamp": "2026-12-20 01:43"
+    },
+    {
+      "rank": 14,
+      "name": "Pearl",
+      "symbol": "PEARL",
+      "price_btc": 3.0891719913398764e-05,
+      "timestamp": "2026-12-20 01:43"
+    },
+    {
+      "rank": 15,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "price_btc": 0.014325370660316299,
+      "timestamp": "2026-12-20 01:43"
+    }
   ]
 }
