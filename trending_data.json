@@ -1049668,5 +1049668,112 @@
       "price_btc": 0.03275609209412237,
       "timestamp": "2026-12-20 14:08"
     }
+  ],
+  "2026-12-20 19:06": [
+    {
+      "rank": 1,
+      "name": "Ondo",
+      "symbol": "ONDO",
+      "price_btc": 4.28288487549581e-06,
+      "timestamp": "2026-12-20 19:06"
+    },
+    {
+      "rank": 2,
+      "name": "Starknet",
+      "symbol": "STRK",
+      "price_btc": 1.1293023408676313e-06,
+      "timestamp": "2026-12-20 19:06"
+    },
+    {
+      "rank": 3,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 0.999883646572229,
+      "timestamp": "2026-12-20 19:06"
+    },
+    {
+      "rank": 4,
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "price_btc": 0.0006720155104349677,
+      "timestamp": "2026-12-20 19:06"
+    },
+    {
+      "rank": 5,
+      "name": "Dogecoin",
+      "symbol": "DOGE",
+      "price_btc": 1.0620129930748034e-06,
+      "timestamp": "2026-12-20 19:06"
+    },
+    {
+      "rank": 6,
+      "name": "Bitway",
+      "symbol": "BTW",
+      "price_btc": 3.939346211731341e-05,
+      "timestamp": "2026-12-20 19:06"
+    },
+    {
+      "rank": 7,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.0012890233514979274,
+      "timestamp": "2026-12-20 19:06"
+    },
+    {
+      "rank": 8,
+      "name": "Ethena",
+      "symbol": "ENA",
+      "price_btc": 2.7238707013824568e-06,
+      "timestamp": "2026-12-20 19:06"
+    },
+    {
+      "rank": 9,
+      "name": "World Liberty Financial",
+      "symbol": "WLFI",
+      "price_btc": 1.463816327874072e-07,
+      "timestamp": "2026-12-20 19:06"
+    },
+    {
+      "rank": 10,
+      "name": "Initia",
+      "symbol": "INIT",
+      "price_btc": 6.991954104046008e-06,
+      "timestamp": "2026-12-20 19:06"
+    },
+    {
+      "rank": 11,
+      "name": "Virtuals Protocol",
+      "symbol": "VIRTUAL",
+      "price_btc": 6.545479282351415e-06,
+      "timestamp": "2026-12-20 19:06"
+    },
+    {
+      "rank": 12,
+      "name": "Algorand",
+      "symbol": "ALGO",
+      "price_btc": 2.435396765274633e-06,
+      "timestamp": "2026-12-20 19:06"
+    },
+    {
+      "rank": 13,
+      "name": "XRP",
+      "symbol": "XRP",
+      "price_btc": 1.6850307385197024e-05,
+      "timestamp": "2026-12-20 19:06"
+    },
+    {
+      "rank": 14,
+      "name": "NEAR Protocol",
+      "symbol": "NEAR",
+      "price_btc": 5.013485568642409e-05,
+      "timestamp": "2026-12-20 19:06"
+    },
+    {
+      "rank": 15,
+      "name": "Pearl",
+      "symbol": "PEARL",
+      "price_btc": 3.210924062904043e-05,
+      "timestamp": "2026-12-20 19:06"
+    }
   ]
 }
