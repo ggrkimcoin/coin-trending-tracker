@@ -1049989,5 +1049989,112 @@
       "price_btc": 8.790061160876496e-06,
       "timestamp": "2026-12-21 04:29"
     }
+  ],
+  "2026-12-21 12:41": [
+    {
+      "rank": 1,
+      "name": "Ondo",
+      "symbol": "ONDO",
+      "price_btc": 3.9404059726037385e-06,
+      "timestamp": "2026-12-21 12:41"
+    },
+    {
+      "rank": 2,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 1.001007274996364,
+      "timestamp": "2026-12-21 12:41"
+    },
+    {
+      "rank": 3,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.0012839368923143835,
+      "timestamp": "2026-12-21 12:41"
+    },
+    {
+      "rank": 4,
+      "name": "Bittensor",
+      "symbol": "TAO",
+      "price_btc": 0.00374293893999279,
+      "timestamp": "2026-12-21 12:41"
+    },
+    {
+      "rank": 5,
+      "name": "HOME",
+      "symbol": "HOME",
+      "price_btc": 1.3457143516321272e-07,
+      "timestamp": "2026-12-21 12:41"
+    },
+    {
+      "rank": 6,
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "price_btc": 0.000671262908666029,
+      "timestamp": "2026-12-21 12:41"
+    },
+    {
+      "rank": 7,
+      "name": "Sui",
+      "symbol": "SUI",
+      "price_btc": 1.2694578987286069e-05,
+      "timestamp": "2026-12-21 12:41"
+    },
+    {
+      "rank": 8,
+      "name": "Starknet",
+      "symbol": "STRK",
+      "price_btc": 1.1462524124413604e-06,
+      "timestamp": "2026-12-21 12:41"
+    },
+    {
+      "rank": 9,
+      "name": "Monad",
+      "symbol": "MON",
+      "price_btc": 1.7498142528002327e-07,
+      "timestamp": "2026-12-21 12:41"
+    },
+    {
+      "rank": 10,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "price_btc": 0.0331656994532775,
+      "timestamp": "2026-12-21 12:41"
+    },
+    {
+      "rank": 11,
+      "name": "Bitway",
+      "symbol": "BTW",
+      "price_btc": 3.269677715235084e-05,
+      "timestamp": "2026-12-21 12:41"
+    },
+    {
+      "rank": 12,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "price_btc": 0.014347402719091362,
+      "timestamp": "2026-12-21 12:41"
+    },
+    {
+      "rank": 13,
+      "name": "Useless Coin",
+      "symbol": "USELESS",
+      "price_btc": 2.6863309898096742e-06,
+      "timestamp": "2026-12-21 12:41"
+    },
+    {
+      "rank": 14,
+      "name": "Uniswap",
+      "symbol": "UNI",
+      "price_btc": 9.765107196869824e-05,
+      "timestamp": "2026-12-21 12:41"
+    },
+    {
+      "rank": 15,
+      "name": "Initia",
+      "symbol": "INIT",
+      "price_btc": 5.733825242149545e-06,
+      "timestamp": "2026-12-21 12:41"
+    }
   ]
 }
