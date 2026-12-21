@@ -1050096,5 +1050096,112 @@
       "price_btc": 5.733825242149545e-06,
       "timestamp": "2026-12-21 12:41"
     }
+  ],
+  "2026-12-21 21:29": [
+    {
+      "rank": 1,
+      "name": "Ondo",
+      "symbol": "ONDO",
+      "price_btc": 3.4602092839529674e-06,
+      "timestamp": "2026-12-21 21:29"
+    },
+    {
+      "rank": 2,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 0.999107255460594,
+      "timestamp": "2026-12-21 21:29"
+    },
+    {
+      "rank": 3,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.0012777532689621574,
+      "timestamp": "2026-12-21 21:29"
+    },
+    {
+      "rank": 4,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "price_btc": 0.013804841865322093,
+      "timestamp": "2026-12-21 21:29"
+    },
+    {
+      "rank": 5,
+      "name": "Starknet",
+      "symbol": "STRK",
+      "price_btc": 1.0784205960087914e-06,
+      "timestamp": "2026-12-21 21:29"
+    },
+    {
+      "rank": 6,
+      "name": "Internet Computer",
+      "symbol": "ICP",
+      "price_btc": 3.210291387784489e-05,
+      "timestamp": "2026-12-21 21:29"
+    },
+    {
+      "rank": 7,
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "price_btc": 0.0014471409002547253,
+      "timestamp": "2026-12-21 21:29"
+    },
+    {
+      "rank": 8,
+      "name": "Bittensor",
+      "symbol": "TAO",
+      "price_btc": 0.003706996015599291,
+      "timestamp": "2026-12-21 21:29"
+    },
+    {
+      "rank": 9,
+      "name": "Ethena",
+      "symbol": "ENA",
+      "price_btc": 2.7032515354790286e-06,
+      "timestamp": "2026-12-21 21:29"
+    },
+    {
+      "rank": 10,
+      "name": "Algorand",
+      "symbol": "ALGO",
+      "price_btc": 2.1778889049849137e-06,
+      "timestamp": "2026-12-21 21:29"
+    },
+    {
+      "rank": 11,
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "price_btc": 0.0006583230738003305,
+      "timestamp": "2026-12-21 21:29"
+    },
+    {
+      "rank": 12,
+      "name": "Aztec",
+      "symbol": "AZTEC",
+      "price_btc": 1.682364217319411e-07,
+      "timestamp": "2026-12-21 21:29"
+    },
+    {
+      "rank": 13,
+      "name": "Pump.fun",
+      "symbol": "PUMP",
+      "price_btc": 5.81406691100837e-08,
+      "timestamp": "2026-12-21 21:29"
+    },
+    {
+      "rank": 14,
+      "name": "Extended",
+      "symbol": "XTEN",
+      "price_btc": 3.896288596362775e-06,
+      "timestamp": "2026-12-21 21:29"
+    },
+    {
+      "rank": 15,
+      "name": "Aero",
+      "symbol": "AERO",
+      "price_btc": 8.609995293848494e-06,
+      "timestamp": "2026-12-21 21:29"
+    }
   ]
 }
