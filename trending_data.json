@@ -1050310,5 +1050310,112 @@
       "price_btc": 0.001271696798326837,
       "timestamp": "2026-12-22 03:04"
     }
+  ],
+  "2026-12-22 11:04": [
+    {
+      "rank": 1,
+      "name": "Ondo",
+      "symbol": "ONDO",
+      "price_btc": 3.4343909381724005e-06,
+      "timestamp": "2026-12-22 11:04"
+    },
+    {
+      "rank": 2,
+      "name": "Sui",
+      "symbol": "SUI",
+      "price_btc": 1.2273199329589009e-05,
+      "timestamp": "2026-12-22 11:04"
+    },
+    {
+      "rank": 3,
+      "name": "Artificial Superintelligence Alliance",
+      "symbol": "FET",
+      "price_btc": 1.758961731829975e-06,
+      "timestamp": "2026-12-22 11:04"
+    },
+    {
+      "rank": 4,
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "price_btc": 0.001448815484831977,
+      "timestamp": "2026-12-22 11:04"
+    },
+    {
+      "rank": 5,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 0.999526133265937,
+      "timestamp": "2026-12-22 11:04"
+    },
+    {
+      "rank": 6,
+      "name": "Initia",
+      "symbol": "INIT",
+      "price_btc": 5.076004410424848e-06,
+      "timestamp": "2026-12-22 11:04"
+    },
+    {
+      "rank": 7,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "price_btc": 0.013523353056440826,
+      "timestamp": "2026-12-22 11:04"
+    },
+    {
+      "rank": 8,
+      "name": "Worldcoin",
+      "symbol": "WLD",
+      "price_btc": 5.6905771001325544e-06,
+      "timestamp": "2026-12-22 11:04"
+    },
+    {
+      "rank": 9,
+      "name": "Starknet",
+      "symbol": "STRK",
+      "price_btc": 1.0178384564321498e-06,
+      "timestamp": "2026-12-22 11:04"
+    },
+    {
+      "rank": 10,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.001265952314175024,
+      "timestamp": "2026-12-22 11:04"
+    },
+    {
+      "rank": 11,
+      "name": "Useless Coin",
+      "symbol": "USELESS",
+      "price_btc": 2.4211722700146674e-06,
+      "timestamp": "2026-12-22 11:04"
+    },
+    {
+      "rank": 12,
+      "name": "Pearl",
+      "symbol": "PEARL",
+      "price_btc": 3.1519402842063494e-05,
+      "timestamp": "2026-12-22 11:04"
+    },
+    {
+      "rank": 13,
+      "name": "Monad",
+      "symbol": "MON",
+      "price_btc": 1.634412815418873e-07,
+      "timestamp": "2026-12-22 11:04"
+    },
+    {
+      "rank": 14,
+      "name": "Derive",
+      "symbol": "DRV",
+      "price_btc": 6.8540396222539175e-06,
+      "timestamp": "2026-12-22 11:04"
+    },
+    {
+      "rank": 15,
+      "name": "Ethena",
+      "symbol": "ENA",
+      "price_btc": 2.634865957119089e-06,
+      "timestamp": "2026-12-22 11:04"
+    }
   ]
 }
