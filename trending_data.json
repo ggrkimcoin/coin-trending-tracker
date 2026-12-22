@@ -1050203,5 +1050203,112 @@
       "price_btc": 8.609995293848494e-06,
       "timestamp": "2026-12-21 21:29"
     }
+  ],
+  "2026-12-22 03:04": [
+    {
+      "rank": 1,
+      "name": "Ondo",
+      "symbol": "ONDO",
+      "price_btc": 3.4310179419584466e-06,
+      "timestamp": "2026-12-22 03:04"
+    },
+    {
+      "rank": 2,
+      "name": "GenLayer",
+      "symbol": "GEN",
+      "price_btc": 8.478083809441065e-07,
+      "timestamp": "2026-12-22 03:04"
+    },
+    {
+      "rank": 3,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 0.9989147725122446,
+      "timestamp": "2026-12-22 03:04"
+    },
+    {
+      "rank": 4,
+      "name": "Starknet",
+      "symbol": "STRK",
+      "price_btc": 1.0613473390950174e-06,
+      "timestamp": "2026-12-22 03:04"
+    },
+    {
+      "rank": 5,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "price_btc": 0.013649973754021718,
+      "timestamp": "2026-12-22 03:04"
+    },
+    {
+      "rank": 6,
+      "name": "Bittensor",
+      "symbol": "TAO",
+      "price_btc": 0.003691222817001388,
+      "timestamp": "2026-12-22 03:04"
+    },
+    {
+      "rank": 7,
+      "name": "Uniswap",
+      "symbol": "UNI",
+      "price_btc": 9.523991857214783e-05,
+      "timestamp": "2026-12-22 03:04"
+    },
+    {
+      "rank": 8,
+      "name": "LayerZero",
+      "symbol": "ZRO",
+      "price_btc": 1.4232477717482335e-05,
+      "timestamp": "2026-12-22 03:04"
+    },
+    {
+      "rank": 9,
+      "name": "Injective",
+      "symbol": "INJ",
+      "price_btc": 0.00010925088680374071,
+      "timestamp": "2026-12-22 03:04"
+    },
+    {
+      "rank": 10,
+      "name": "Artificial Superintelligence Alliance",
+      "symbol": "FET",
+      "price_btc": 1.7862847791330038e-06,
+      "timestamp": "2026-12-22 03:04"
+    },
+    {
+      "rank": 11,
+      "name": "Sui",
+      "symbol": "SUI",
+      "price_btc": 1.228955753096288e-05,
+      "timestamp": "2026-12-22 03:04"
+    },
+    {
+      "rank": 12,
+      "name": "PHALA",
+      "symbol": "PHA",
+      "price_btc": 5.868981644497198e-07,
+      "timestamp": "2026-12-22 03:04"
+    },
+    {
+      "rank": 13,
+      "name": "Lighter",
+      "symbol": "LIT",
+      "price_btc": 5.197963705049193e-05,
+      "timestamp": "2026-12-22 03:04"
+    },
+    {
+      "rank": 14,
+      "name": "ORDI",
+      "symbol": "ORDI",
+      "price_btc": 4.771093308352464e-05,
+      "timestamp": "2026-12-22 03:04"
+    },
+    {
+      "rank": 15,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.001271696798326837,
+      "timestamp": "2026-12-22 03:04"
+    }
   ]
 }
