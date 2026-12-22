@@ -1050417,5 +1050417,112 @@
       "price_btc": 2.634865957119089e-06,
       "timestamp": "2026-12-22 11:04"
     }
+  ],
+  "2026-12-22 18:52": [
+    {
+      "rank": 1,
+      "name": "Ondo",
+      "symbol": "ONDO",
+      "price_btc": 3.3921494772033645e-06,
+      "timestamp": "2026-12-22 18:52"
+    },
+    {
+      "rank": 2,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 1.000435703612989,
+      "timestamp": "2026-12-22 18:52"
+    },
+    {
+      "rank": 3,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "price_btc": 0.03252587748671675,
+      "timestamp": "2026-12-22 18:52"
+    },
+    {
+      "rank": 4,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "price_btc": 0.013178120760129742,
+      "timestamp": "2026-12-22 18:52"
+    },
+    {
+      "rank": 5,
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "price_btc": 0.0006321704984892348,
+      "timestamp": "2026-12-22 18:52"
+    },
+    {
+      "rank": 6,
+      "name": "Canton",
+      "symbol": "CC",
+      "price_btc": 1.8531817195133803e-06,
+      "timestamp": "2026-12-22 18:52"
+    },
+    {
+      "rank": 7,
+      "name": "HOME",
+      "symbol": "HOME",
+      "price_btc": 1.637552611774462e-07,
+      "timestamp": "2026-12-22 18:52"
+    },
+    {
+      "rank": 8,
+      "name": "Bittensor",
+      "symbol": "TAO",
+      "price_btc": 0.0035923050115185995,
+      "timestamp": "2026-12-22 18:52"
+    },
+    {
+      "rank": 9,
+      "name": "Pearl",
+      "symbol": "PEARL",
+      "price_btc": 3.117014456378004e-05,
+      "timestamp": "2026-12-22 18:52"
+    },
+    {
+      "rank": 10,
+      "name": "Surplus intelligence",
+      "symbol": "SURPLUS",
+      "price_btc": 5.272404571331739e-09,
+      "timestamp": "2026-12-22 18:52"
+    },
+    {
+      "rank": 11,
+      "name": "Sui",
+      "symbol": "SUI",
+      "price_btc": 1.21301401715398e-05,
+      "timestamp": "2026-12-22 18:52"
+    },
+    {
+      "rank": 12,
+      "name": "Starknet",
+      "symbol": "STRK",
+      "price_btc": 1.074463193656502e-06,
+      "timestamp": "2026-12-22 18:52"
+    },
+    {
+      "rank": 13,
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "price_btc": 0.0014282310160462401,
+      "timestamp": "2026-12-22 18:52"
+    },
+    {
+      "rank": 14,
+      "name": "peaq",
+      "symbol": "PEAQ",
+      "price_btc": 3.5375500004388343e-07,
+      "timestamp": "2026-12-22 18:52"
+    },
+    {
+      "rank": 15,
+      "name": "Aptos",
+      "symbol": "APT",
+      "price_btc": 7.388456398761494e-06,
+      "timestamp": "2026-12-22 18:52"
+    }
   ]
 }
