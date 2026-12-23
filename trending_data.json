@@ -1050845,5 +1050845,112 @@
       "price_btc": 1.620727108715899e-05,
       "timestamp": "2026-12-23 13:15"
     }
+  ],
+  "2026-12-23 19:48": [
+    {
+      "rank": 1,
+      "name": "Ondo",
+      "symbol": "ONDO",
+      "price_btc": 3.4343401231379527e-06,
+      "timestamp": "2026-12-23 19:48"
+    },
+    {
+      "rank": 2,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "price_btc": 0.015266125927434565,
+      "timestamp": "2026-12-23 19:48"
+    },
+    {
+      "rank": 3,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 0.9991282980893699,
+      "timestamp": "2026-12-23 19:48"
+    },
+    {
+      "rank": 4,
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "price_btc": 0.0006569918431261756,
+      "timestamp": "2026-12-23 19:48"
+    },
+    {
+      "rank": 5,
+      "name": "Injective",
+      "symbol": "INJ",
+      "price_btc": 0.00010448865089296367,
+      "timestamp": "2026-12-23 19:48"
+    },
+    {
+      "rank": 6,
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "price_btc": 0.0014606668260502731,
+      "timestamp": "2026-12-23 19:48"
+    },
+    {
+      "rank": 7,
+      "name": "World Liberty Financial",
+      "symbol": "WLFI",
+      "price_btc": 1.3965503009118002e-07,
+      "timestamp": "2026-12-23 19:48"
+    },
+    {
+      "rank": 8,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.0012578487927818638,
+      "timestamp": "2026-12-23 19:48"
+    },
+    {
+      "rank": 9,
+      "name": "Bittensor",
+      "symbol": "TAO",
+      "price_btc": 0.0035549888484481844,
+      "timestamp": "2026-12-23 19:48"
+    },
+    {
+      "rank": 10,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "price_btc": 0.03214739772703393,
+      "timestamp": "2026-12-23 19:48"
+    },
+    {
+      "rank": 11,
+      "name": "Monad",
+      "symbol": "MON",
+      "price_btc": 1.752017660072486e-07,
+      "timestamp": "2026-12-23 19:48"
+    },
+    {
+      "rank": 12,
+      "name": "Ethena",
+      "symbol": "ENA",
+      "price_btc": 2.7262411165589955e-06,
+      "timestamp": "2026-12-23 19:48"
+    },
+    {
+      "rank": 13,
+      "name": "Orbio.so",
+      "symbol": "ORBIO",
+      "price_btc": 3.1883868410746694e-07,
+      "timestamp": "2026-12-23 19:48"
+    },
+    {
+      "rank": 14,
+      "name": "Starknet",
+      "symbol": "STRK",
+      "price_btc": 1.1757520138227823e-06,
+      "timestamp": "2026-12-23 19:48"
+    },
+    {
+      "rank": 15,
+      "name": "LayerZero",
+      "symbol": "ZRO",
+      "price_btc": 1.3228119735673412e-05,
+      "timestamp": "2026-12-23 19:48"
+    }
   ]
 }
