@@ -1050952,5 +1050952,112 @@
       "price_btc": 1.3228119735673412e-05,
       "timestamp": "2026-12-23 19:48"
     }
+  ],
+  "2026-12-23 23:59": [
+    {
+      "rank": 1,
+      "name": "Official Trump",
+      "symbol": "TRUMP",
+      "price_btc": 1.629869713224517e-05,
+      "timestamp": "2026-12-23 23:59"
+    },
+    {
+      "rank": 2,
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "price_btc": 0.0006852681460908763,
+      "timestamp": "2026-12-23 23:59"
+    },
+    {
+      "rank": 3,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.0012579210306426169,
+      "timestamp": "2026-12-23 23:59"
+    },
+    {
+      "rank": 4,
+      "name": "Ondo",
+      "symbol": "ONDO",
+      "price_btc": 3.443383794582874e-06,
+      "timestamp": "2026-12-23 23:59"
+    },
+    {
+      "rank": 5,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "price_btc": 0.015196608131753457,
+      "timestamp": "2026-12-23 23:59"
+    },
+    {
+      "rank": 6,
+      "name": "Starknet",
+      "symbol": "STRK",
+      "price_btc": 1.1717476803789874e-06,
+      "timestamp": "2026-12-23 23:59"
+    },
+    {
+      "rank": 7,
+      "name": "Ethena",
+      "symbol": "ENA",
+      "price_btc": 2.676751823409761e-06,
+      "timestamp": "2026-12-23 23:59"
+    },
+    {
+      "rank": 8,
+      "name": "Pi Network",
+      "symbol": "PI",
+      "price_btc": 1.1361339962374198e-06,
+      "timestamp": "2026-12-23 23:59"
+    },
+    {
+      "rank": 9,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 0.999493733233991,
+      "timestamp": "2026-12-23 23:59"
+    },
+    {
+      "rank": 10,
+      "name": "World Liberty Financial",
+      "symbol": "WLFI",
+      "price_btc": 1.3998863523208393e-07,
+      "timestamp": "2026-12-23 23:59"
+    },
+    {
+      "rank": 11,
+      "name": "AntSeed",
+      "symbol": "ANTS",
+      "price_btc": 7.788437005209216e-06,
+      "timestamp": "2026-12-23 23:59"
+    },
+    {
+      "rank": 12,
+      "name": "Worldcoin",
+      "symbol": "WLD",
+      "price_btc": 5.4882441375866065e-06,
+      "timestamp": "2026-12-23 23:59"
+    },
+    {
+      "rank": 13,
+      "name": "Monero",
+      "symbol": "XMR",
+      "price_btc": 0.008046520661441322,
+      "timestamp": "2026-12-23 23:59"
+    },
+    {
+      "rank": 14,
+      "name": "The Sandbox",
+      "symbol": "SAND",
+      "price_btc": 5.909076166143422e-07,
+      "timestamp": "2026-12-23 23:59"
+    },
+    {
+      "rank": 15,
+      "name": "Chainlink",
+      "symbol": "LINK",
+      "price_btc": 0.0001638611490937962,
+      "timestamp": "2026-12-23 23:59"
+    }
   ]
 }
