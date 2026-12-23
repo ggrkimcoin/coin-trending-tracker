@@ -1050738,5 +1050738,112 @@
       "price_btc": 0.0006262306454099761,
       "timestamp": "2026-12-23 05:08"
     }
+  ],
+  "2026-12-23 13:15": [
+    {
+      "rank": 1,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "price_btc": 0.01549342503317508,
+      "timestamp": "2026-12-23 13:15"
+    },
+    {
+      "rank": 2,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 0.9992806311531915,
+      "timestamp": "2026-12-23 13:15"
+    },
+    {
+      "rank": 3,
+      "name": "Ondo",
+      "symbol": "ONDO",
+      "price_btc": 3.3431020386682465e-06,
+      "timestamp": "2026-12-23 13:15"
+    },
+    {
+      "rank": 4,
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "price_btc": 0.0014034031811221096,
+      "timestamp": "2026-12-23 13:15"
+    },
+    {
+      "rank": 5,
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "price_btc": 0.0006401848859463131,
+      "timestamp": "2026-12-23 13:15"
+    },
+    {
+      "rank": 6,
+      "name": "World Liberty Financial",
+      "symbol": "WLFI",
+      "price_btc": 1.43319105393944e-07,
+      "timestamp": "2026-12-23 13:15"
+    },
+    {
+      "rank": 7,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.00125010684725984,
+      "timestamp": "2026-12-23 13:15"
+    },
+    {
+      "rank": 8,
+      "name": "Pons",
+      "symbol": "PONS",
+      "price_btc": 2.770175749194569e-06,
+      "timestamp": "2026-12-23 13:15"
+    },
+    {
+      "rank": 9,
+      "name": "Chainlink",
+      "symbol": "LINK",
+      "price_btc": 0.00016340004978835032,
+      "timestamp": "2026-12-23 13:15"
+    },
+    {
+      "rank": 10,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "price_btc": 0.032200143846194275,
+      "timestamp": "2026-12-23 13:15"
+    },
+    {
+      "rank": 11,
+      "name": "Pearl",
+      "symbol": "PEARL",
+      "price_btc": 3.053857638680785e-05,
+      "timestamp": "2026-12-23 13:15"
+    },
+    {
+      "rank": 12,
+      "name": "Aster",
+      "symbol": "ASTER",
+      "price_btc": 8.636412812237707e-06,
+      "timestamp": "2026-12-23 13:15"
+    },
+    {
+      "rank": 13,
+      "name": "Jupiter",
+      "symbol": "JUP",
+      "price_btc": 4.089902879520865e-06,
+      "timestamp": "2026-12-23 13:15"
+    },
+    {
+      "rank": 14,
+      "name": "Sui",
+      "symbol": "SUI",
+      "price_btc": 1.1970699122383753e-05,
+      "timestamp": "2026-12-23 13:15"
+    },
+    {
+      "rank": 15,
+      "name": "XRP",
+      "symbol": "XRP",
+      "price_btc": 1.620727108715899e-05,
+      "timestamp": "2026-12-23 13:15"
+    }
   ]
 }
