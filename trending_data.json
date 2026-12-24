@@ -1051059,5 +1051059,112 @@
       "price_btc": 0.0001638611490937962,
       "timestamp": "2026-12-23 23:59"
     }
+  ],
+  "2026-12-24 05:51": [
+    {
+      "rank": 1,
+      "name": "Ondo",
+      "symbol": "ONDO",
+      "price_btc": 3.4847284609227613e-06,
+      "timestamp": "2026-12-24 05:51"
+    },
+    {
+      "rank": 2,
+      "name": "Toshi",
+      "symbol": "TOSHI",
+      "price_btc": 1.5424668357673473e-09,
+      "timestamp": "2026-12-24 05:51"
+    },
+    {
+      "rank": 3,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "price_btc": 0.015226861490929942,
+      "timestamp": "2026-12-24 05:51"
+    },
+    {
+      "rank": 4,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 1.001129720102318,
+      "timestamp": "2026-12-24 05:51"
+    },
+    {
+      "rank": 5,
+      "name": "Algorand",
+      "symbol": "ALGO",
+      "price_btc": 2.3066736895949695e-06,
+      "timestamp": "2026-12-24 05:51"
+    },
+    {
+      "rank": 6,
+      "name": "Arbitrum",
+      "symbol": "ARB",
+      "price_btc": 2.2605542728372787e-06,
+      "timestamp": "2026-12-24 05:51"
+    },
+    {
+      "rank": 7,
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "price_btc": 0.0014578472804506054,
+      "timestamp": "2026-12-24 05:51"
+    },
+    {
+      "rank": 8,
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "price_btc": 0.0006784560792499749,
+      "timestamp": "2026-12-24 05:51"
+    },
+    {
+      "rank": 9,
+      "name": "SkyAI",
+      "symbol": "SKYAI",
+      "price_btc": 1.9829549385986525e-06,
+      "timestamp": "2026-12-24 05:51"
+    },
+    {
+      "rank": 10,
+      "name": "Pi Network",
+      "symbol": "PI",
+      "price_btc": 1.1506093655086357e-06,
+      "timestamp": "2026-12-24 05:51"
+    },
+    {
+      "rank": 11,
+      "name": "Notcoin",
+      "symbol": "NOT",
+      "price_btc": 6.024090166708026e-09,
+      "timestamp": "2026-12-24 05:51"
+    },
+    {
+      "rank": 12,
+      "name": "Aave",
+      "symbol": "AAVE",
+      "price_btc": 0.0019436364838576825,
+      "timestamp": "2026-12-24 05:51"
+    },
+    {
+      "rank": 13,
+      "name": "Chainlink",
+      "symbol": "LINK",
+      "price_btc": 0.00016350703130286272,
+      "timestamp": "2026-12-24 05:51"
+    },
+    {
+      "rank": 14,
+      "name": "Avalanche",
+      "symbol": "AVAX",
+      "price_btc": 0.00012322206585228752,
+      "timestamp": "2026-12-24 05:51"
+    },
+    {
+      "rank": 15,
+      "name": "XRP",
+      "symbol": "XRP",
+      "price_btc": 1.6554208450020805e-05,
+      "timestamp": "2026-12-24 05:51"
+    }
   ]
 }
