@@ -1051166,5 +1051166,112 @@
       "price_btc": 1.6554208450020805e-05,
       "timestamp": "2026-12-24 05:51"
     }
+  ],
+  "2026-12-24 13:26": [
+    {
+      "rank": 1,
+      "name": "Official Trump",
+      "symbol": "TRUMP",
+      "price_btc": 1.5706444094595894e-05,
+      "timestamp": "2026-12-24 13:26"
+    },
+    {
+      "rank": 2,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.001245633030087036,
+      "timestamp": "2026-12-24 13:26"
+    },
+    {
+      "rank": 3,
+      "name": "Zilliqa",
+      "symbol": "ZIL",
+      "price_btc": 2.7610316464154774e-08,
+      "timestamp": "2026-12-24 13:26"
+    },
+    {
+      "rank": 4,
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "price_btc": 0.0006994349004670021,
+      "timestamp": "2026-12-24 13:26"
+    },
+    {
+      "rank": 5,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "price_btc": 0.015436036350435275,
+      "timestamp": "2026-12-24 13:26"
+    },
+    {
+      "rank": 6,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 0.9993382851699132,
+      "timestamp": "2026-12-24 13:26"
+    },
+    {
+      "rank": 7,
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "price_btc": 0.001422469333900981,
+      "timestamp": "2026-12-24 13:26"
+    },
+    {
+      "rank": 8,
+      "name": "Bittensor",
+      "symbol": "TAO",
+      "price_btc": 0.0034926821373241646,
+      "timestamp": "2026-12-24 13:26"
+    },
+    {
+      "rank": 9,
+      "name": "Pearl",
+      "symbol": "PEARL",
+      "price_btc": 2.8991122803603238e-05,
+      "timestamp": "2026-12-24 13:26"
+    },
+    {
+      "rank": 10,
+      "name": "Pump.fun",
+      "symbol": "PUMP",
+      "price_btc": 6.181019672575288e-08,
+      "timestamp": "2026-12-24 13:26"
+    },
+    {
+      "rank": 11,
+      "name": "Starknet",
+      "symbol": "STRK",
+      "price_btc": 1.2360007412724491e-06,
+      "timestamp": "2026-12-24 13:26"
+    },
+    {
+      "rank": 12,
+      "name": "XRP",
+      "symbol": "XRP",
+      "price_btc": 1.627068335384773e-05,
+      "timestamp": "2026-12-24 13:26"
+    },
+    {
+      "rank": 13,
+      "name": "Aero",
+      "symbol": "AERO",
+      "price_btc": 8.191526556886926e-06,
+      "timestamp": "2026-12-24 13:26"
+    },
+    {
+      "rank": 14,
+      "name": "Aave",
+      "symbol": "AAVE",
+      "price_btc": 0.0019447960164943126,
+      "timestamp": "2026-12-24 13:26"
+    },
+    {
+      "rank": 15,
+      "name": "Render",
+      "symbol": "RENDER",
+      "price_btc": 2.1760593371697902e-05,
+      "timestamp": "2026-12-24 13:26"
+    }
   ]
 }
