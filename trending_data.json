@@ -1051380,5 +1051380,112 @@
       "price_btc": 4.9117854234696835e-06,
       "timestamp": "2026-12-24 19:49"
     }
+  ],
+  "2026-12-24 23:57": [
+    {
+      "rank": 1,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 1.0001113273873348,
+      "timestamp": "2026-12-24 23:57"
+    },
+    {
+      "rank": 2,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "price_btc": 0.016420073185072104,
+      "timestamp": "2026-12-24 23:57"
+    },
+    {
+      "rank": 3,
+      "name": "Starknet",
+      "symbol": "STRK",
+      "price_btc": 1.3445525064941045e-06,
+      "timestamp": "2026-12-24 23:57"
+    },
+    {
+      "rank": 4,
+      "name": "XRP",
+      "symbol": "XRP",
+      "price_btc": 1.6465434272752618e-05,
+      "timestamp": "2026-12-24 23:57"
+    },
+    {
+      "rank": 5,
+      "name": "Backpack",
+      "symbol": "BP",
+      "price_btc": 1.3401938544465135e-05,
+      "timestamp": "2026-12-24 23:57"
+    },
+    {
+      "rank": 6,
+      "name": "Pendle",
+      "symbol": "PENDLE",
+      "price_btc": 1.9103314361820324e-05,
+      "timestamp": "2026-12-24 23:57"
+    },
+    {
+      "rank": 7,
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "price_btc": 0.0006775599700379948,
+      "timestamp": "2026-12-24 23:57"
+    },
+    {
+      "rank": 8,
+      "name": "KUB Coin",
+      "symbol": "KUB",
+      "price_btc": 6.988154155439477e-06,
+      "timestamp": "2026-12-24 23:57"
+    },
+    {
+      "rank": 9,
+      "name": "Arbitrum",
+      "symbol": "ARB",
+      "price_btc": 2.1977703331843307e-06,
+      "timestamp": "2026-12-24 23:57"
+    },
+    {
+      "rank": 10,
+      "name": "AntSeed",
+      "symbol": "ANTS",
+      "price_btc": 9.982620722157446e-06,
+      "timestamp": "2026-12-24 23:57"
+    },
+    {
+      "rank": 11,
+      "name": "Useless Coin",
+      "symbol": "USELESS",
+      "price_btc": 2.410219107074074e-06,
+      "timestamp": "2026-12-24 23:57"
+    },
+    {
+      "rank": 12,
+      "name": "SkyAI",
+      "symbol": "SKYAI",
+      "price_btc": 1.560871608095191e-06,
+      "timestamp": "2026-12-24 23:57"
+    },
+    {
+      "rank": 13,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "price_btc": 0.031685889919370276,
+      "timestamp": "2026-12-24 23:57"
+    },
+    {
+      "rank": 14,
+      "name": "Pearl",
+      "symbol": "PEARL",
+      "price_btc": 2.9279355975506923e-05,
+      "timestamp": "2026-12-24 23:57"
+    },
+    {
+      "rank": 15,
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "price_btc": 0.001427918593977306,
+      "timestamp": "2026-12-24 23:57"
+    }
   ]
 }
