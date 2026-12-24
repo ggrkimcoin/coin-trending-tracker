@@ -1051273,5 +1051273,112 @@
       "price_btc": 2.1760593371697902e-05,
       "timestamp": "2026-12-24 13:26"
     }
+  ],
+  "2026-12-24 19:49": [
+    {
+      "rank": 1,
+      "name": "Official Trump",
+      "symbol": "TRUMP",
+      "price_btc": 1.544304373367249e-05,
+      "timestamp": "2026-12-24 19:49"
+    },
+    {
+      "rank": 2,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 0.9974053702529189,
+      "timestamp": "2026-12-24 19:49"
+    },
+    {
+      "rank": 3,
+      "name": "Starknet",
+      "symbol": "STRK",
+      "price_btc": 1.3303658020270555e-06,
+      "timestamp": "2026-12-24 19:49"
+    },
+    {
+      "rank": 4,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "price_btc": 0.015581466139497594,
+      "timestamp": "2026-12-24 19:49"
+    },
+    {
+      "rank": 5,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.0012329921987781721,
+      "timestamp": "2026-12-24 19:49"
+    },
+    {
+      "rank": 6,
+      "name": "NEAR Protocol",
+      "symbol": "NEAR",
+      "price_btc": 4.512370074941381e-05,
+      "timestamp": "2026-12-24 19:49"
+    },
+    {
+      "rank": 7,
+      "name": "Bitway",
+      "symbol": "BTW",
+      "price_btc": 2.1358051349588326e-05,
+      "timestamp": "2026-12-24 19:49"
+    },
+    {
+      "rank": 8,
+      "name": "XRP",
+      "symbol": "XRP",
+      "price_btc": 1.6426341334922378e-05,
+      "timestamp": "2026-12-24 19:49"
+    },
+    {
+      "rank": 9,
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "price_btc": 0.0006840439160478764,
+      "timestamp": "2026-12-24 19:49"
+    },
+    {
+      "rank": 10,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "price_btc": 0.031651626191313106,
+      "timestamp": "2026-12-24 19:49"
+    },
+    {
+      "rank": 11,
+      "name": "Lighter",
+      "symbol": "LIT",
+      "price_btc": 5.028945177781268e-05,
+      "timestamp": "2026-12-24 19:49"
+    },
+    {
+      "rank": 12,
+      "name": "Ondo",
+      "symbol": "ONDO",
+      "price_btc": 3.3195720818272376e-06,
+      "timestamp": "2026-12-24 19:49"
+    },
+    {
+      "rank": 13,
+      "name": "Morpho",
+      "symbol": "MORPHO",
+      "price_btc": 3.127731671840826e-05,
+      "timestamp": "2026-12-24 19:49"
+    },
+    {
+      "rank": 14,
+      "name": "Zilliqa",
+      "symbol": "ZIL",
+      "price_btc": 2.2427102790379452e-08,
+      "timestamp": "2026-12-24 19:49"
+    },
+    {
+      "rank": 15,
+      "name": "Celestia",
+      "symbol": "TIA",
+      "price_btc": 4.9117854234696835e-06,
+      "timestamp": "2026-12-24 19:49"
+    }
   ]
 }
