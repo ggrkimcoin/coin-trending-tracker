@@ -1051487,5 +1051487,112 @@
       "price_btc": 0.001427918593977306,
       "timestamp": "2026-12-24 23:57"
     }
+  ],
+  "2026-12-25 05:32": [
+    {
+      "rank": 1,
+      "name": "Starknet",
+      "symbol": "STRK",
+      "price_btc": 1.3353242952118206e-06,
+      "timestamp": "2026-12-25 05:32"
+    },
+    {
+      "rank": 2,
+      "name": "GALA",
+      "symbol": "GALA",
+      "price_btc": 1.8658539799341648e-08,
+      "timestamp": "2026-12-25 05:32"
+    },
+    {
+      "rank": 3,
+      "name": "Lighter",
+      "symbol": "LIT",
+      "price_btc": 5.0918273621809885e-05,
+      "timestamp": "2026-12-25 05:32"
+    },
+    {
+      "rank": 4,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 1.001215884038308,
+      "timestamp": "2026-12-25 05:32"
+    },
+    {
+      "rank": 5,
+      "name": "Ethena",
+      "symbol": "ENA",
+      "price_btc": 2.7255127090822882e-06,
+      "timestamp": "2026-12-25 05:32"
+    },
+    {
+      "rank": 6,
+      "name": "Bittensor",
+      "symbol": "TAO",
+      "price_btc": 0.003405442823083436,
+      "timestamp": "2026-12-25 05:32"
+    },
+    {
+      "rank": 7,
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "price_btc": 0.0006666096854056393,
+      "timestamp": "2026-12-25 05:32"
+    },
+    {
+      "rank": 8,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.0012417990949940424,
+      "timestamp": "2026-12-25 05:32"
+    },
+    {
+      "rank": 9,
+      "name": "Pendle",
+      "symbol": "PENDLE",
+      "price_btc": 1.903237129160319e-05,
+      "timestamp": "2026-12-25 05:32"
+    },
+    {
+      "rank": 10,
+      "name": "Anonymous Cat",
+      "symbol": "ZCAT",
+      "price_btc": 3.544725443045459e-07,
+      "timestamp": "2026-12-25 05:32"
+    },
+    {
+      "rank": 11,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "price_btc": 0.03166248837208093,
+      "timestamp": "2026-12-25 05:32"
+    },
+    {
+      "rank": 12,
+      "name": "Monad",
+      "symbol": "MON",
+      "price_btc": 1.7706600203416093e-07,
+      "timestamp": "2026-12-25 05:32"
+    },
+    {
+      "rank": 13,
+      "name": "Aave",
+      "symbol": "AAVE",
+      "price_btc": 0.0019112365205905706,
+      "timestamp": "2026-12-25 05:32"
+    },
+    {
+      "rank": 14,
+      "name": "Akash Network",
+      "symbol": "AKT",
+      "price_btc": 7.339840772430148e-06,
+      "timestamp": "2026-12-25 05:32"
+    },
+    {
+      "rank": 15,
+      "name": "Pepe",
+      "symbol": "PEPE",
+      "price_btc": 7.859003310381586e-11,
+      "timestamp": "2026-12-25 05:32"
+    }
   ]
 }
