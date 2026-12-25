@@ -1051594,5 +1051594,112 @@
       "price_btc": 7.859003310381586e-11,
       "timestamp": "2026-12-25 05:32"
     }
+  ],
+  "2026-12-25 13:14": [
+    {
+      "rank": 1,
+      "name": "Official Trump",
+      "symbol": "TRUMP",
+      "price_btc": 1.541666675439872e-05,
+      "timestamp": "2026-12-25 13:14"
+    },
+    {
+      "rank": 2,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 0.9934227288366775,
+      "timestamp": "2026-12-25 13:14"
+    },
+    {
+      "rank": 3,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.0012324578919431686,
+      "timestamp": "2026-12-25 13:14"
+    },
+    {
+      "rank": 4,
+      "name": "Ondo",
+      "symbol": "ONDO",
+      "price_btc": 3.2046092248514e-06,
+      "timestamp": "2026-12-25 13:14"
+    },
+    {
+      "rank": 5,
+      "name": "Uniswap",
+      "symbol": "UNI",
+      "price_btc": 8.95470763160826e-05,
+      "timestamp": "2026-12-25 13:14"
+    },
+    {
+      "rank": 6,
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "price_btc": 0.0006503453364043877,
+      "timestamp": "2026-12-25 13:14"
+    },
+    {
+      "rank": 7,
+      "name": "AntSeed",
+      "symbol": "ANTS",
+      "price_btc": 1.3400906820968507e-05,
+      "timestamp": "2026-12-25 13:14"
+    },
+    {
+      "rank": 8,
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "price_btc": 0.0013834616213332495,
+      "timestamp": "2026-12-25 13:14"
+    },
+    {
+      "rank": 9,
+      "name": "Starknet",
+      "symbol": "STRK",
+      "price_btc": 1.270205038982091e-06,
+      "timestamp": "2026-12-25 13:14"
+    },
+    {
+      "rank": 10,
+      "name": "Sui",
+      "symbol": "SUI",
+      "price_btc": 1.1816150245671232e-05,
+      "timestamp": "2026-12-25 13:14"
+    },
+    {
+      "rank": 11,
+      "name": "Algorand",
+      "symbol": "ALGO",
+      "price_btc": 2.136200661334558e-06,
+      "timestamp": "2026-12-25 13:14"
+    },
+    {
+      "rank": 12,
+      "name": "Virtuals Protocol",
+      "symbol": "VIRTUAL",
+      "price_btc": 6.527602279868921e-06,
+      "timestamp": "2026-12-25 13:14"
+    },
+    {
+      "rank": 13,
+      "name": "Stellar",
+      "symbol": "XLM",
+      "price_btc": 2.376961514690434e-06,
+      "timestamp": "2026-12-25 13:14"
+    },
+    {
+      "rank": 14,
+      "name": "Monad",
+      "symbol": "MON",
+      "price_btc": 1.787756720341106e-07,
+      "timestamp": "2026-12-25 13:14"
+    },
+    {
+      "rank": 15,
+      "name": "Bittensor",
+      "symbol": "TAO",
+      "price_btc": 0.003389196364402535,
+      "timestamp": "2026-12-25 13:14"
+    }
   ]
 }
