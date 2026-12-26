@@ -1052129,5 +1052129,112 @@
       "price_btc": 8.655285365880722e-08,
       "timestamp": "2026-12-26 11:31"
     }
+  ],
+  "2026-12-26 17:26": [
+    {
+      "rank": 1,
+      "name": "Official Trump",
+      "symbol": "TRUMP",
+      "price_btc": 1.5173349909618363e-05,
+      "timestamp": "2026-12-26 17:26"
+    },
+    {
+      "rank": 2,
+      "name": "TAU FA",
+      "symbol": "TAUFA",
+      "price_btc": 9.404600484582487e-07,
+      "timestamp": "2026-12-26 17:26"
+    },
+    {
+      "rank": 3,
+      "name": "Bittensor",
+      "symbol": "TAO",
+      "price_btc": 0.0035968702783895955,
+      "timestamp": "2026-12-26 17:26"
+    },
+    {
+      "rank": 4,
+      "name": "XRP",
+      "symbol": "XRP",
+      "price_btc": 1.6269336851378154e-05,
+      "timestamp": "2026-12-26 17:26"
+    },
+    {
+      "rank": 5,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 1.0001438145622579,
+      "timestamp": "2026-12-26 17:26"
+    },
+    {
+      "rank": 6,
+      "name": "Ondo",
+      "symbol": "ONDO",
+      "price_btc": 3.1053277987118376e-06,
+      "timestamp": "2026-12-26 17:26"
+    },
+    {
+      "rank": 7,
+      "name": "Aero",
+      "symbol": "AERO",
+      "price_btc": 8.314656536298135e-06,
+      "timestamp": "2026-12-26 17:26"
+    },
+    {
+      "rank": 8,
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "price_btc": 0.000673807173365702,
+      "timestamp": "2026-12-26 17:26"
+    },
+    {
+      "rank": 9,
+      "name": "Aster",
+      "symbol": "ASTER",
+      "price_btc": 8.074356462844042e-06,
+      "timestamp": "2026-12-26 17:26"
+    },
+    {
+      "rank": 10,
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "price_btc": 0.0014184368548801481,
+      "timestamp": "2026-12-26 17:26"
+    },
+    {
+      "rank": 11,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "price_btc": 0.01630903366613475,
+      "timestamp": "2026-12-26 17:26"
+    },
+    {
+      "rank": 12,
+      "name": "Sui",
+      "symbol": "SUI",
+      "price_btc": 1.1514617179262397e-05,
+      "timestamp": "2026-12-26 17:26"
+    },
+    {
+      "rank": 13,
+      "name": "Pump.fun",
+      "symbol": "PUMP",
+      "price_btc": 6.167827300157861e-08,
+      "timestamp": "2026-12-26 17:26"
+    },
+    {
+      "rank": 14,
+      "name": "Monad",
+      "symbol": "MON",
+      "price_btc": 1.8298307818032022e-07,
+      "timestamp": "2026-12-26 17:26"
+    },
+    {
+      "rank": 15,
+      "name": "peaq",
+      "symbol": "PEAQ",
+      "price_btc": 3.5399562688251207e-07,
+      "timestamp": "2026-12-26 17:26"
+    }
   ]
 }
