@@ -1052022,5 +1052022,112 @@
       "price_btc": 0.0019041817202626794,
       "timestamp": "2026-12-26 04:57"
     }
+  ],
+  "2026-12-26 11:31": [
+    {
+      "rank": 1,
+      "name": "SkyAI",
+      "symbol": "SKYAI",
+      "price_btc": 2.129752502310211e-06,
+      "timestamp": "2026-12-26 11:31"
+    },
+    {
+      "rank": 2,
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "price_btc": 0.0006634211507128334,
+      "timestamp": "2026-12-26 11:31"
+    },
+    {
+      "rank": 3,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "price_btc": 0.031857904913392916,
+      "timestamp": "2026-12-26 11:31"
+    },
+    {
+      "rank": 4,
+      "name": "Official Trump",
+      "symbol": "TRUMP",
+      "price_btc": 1.5312699671292453e-05,
+      "timestamp": "2026-12-26 11:31"
+    },
+    {
+      "rank": 5,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 0.997718386599544,
+      "timestamp": "2026-12-26 11:31"
+    },
+    {
+      "rank": 6,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "price_btc": 0.01633610619367367,
+      "timestamp": "2026-12-26 11:31"
+    },
+    {
+      "rank": 7,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.0012163548104744545,
+      "timestamp": "2026-12-26 11:31"
+    },
+    {
+      "rank": 8,
+      "name": "Movement",
+      "symbol": "MOVE",
+      "price_btc": 1.0581502945149594e-07,
+      "timestamp": "2026-12-26 11:31"
+    },
+    {
+      "rank": 9,
+      "name": "Morpho",
+      "symbol": "MORPHO",
+      "price_btc": 3.164509174766477e-05,
+      "timestamp": "2026-12-26 11:31"
+    },
+    {
+      "rank": 10,
+      "name": "Ondo",
+      "symbol": "ONDO",
+      "price_btc": 3.1420097024162155e-06,
+      "timestamp": "2026-12-26 11:31"
+    },
+    {
+      "rank": 11,
+      "name": "XRP",
+      "symbol": "XRP",
+      "price_btc": 1.6301952551393965e-05,
+      "timestamp": "2026-12-26 11:31"
+    },
+    {
+      "rank": 12,
+      "name": "Lighter",
+      "symbol": "LIT",
+      "price_btc": 5.251214571784562e-05,
+      "timestamp": "2026-12-26 11:31"
+    },
+    {
+      "rank": 13,
+      "name": "Sui",
+      "symbol": "SUI",
+      "price_btc": 1.1607241100528684e-05,
+      "timestamp": "2026-12-26 11:31"
+    },
+    {
+      "rank": 14,
+      "name": "Aero",
+      "symbol": "AERO",
+      "price_btc": 8.36078400383745e-06,
+      "timestamp": "2026-12-26 11:31"
+    },
+    {
+      "rank": 15,
+      "name": "Sahara AI",
+      "symbol": "SAHARA",
+      "price_btc": 8.655285365880722e-08,
+      "timestamp": "2026-12-26 11:31"
+    }
   ]
 }
