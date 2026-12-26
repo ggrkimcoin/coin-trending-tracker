@@ -1051915,5 +1051915,112 @@
       "price_btc": 0.001405545968389757,
       "timestamp": "2026-12-25 23:44"
     }
+  ],
+  "2026-12-26 04:57": [
+    {
+      "rank": 1,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 0.9992171605940916,
+      "timestamp": "2026-12-26 04:57"
+    },
+    {
+      "rank": 2,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.001220443773934414,
+      "timestamp": "2026-12-26 04:57"
+    },
+    {
+      "rank": 3,
+      "name": "Canton",
+      "symbol": "CC",
+      "price_btc": 1.833669463291214e-06,
+      "timestamp": "2026-12-26 04:57"
+    },
+    {
+      "rank": 4,
+      "name": "Bittensor",
+      "symbol": "TAO",
+      "price_btc": 0.003489465378653451,
+      "timestamp": "2026-12-26 04:57"
+    },
+    {
+      "rank": 5,
+      "name": "Pepe",
+      "symbol": "PEPE",
+      "price_btc": 7.943145782744859e-11,
+      "timestamp": "2026-12-26 04:57"
+    },
+    {
+      "rank": 6,
+      "name": "Movement",
+      "symbol": "MOVE",
+      "price_btc": 1.074320953139894e-07,
+      "timestamp": "2026-12-26 04:57"
+    },
+    {
+      "rank": 7,
+      "name": "Uniswap",
+      "symbol": "UNI",
+      "price_btc": 8.924194950492315e-05,
+      "timestamp": "2026-12-26 04:57"
+    },
+    {
+      "rank": 8,
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "price_btc": 0.0006643407111720177,
+      "timestamp": "2026-12-26 04:57"
+    },
+    {
+      "rank": 9,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "price_btc": 0.03179622547504198,
+      "timestamp": "2026-12-26 04:57"
+    },
+    {
+      "rank": 10,
+      "name": "Lighter",
+      "symbol": "LIT",
+      "price_btc": 5.2642491342236125e-05,
+      "timestamp": "2026-12-26 04:57"
+    },
+    {
+      "rank": 11,
+      "name": "AntSeed",
+      "symbol": "ANTS",
+      "price_btc": 1.0481406040052087e-05,
+      "timestamp": "2026-12-26 04:57"
+    },
+    {
+      "rank": 12,
+      "name": "Aztec",
+      "symbol": "AZTEC",
+      "price_btc": 1.6181565381156353e-07,
+      "timestamp": "2026-12-26 04:57"
+    },
+    {
+      "rank": 13,
+      "name": "Collector Crypt",
+      "symbol": "CARDS",
+      "price_btc": 3.0902134490058607e-06,
+      "timestamp": "2026-12-26 04:57"
+    },
+    {
+      "rank": 14,
+      "name": "Dogecoin",
+      "symbol": "DOGE",
+      "price_btc": 1.0038952459937753e-06,
+      "timestamp": "2026-12-26 04:57"
+    },
+    {
+      "rank": 15,
+      "name": "Aave",
+      "symbol": "AAVE",
+      "price_btc": 0.0019041817202626794,
+      "timestamp": "2026-12-26 04:57"
+    }
   ]
 }
