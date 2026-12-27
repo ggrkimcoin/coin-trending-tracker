@@ -1052343,5 +1052343,112 @@
       "price_btc": 5.301840122178592e-06,
       "timestamp": "2026-12-26 21:29"
     }
+  ],
+  "2026-12-27 01:14": [
+    {
+      "rank": 1,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 0.9981763531874592,
+      "timestamp": "2026-12-27 01:14"
+    },
+    {
+      "rank": 2,
+      "name": "Official Trump",
+      "symbol": "TRUMP",
+      "price_btc": 1.5128937037414543e-05,
+      "timestamp": "2026-12-27 01:14"
+    },
+    {
+      "rank": 3,
+      "name": "Bittensor",
+      "symbol": "TAO",
+      "price_btc": 0.0037312090499668563,
+      "timestamp": "2026-12-27 01:14"
+    },
+    {
+      "rank": 4,
+      "name": "Ondo",
+      "symbol": "ONDO",
+      "price_btc": 3.097393979452386e-06,
+      "timestamp": "2026-12-27 01:14"
+    },
+    {
+      "rank": 5,
+      "name": "XRP",
+      "symbol": "XRP",
+      "price_btc": 1.62384200924492e-05,
+      "timestamp": "2026-12-27 01:14"
+    },
+    {
+      "rank": 6,
+      "name": "Pearl",
+      "symbol": "PEARL",
+      "price_btc": 2.9021798837274435e-05,
+      "timestamp": "2026-12-27 01:14"
+    },
+    {
+      "rank": 7,
+      "name": "Pump.fun",
+      "symbol": "PUMP",
+      "price_btc": 6.315290283490996e-08,
+      "timestamp": "2026-12-27 01:14"
+    },
+    {
+      "rank": 8,
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "price_btc": 0.0014049195726419071,
+      "timestamp": "2026-12-27 01:14"
+    },
+    {
+      "rank": 9,
+      "name": "Monad",
+      "symbol": "MON",
+      "price_btc": 1.8154334390510958e-07,
+      "timestamp": "2026-12-27 01:14"
+    },
+    {
+      "rank": 10,
+      "name": "Starknet",
+      "symbol": "STRK",
+      "price_btc": 1.2473632646895702e-06,
+      "timestamp": "2026-12-27 01:14"
+    },
+    {
+      "rank": 11,
+      "name": "STONK",
+      "symbol": "STONK",
+      "price_btc": 1.2808484161821144e-06,
+      "timestamp": "2026-12-27 01:14"
+    },
+    {
+      "rank": 12,
+      "name": "Ethena",
+      "symbol": "ENA",
+      "price_btc": 2.5992770386665922e-06,
+      "timestamp": "2026-12-27 01:14"
+    },
+    {
+      "rank": 13,
+      "name": "Sahara AI",
+      "symbol": "SAHARA",
+      "price_btc": 8.130828066404856e-08,
+      "timestamp": "2026-12-27 01:14"
+    },
+    {
+      "rank": 14,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.0012109736622636603,
+      "timestamp": "2026-12-27 01:14"
+    },
+    {
+      "rank": 15,
+      "name": "Monero",
+      "symbol": "XMR",
+      "price_btc": 0.00782180625485827,
+      "timestamp": "2026-12-27 01:14"
+    }
   ]
 }
