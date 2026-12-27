@@ -1052450,5 +1052450,112 @@
       "price_btc": 0.00782180625485827,
       "timestamp": "2026-12-27 01:14"
     }
+  ],
+  "2026-12-27 08:21": [
+    {
+      "rank": 1,
+      "name": "Magma Finance",
+      "symbol": "MAGMA",
+      "price_btc": 7.650450024555511e-06,
+      "timestamp": "2026-12-27 08:21"
+    },
+    {
+      "rank": 2,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 0.999570670037756,
+      "timestamp": "2026-12-27 08:21"
+    },
+    {
+      "rank": 3,
+      "name": "Pi Network",
+      "symbol": "PI",
+      "price_btc": 1.1494795190463944e-06,
+      "timestamp": "2026-12-27 08:21"
+    },
+    {
+      "rank": 4,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "price_btc": 0.01629826162883496,
+      "timestamp": "2026-12-27 08:21"
+    },
+    {
+      "rank": 5,
+      "name": "Pepe",
+      "symbol": "PEPE",
+      "price_btc": 7.664892923936353e-11,
+      "timestamp": "2026-12-27 08:21"
+    },
+    {
+      "rank": 6,
+      "name": "Ondo",
+      "symbol": "ONDO",
+      "price_btc": 3.0893410516307255e-06,
+      "timestamp": "2026-12-27 08:21"
+    },
+    {
+      "rank": 7,
+      "name": "Sui",
+      "symbol": "SUI",
+      "price_btc": 1.156033206995926e-05,
+      "timestamp": "2026-12-27 08:21"
+    },
+    {
+      "rank": 8,
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "price_btc": 0.0006709462793698261,
+      "timestamp": "2026-12-27 08:21"
+    },
+    {
+      "rank": 9,
+      "name": "Starknet",
+      "symbol": "STRK",
+      "price_btc": 1.310600708975466e-06,
+      "timestamp": "2026-12-27 08:21"
+    },
+    {
+      "rank": 10,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.0012136651125118029,
+      "timestamp": "2026-12-27 08:21"
+    },
+    {
+      "rank": 11,
+      "name": "GenLayer",
+      "symbol": "GEN",
+      "price_btc": 4.858695870679632e-07,
+      "timestamp": "2026-12-27 08:21"
+    },
+    {
+      "rank": 12,
+      "name": "Shiba Inu",
+      "symbol": "SHIB",
+      "price_btc": 6.396721833530973e-11,
+      "timestamp": "2026-12-27 08:21"
+    },
+    {
+      "rank": 13,
+      "name": "Uniswap",
+      "symbol": "UNI",
+      "price_btc": 9.246650929695635e-05,
+      "timestamp": "2026-12-27 08:21"
+    },
+    {
+      "rank": 14,
+      "name": "Quant",
+      "symbol": "QNT",
+      "price_btc": 0.0023730207925909516,
+      "timestamp": "2026-12-27 08:21"
+    },
+    {
+      "rank": 15,
+      "name": "Pearl",
+      "symbol": "PEARL",
+      "price_btc": 2.8809713212233133e-05,
+      "timestamp": "2026-12-27 08:21"
+    }
   ]
 }
