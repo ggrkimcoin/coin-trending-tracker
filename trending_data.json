@@ -1052771,5 +1052771,112 @@
       "price_btc": 0.03203621045673692,
       "timestamp": "2026-12-27 20:26"
     }
+  ],
+  "2026-12-28 00:41": [
+    {
+      "rank": 1,
+      "name": "Pump.fun",
+      "symbol": "PUMP",
+      "price_btc": 6.741833019134312e-08,
+      "timestamp": "2026-12-28 00:41"
+    },
+    {
+      "rank": 2,
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "price_btc": 0.0014084498624812323,
+      "timestamp": "2026-12-28 00:41"
+    },
+    {
+      "rank": 3,
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "price_btc": 0.0006438827652756261,
+      "timestamp": "2026-12-28 00:41"
+    },
+    {
+      "rank": 4,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 0.9982629873841573,
+      "timestamp": "2026-12-28 00:41"
+    },
+    {
+      "rank": 5,
+      "name": "SPX6900",
+      "symbol": "SPX",
+      "price_btc": 5.536803793872793e-06,
+      "timestamp": "2026-12-28 00:41"
+    },
+    {
+      "rank": 6,
+      "name": "Lighter",
+      "symbol": "LIT",
+      "price_btc": 5.274655786613162e-05,
+      "timestamp": "2026-12-28 00:41"
+    },
+    {
+      "rank": 7,
+      "name": "POL (ex-MATIC)",
+      "symbol": "POL",
+      "price_btc": 1.1304328236581825e-06,
+      "timestamp": "2026-12-28 00:41"
+    },
+    {
+      "rank": 8,
+      "name": "Canton",
+      "symbol": "CC",
+      "price_btc": 1.7879295906878323e-06,
+      "timestamp": "2026-12-28 00:41"
+    },
+    {
+      "rank": 9,
+      "name": "Pons",
+      "symbol": "PONS",
+      "price_btc": 2.450946282579736e-06,
+      "timestamp": "2026-12-28 00:41"
+    },
+    {
+      "rank": 10,
+      "name": "Le Chonk",
+      "symbol": "CHONK",
+      "price_btc": 6.044886162318444e-07,
+      "timestamp": "2026-12-28 00:41"
+    },
+    {
+      "rank": 11,
+      "name": "Bittensor",
+      "symbol": "TAO",
+      "price_btc": 0.003685512390460975,
+      "timestamp": "2026-12-28 00:41"
+    },
+    {
+      "rank": 12,
+      "name": "Pearl",
+      "symbol": "PEARL",
+      "price_btc": 2.729298498594491e-05,
+      "timestamp": "2026-12-28 00:41"
+    },
+    {
+      "rank": 13,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "price_btc": 0.016051985236785766,
+      "timestamp": "2026-12-28 00:41"
+    },
+    {
+      "rank": 14,
+      "name": "NEAR Protocol",
+      "symbol": "NEAR",
+      "price_btc": 4.447392270389742e-05,
+      "timestamp": "2026-12-28 00:41"
+    },
+    {
+      "rank": 15,
+      "name": "Ondo",
+      "symbol": "ONDO",
+      "price_btc": 3.0793861387284314e-06,
+      "timestamp": "2026-12-28 00:41"
+    }
   ]
 }
