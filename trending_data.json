@@ -1052985,5 +1052985,112 @@
       "price_btc": 1.1239049545499064e-06,
       "timestamp": "2026-12-28 07:48"
     }
+  ],
+  "2026-12-28 18:41": [
+    {
+      "rank": 1,
+      "name": "Magma Finance",
+      "symbol": "MAGMA",
+      "price_btc": 1.838452828113876e-05,
+      "timestamp": "2026-12-28 18:41"
+    },
+    {
+      "rank": 2,
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "price_btc": 0.0007258046041867491,
+      "timestamp": "2026-12-28 18:41"
+    },
+    {
+      "rank": 3,
+      "name": "HOME",
+      "symbol": "HOME",
+      "price_btc": 2.737238413640903e-07,
+      "timestamp": "2026-12-28 18:41"
+    },
+    {
+      "rank": 4,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 0.9981134091752458,
+      "timestamp": "2026-12-28 18:41"
+    },
+    {
+      "rank": 5,
+      "name": "Bittensor",
+      "symbol": "TAO",
+      "price_btc": 0.003595752983571377,
+      "timestamp": "2026-12-28 18:41"
+    },
+    {
+      "rank": 6,
+      "name": "Pump.fun",
+      "symbol": "PUMP",
+      "price_btc": 6.568225291025676e-08,
+      "timestamp": "2026-12-28 18:41"
+    },
+    {
+      "rank": 7,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "price_btc": 0.03172444114222264,
+      "timestamp": "2026-12-28 18:41"
+    },
+    {
+      "rank": 8,
+      "name": "Official Trump",
+      "symbol": "TRUMP",
+      "price_btc": 1.5040012961619869e-05,
+      "timestamp": "2026-12-28 18:41"
+    },
+    {
+      "rank": 9,
+      "name": "Ondo",
+      "symbol": "ONDO",
+      "price_btc": 2.974380859295318e-06,
+      "timestamp": "2026-12-28 18:41"
+    },
+    {
+      "rank": 10,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.0012155344086252724,
+      "timestamp": "2026-12-28 18:41"
+    },
+    {
+      "rank": 11,
+      "name": "Starknet",
+      "symbol": "STRK",
+      "price_btc": 1.1201511084879551e-06,
+      "timestamp": "2026-12-28 18:41"
+    },
+    {
+      "rank": 12,
+      "name": "Artificial Superintelligence Alliance",
+      "symbol": "FET",
+      "price_btc": 1.5209967272016146e-06,
+      "timestamp": "2026-12-28 18:41"
+    },
+    {
+      "rank": 13,
+      "name": "XRP",
+      "symbol": "XRP",
+      "price_btc": 1.5677471520280573e-05,
+      "timestamp": "2026-12-28 18:41"
+    },
+    {
+      "rank": 14,
+      "name": "Chainlink",
+      "symbol": "LINK",
+      "price_btc": 0.00015301938965183468,
+      "timestamp": "2026-12-28 18:41"
+    },
+    {
+      "rank": 15,
+      "name": "peaq",
+      "symbol": "PEAQ",
+      "price_btc": 3.491035347186698e-07,
+      "timestamp": "2026-12-28 18:41"
+    }
   ]
 }
