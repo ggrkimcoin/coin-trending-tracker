@@ -1053092,5 +1053092,112 @@
       "price_btc": 3.491035347186698e-07,
       "timestamp": "2026-12-28 18:41"
     }
+  ],
+  "2026-12-29 02:12": [
+    {
+      "rank": 1,
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "price_btc": 0.0007623912923239761,
+      "timestamp": "2026-12-29 02:12"
+    },
+    {
+      "rank": 2,
+      "name": "Magma Finance",
+      "symbol": "MAGMA",
+      "price_btc": 2.117400391371691e-05,
+      "timestamp": "2026-12-29 02:12"
+    },
+    {
+      "rank": 3,
+      "name": "Pepe",
+      "symbol": "PEPE",
+      "price_btc": 7.652162700678437e-11,
+      "timestamp": "2026-12-29 02:12"
+    },
+    {
+      "rank": 4,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 0.9979649955357689,
+      "timestamp": "2026-12-29 02:12"
+    },
+    {
+      "rank": 5,
+      "name": "Pump.fun",
+      "symbol": "PUMP",
+      "price_btc": 7.233763184125623e-08,
+      "timestamp": "2026-12-29 02:12"
+    },
+    {
+      "rank": 6,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "price_btc": 0.01664112910053545,
+      "timestamp": "2026-12-29 02:12"
+    },
+    {
+      "rank": 7,
+      "name": "Bitway",
+      "symbol": "BTW",
+      "price_btc": 1.3276846410062096e-05,
+      "timestamp": "2026-12-29 02:12"
+    },
+    {
+      "rank": 8,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.001223496151023233,
+      "timestamp": "2026-12-29 02:12"
+    },
+    {
+      "rank": 9,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "price_btc": 0.03207377408185263,
+      "timestamp": "2026-12-29 02:12"
+    },
+    {
+      "rank": 10,
+      "name": "Shiba Inu",
+      "symbol": "SHIB",
+      "price_btc": 6.274931771464128e-11,
+      "timestamp": "2026-12-29 02:12"
+    },
+    {
+      "rank": 11,
+      "name": "Uniswap",
+      "symbol": "UNI",
+      "price_btc": 9.434664101521107e-05,
+      "timestamp": "2026-12-29 02:12"
+    },
+    {
+      "rank": 12,
+      "name": "Linea",
+      "symbol": "LINEA",
+      "price_btc": 3.3253160618977325e-08,
+      "timestamp": "2026-12-29 02:12"
+    },
+    {
+      "rank": 13,
+      "name": "Ondo",
+      "symbol": "ONDO",
+      "price_btc": 3.032143193661927e-06,
+      "timestamp": "2026-12-29 02:12"
+    },
+    {
+      "rank": 14,
+      "name": "Starknet",
+      "symbol": "STRK",
+      "price_btc": 1.1113449906899263e-06,
+      "timestamp": "2026-12-29 02:12"
+    },
+    {
+      "rank": 15,
+      "name": "Ethena",
+      "symbol": "ENA",
+      "price_btc": 2.5552004701561716e-06,
+      "timestamp": "2026-12-29 02:12"
+    }
   ]
 }
