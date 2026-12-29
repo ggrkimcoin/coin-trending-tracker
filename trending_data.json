@@ -1053306,5 +1053306,112 @@
       "price_btc": 4.5710750680807467e-07,
       "timestamp": "2026-12-29 10:31"
     }
+  ],
+  "2026-12-29 18:34": [
+    {
+      "rank": 1,
+      "name": "Magma Finance",
+      "symbol": "MAGMA",
+      "price_btc": 6.380307129912605e-05,
+      "timestamp": "2026-12-29 18:34"
+    },
+    {
+      "rank": 2,
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "price_btc": 0.0013431924891554785,
+      "timestamp": "2026-12-29 18:34"
+    },
+    {
+      "rank": 3,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "price_btc": 0.017704209460526085,
+      "timestamp": "2026-12-29 18:34"
+    },
+    {
+      "rank": 4,
+      "name": "Starknet",
+      "symbol": "STRK",
+      "price_btc": 1.2750867681617438e-06,
+      "timestamp": "2026-12-29 18:34"
+    },
+    {
+      "rank": 5,
+      "name": "SkyAI",
+      "symbol": "SKYAI",
+      "price_btc": 4.829425911799543e-07,
+      "timestamp": "2026-12-29 18:34"
+    },
+    {
+      "rank": 6,
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "price_btc": 0.0007531465205441362,
+      "timestamp": "2026-12-29 18:34"
+    },
+    {
+      "rank": 7,
+      "name": "Pearl",
+      "symbol": "PEARL",
+      "price_btc": 2.9004987973749986e-05,
+      "timestamp": "2026-12-29 18:34"
+    },
+    {
+      "rank": 8,
+      "name": "Bittensor",
+      "symbol": "TAO",
+      "price_btc": 0.003612076844161152,
+      "timestamp": "2026-12-29 18:34"
+    },
+    {
+      "rank": 9,
+      "name": "Algorand",
+      "symbol": "ALGO",
+      "price_btc": 2.3792863429631286e-06,
+      "timestamp": "2026-12-29 18:34"
+    },
+    {
+      "rank": 10,
+      "name": "Pump.fun",
+      "symbol": "PUMP",
+      "price_btc": 7.118966830089833e-08,
+      "timestamp": "2026-12-29 18:34"
+    },
+    {
+      "rank": 11,
+      "name": "Lighter",
+      "symbol": "LIT",
+      "price_btc": 4.810702859448489e-05,
+      "timestamp": "2026-12-29 18:34"
+    },
+    {
+      "rank": 12,
+      "name": "Injective",
+      "symbol": "INJ",
+      "price_btc": 0.00010238672000364307,
+      "timestamp": "2026-12-29 18:34"
+    },
+    {
+      "rank": 13,
+      "name": "Pepe",
+      "symbol": "PEPE",
+      "price_btc": 7.745869803071357e-11,
+      "timestamp": "2026-12-29 18:34"
+    },
+    {
+      "rank": 14,
+      "name": "Kaspa",
+      "symbol": "KAS",
+      "price_btc": 4.5733253700250057e-07,
+      "timestamp": "2026-12-29 18:34"
+    },
+    {
+      "rank": 15,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 0.9984914962952482,
+      "timestamp": "2026-12-29 18:34"
+    }
   ]
 }
