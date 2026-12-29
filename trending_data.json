@@ -1053199,5 +1053199,112 @@
       "price_btc": 2.5552004701561716e-06,
       "timestamp": "2026-12-29 02:12"
     }
+  ],
+  "2026-12-29 10:31": [
+    {
+      "rank": 1,
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "price_btc": 0.0007899505015012533,
+      "timestamp": "2026-12-29 10:31"
+    },
+    {
+      "rank": 2,
+      "name": "Impossible Cloud Network Token",
+      "symbol": "ICNT",
+      "price_btc": 8.167759219180833e-06,
+      "timestamp": "2026-12-29 10:31"
+    },
+    {
+      "rank": 3,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 0.9991165914463604,
+      "timestamp": "2026-12-29 10:31"
+    },
+    {
+      "rank": 4,
+      "name": "Starknet",
+      "symbol": "STRK",
+      "price_btc": 1.119874575001233e-06,
+      "timestamp": "2026-12-29 10:31"
+    },
+    {
+      "rank": 5,
+      "name": "Pump.fun",
+      "symbol": "PUMP",
+      "price_btc": 7.186634098525879e-08,
+      "timestamp": "2026-12-29 10:31"
+    },
+    {
+      "rank": 6,
+      "name": "Clovis Network",
+      "symbol": "CLO",
+      "price_btc": 1.4601860240177095e-06,
+      "timestamp": "2026-12-29 10:31"
+    },
+    {
+      "rank": 7,
+      "name": "Monad",
+      "symbol": "MON",
+      "price_btc": 1.8466968844323654e-07,
+      "timestamp": "2026-12-29 10:31"
+    },
+    {
+      "rank": 8,
+      "name": "Dogecoin",
+      "symbol": "DOGE",
+      "price_btc": 9.637081503289684e-07,
+      "timestamp": "2026-12-29 10:31"
+    },
+    {
+      "rank": 9,
+      "name": "PHALA",
+      "symbol": "PHA",
+      "price_btc": 5.6384649242363e-07,
+      "timestamp": "2026-12-29 10:31"
+    },
+    {
+      "rank": 10,
+      "name": "Zama",
+      "symbol": "ZAMA",
+      "price_btc": 6.159001648047735e-07,
+      "timestamp": "2026-12-29 10:31"
+    },
+    {
+      "rank": 11,
+      "name": "Pearl",
+      "symbol": "PEARL",
+      "price_btc": 2.700670347972006e-05,
+      "timestamp": "2026-12-29 10:31"
+    },
+    {
+      "rank": 12,
+      "name": "Canton",
+      "symbol": "CC",
+      "price_btc": 1.974126952692756e-06,
+      "timestamp": "2026-12-29 10:31"
+    },
+    {
+      "rank": 13,
+      "name": "Frax (prev. FXS)",
+      "symbol": "FRAX",
+      "price_btc": 6.005968108194064e-06,
+      "timestamp": "2026-12-29 10:31"
+    },
+    {
+      "rank": 14,
+      "name": "Pendle",
+      "symbol": "PENDLE",
+      "price_btc": 2.041289811899454e-05,
+      "timestamp": "2026-12-29 10:31"
+    },
+    {
+      "rank": 15,
+      "name": "Kaspa",
+      "symbol": "KAS",
+      "price_btc": 4.5710750680807467e-07,
+      "timestamp": "2026-12-29 10:31"
+    }
   ]
 }
