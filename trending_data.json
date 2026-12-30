@@ -1053734,5 +1053734,112 @@
       "price_btc": 1.1322938565134708e-06,
       "timestamp": "2026-12-30 15:50"
     }
+  ],
+  "2026-12-30 21:51": [
+    {
+      "rank": 1,
+      "name": "Bittensor",
+      "symbol": "TAO",
+      "price_btc": 0.0031251613898606654,
+      "timestamp": "2026-12-30 21:51"
+    },
+    {
+      "rank": 2,
+      "name": "Enjin Coin",
+      "symbol": "ENJ",
+      "price_btc": 5.206313075951855e-07,
+      "timestamp": "2026-12-30 21:51"
+    },
+    {
+      "rank": 3,
+      "name": "NEAR Protocol",
+      "symbol": "NEAR",
+      "price_btc": 5.136430672062809e-05,
+      "timestamp": "2026-12-30 21:51"
+    },
+    {
+      "rank": 4,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "price_btc": 0.01964292073272847,
+      "timestamp": "2026-12-30 21:51"
+    },
+    {
+      "rank": 5,
+      "name": "Magma Finance",
+      "symbol": "MAGMA",
+      "price_btc": 7.066647951955219e-05,
+      "timestamp": "2026-12-30 21:51"
+    },
+    {
+      "rank": 6,
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "price_btc": 0.0007296247706832563,
+      "timestamp": "2026-12-30 21:51"
+    },
+    {
+      "rank": 7,
+      "name": "Canton",
+      "symbol": "CC",
+      "price_btc": 1.9597700134044703e-06,
+      "timestamp": "2026-12-30 21:51"
+    },
+    {
+      "rank": 8,
+      "name": "Arbitrum",
+      "symbol": "ARB",
+      "price_btc": 1.9459717052836064e-06,
+      "timestamp": "2026-12-30 21:51"
+    },
+    {
+      "rank": 9,
+      "name": "RedStone",
+      "symbol": "RED",
+      "price_btc": 2.400171891488838e-06,
+      "timestamp": "2026-12-30 21:51"
+    },
+    {
+      "rank": 10,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.0012113454945564923,
+      "timestamp": "2026-12-30 21:51"
+    },
+    {
+      "rank": 11,
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "price_btc": 0.0013384141461382233,
+      "timestamp": "2026-12-30 21:51"
+    },
+    {
+      "rank": 12,
+      "name": "QANplatform",
+      "symbol": "QANX",
+      "price_btc": 3.860128507685358e-07,
+      "timestamp": "2026-12-30 21:51"
+    },
+    {
+      "rank": 13,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "price_btc": 0.03209408351963041,
+      "timestamp": "2026-12-30 21:51"
+    },
+    {
+      "rank": 14,
+      "name": "Ondo",
+      "symbol": "ONDO",
+      "price_btc": 2.968146225080755e-06,
+      "timestamp": "2026-12-30 21:51"
+    },
+    {
+      "rank": 15,
+      "name": "Hedera",
+      "symbol": "HBAR",
+      "price_btc": 9.041555402364338e-07,
+      "timestamp": "2026-12-30 21:51"
+    }
   ]
 }
