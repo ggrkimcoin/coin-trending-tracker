@@ -1053413,5 +1053413,112 @@
       "price_btc": 0.9984914962952482,
       "timestamp": "2026-12-29 18:34"
     }
+  ],
+  "2026-12-30 00:11": [
+    {
+      "rank": 1,
+      "name": "Magma Finance",
+      "symbol": "MAGMA",
+      "price_btc": 7.659350121184865e-05,
+      "timestamp": "2026-12-30 00:11"
+    },
+    {
+      "rank": 2,
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "price_btc": 0.0007435088276700187,
+      "timestamp": "2026-12-30 00:11"
+    },
+    {
+      "rank": 3,
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "price_btc": 0.0013499628630198217,
+      "timestamp": "2026-12-30 00:11"
+    },
+    {
+      "rank": 4,
+      "name": "Starknet",
+      "symbol": "STRK",
+      "price_btc": 1.2284258416068917e-06,
+      "timestamp": "2026-12-30 00:11"
+    },
+    {
+      "rank": 5,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 1.0006018924904188,
+      "timestamp": "2026-12-30 00:11"
+    },
+    {
+      "rank": 6,
+      "name": "NEAR Protocol",
+      "symbol": "NEAR",
+      "price_btc": 4.7562393394749735e-05,
+      "timestamp": "2026-12-30 00:11"
+    },
+    {
+      "rank": 7,
+      "name": "Pump.fun",
+      "symbol": "PUMP",
+      "price_btc": 7.114372924645702e-08,
+      "timestamp": "2026-12-30 00:11"
+    },
+    {
+      "rank": 8,
+      "name": "Bittensor",
+      "symbol": "TAO",
+      "price_btc": 0.0036895123265854334,
+      "timestamp": "2026-12-30 00:11"
+    },
+    {
+      "rank": 9,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.0012348541487180854,
+      "timestamp": "2026-12-30 00:11"
+    },
+    {
+      "rank": 10,
+      "name": "Tezos",
+      "symbol": "XTZ",
+      "price_btc": 3.6787451100725996e-06,
+      "timestamp": "2026-12-30 00:11"
+    },
+    {
+      "rank": 11,
+      "name": "Lighter",
+      "symbol": "LIT",
+      "price_btc": 4.56707084056038e-05,
+      "timestamp": "2026-12-30 00:11"
+    },
+    {
+      "rank": 12,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "price_btc": 0.018049344091985973,
+      "timestamp": "2026-12-30 00:11"
+    },
+    {
+      "rank": 13,
+      "name": "Monero",
+      "symbol": "XMR",
+      "price_btc": 0.008241124968615156,
+      "timestamp": "2026-12-30 00:11"
+    },
+    {
+      "rank": 14,
+      "name": "Artificial Superintelligence Alliance",
+      "symbol": "FET",
+      "price_btc": 1.5099348981651063e-06,
+      "timestamp": "2026-12-30 00:11"
+    },
+    {
+      "rank": 15,
+      "name": "AntSeed",
+      "symbol": "ANTS",
+      "price_btc": 9.803149342388188e-06,
+      "timestamp": "2026-12-30 00:11"
+    }
   ]
 }
