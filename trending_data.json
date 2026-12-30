@@ -1053520,5 +1053520,112 @@
       "price_btc": 9.803149342388188e-06,
       "timestamp": "2026-12-30 00:11"
     }
+  ],
+  "2026-12-30 07:40": [
+    {
+      "rank": 1,
+      "name": "Bittensor",
+      "symbol": "TAO",
+      "price_btc": 0.0033897104073280634,
+      "timestamp": "2026-12-30 07:40"
+    },
+    {
+      "rank": 2,
+      "name": "Magma Finance",
+      "symbol": "MAGMA",
+      "price_btc": 8.926358528953036e-05,
+      "timestamp": "2026-12-30 07:40"
+    },
+    {
+      "rank": 3,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "price_btc": 0.019265346503392018,
+      "timestamp": "2026-12-30 07:40"
+    },
+    {
+      "rank": 4,
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "price_btc": 0.0007450645012167161,
+      "timestamp": "2026-12-30 07:40"
+    },
+    {
+      "rank": 5,
+      "name": "Banana Gun",
+      "symbol": "BANANA",
+      "price_btc": 0.00012046240844055579,
+      "timestamp": "2026-12-30 07:40"
+    },
+    {
+      "rank": 6,
+      "name": "SkyAI",
+      "symbol": "SKYAI",
+      "price_btc": 3.4214424537862586e-07,
+      "timestamp": "2026-12-30 07:40"
+    },
+    {
+      "rank": 7,
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "price_btc": 0.0013392588134021818,
+      "timestamp": "2026-12-30 07:40"
+    },
+    {
+      "rank": 8,
+      "name": "Pump.fun",
+      "symbol": "PUMP",
+      "price_btc": 7.116209576862697e-08,
+      "timestamp": "2026-12-30 07:40"
+    },
+    {
+      "rank": 9,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.0012333833586123315,
+      "timestamp": "2026-12-30 07:40"
+    },
+    {
+      "rank": 10,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "price_btc": 0.03228356428958912,
+      "timestamp": "2026-12-30 07:40"
+    },
+    {
+      "rank": 11,
+      "name": "Ondo",
+      "symbol": "ONDO",
+      "price_btc": 2.9596048792116655e-06,
+      "timestamp": "2026-12-30 07:40"
+    },
+    {
+      "rank": 12,
+      "name": "HOME",
+      "symbol": "HOME",
+      "price_btc": 3.2617791154547325e-07,
+      "timestamp": "2026-12-30 07:40"
+    },
+    {
+      "rank": 13,
+      "name": "Gram (prev. Toncoin)",
+      "symbol": "GRAM",
+      "price_btc": 1.3987405257738014e-05,
+      "timestamp": "2026-12-30 07:40"
+    },
+    {
+      "rank": 14,
+      "name": "GenLayer",
+      "symbol": "GEN",
+      "price_btc": 7.590800414112082e-07,
+      "timestamp": "2026-12-30 07:40"
+    },
+    {
+      "rank": 15,
+      "name": "Bitway",
+      "symbol": "BTW",
+      "price_btc": 8.716277299655004e-06,
+      "timestamp": "2026-12-30 07:40"
+    }
   ]
 }
