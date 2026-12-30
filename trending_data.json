@@ -1053627,5 +1053627,112 @@
       "price_btc": 8.716277299655004e-06,
       "timestamp": "2026-12-30 07:40"
     }
+  ],
+  "2026-12-30 15:50": [
+    {
+      "rank": 1,
+      "name": "Bittensor",
+      "symbol": "TAO",
+      "price_btc": 0.0031949595139427185,
+      "timestamp": "2026-12-30 15:50"
+    },
+    {
+      "rank": 2,
+      "name": "Magma Finance",
+      "symbol": "MAGMA",
+      "price_btc": 9.39611863881729e-05,
+      "timestamp": "2026-12-30 15:50"
+    },
+    {
+      "rank": 3,
+      "name": "Starknet",
+      "symbol": "STRK",
+      "price_btc": 1.4646516861468226e-06,
+      "timestamp": "2026-12-30 15:50"
+    },
+    {
+      "rank": 4,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "price_btc": 0.019250688304041627,
+      "timestamp": "2026-12-30 15:50"
+    },
+    {
+      "rank": 5,
+      "name": "NEAR Protocol",
+      "symbol": "NEAR",
+      "price_btc": 4.977422084536459e-05,
+      "timestamp": "2026-12-30 15:50"
+    },
+    {
+      "rank": 6,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 0.998784921916197,
+      "timestamp": "2026-12-30 15:50"
+    },
+    {
+      "rank": 7,
+      "name": "RedStone",
+      "symbol": "RED",
+      "price_btc": 2.518150817035953e-06,
+      "timestamp": "2026-12-30 15:50"
+    },
+    {
+      "rank": 8,
+      "name": "Algorand",
+      "symbol": "ALGO",
+      "price_btc": 2.4245442379462685e-06,
+      "timestamp": "2026-12-30 15:50"
+    },
+    {
+      "rank": 9,
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "price_btc": 0.0007319294072606334,
+      "timestamp": "2026-12-30 15:50"
+    },
+    {
+      "rank": 10,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.0012260843406218425,
+      "timestamp": "2026-12-30 15:50"
+    },
+    {
+      "rank": 11,
+      "name": "Ondo",
+      "symbol": "ONDO",
+      "price_btc": 2.9737753188883426e-06,
+      "timestamp": "2026-12-30 15:50"
+    },
+    {
+      "rank": 12,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "price_btc": 0.032227909630006324,
+      "timestamp": "2026-12-30 15:50"
+    },
+    {
+      "rank": 13,
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "price_btc": 0.0013298744816497238,
+      "timestamp": "2026-12-30 15:50"
+    },
+    {
+      "rank": 14,
+      "name": "Sui",
+      "symbol": "SUI",
+      "price_btc": 1.1347252959019005e-05,
+      "timestamp": "2026-12-30 15:50"
+    },
+    {
+      "rank": 15,
+      "name": "Pi Network",
+      "symbol": "PI",
+      "price_btc": 1.1322938565134708e-06,
+      "timestamp": "2026-12-30 15:50"
+    }
   ]
 }
