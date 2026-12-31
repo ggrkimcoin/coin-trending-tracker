@@ -1054055,5 +1054055,112 @@
       "price_btc": 2.3261781246275194e-06,
       "timestamp": "2026-12-31 10:18"
     }
+  ],
+  "2026-12-31 18:28": [
+    {
+      "rank": 1,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "price_btc": 0.020685006303788975,
+      "timestamp": "2026-12-31 18:28"
+    },
+    {
+      "rank": 2,
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "price_btc": 0.0007008582873663051,
+      "timestamp": "2026-12-31 18:28"
+    },
+    {
+      "rank": 3,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 1.0001574735681058,
+      "timestamp": "2026-12-31 18:28"
+    },
+    {
+      "rank": 4,
+      "name": "Magma Finance",
+      "symbol": "MAGMA",
+      "price_btc": 5.312404327382195e-05,
+      "timestamp": "2026-12-31 18:28"
+    },
+    {
+      "rank": 5,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "price_btc": 0.032203530013076624,
+      "timestamp": "2026-12-31 18:28"
+    },
+    {
+      "rank": 6,
+      "name": "Bittensor",
+      "symbol": "TAO",
+      "price_btc": 0.0031869039056504926,
+      "timestamp": "2026-12-31 18:28"
+    },
+    {
+      "rank": 7,
+      "name": "Starknet",
+      "symbol": "STRK",
+      "price_btc": 1.5245112420500803e-06,
+      "timestamp": "2026-12-31 18:28"
+    },
+    {
+      "rank": 8,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.0012079437535106865,
+      "timestamp": "2026-12-31 18:28"
+    },
+    {
+      "rank": 9,
+      "name": "NEAR Protocol",
+      "symbol": "NEAR",
+      "price_btc": 5.134759285017209e-05,
+      "timestamp": "2026-12-31 18:28"
+    },
+    {
+      "rank": 10,
+      "name": "Uniswap",
+      "symbol": "UNI",
+      "price_btc": 9.705377330931588e-05,
+      "timestamp": "2026-12-31 18:28"
+    },
+    {
+      "rank": 11,
+      "name": "Litecoin",
+      "symbol": "LTC",
+      "price_btc": 0.0008116803913093952,
+      "timestamp": "2026-12-31 18:28"
+    },
+    {
+      "rank": 12,
+      "name": "Aave",
+      "symbol": "AAVE",
+      "price_btc": 0.0018880378254358657,
+      "timestamp": "2026-12-31 18:28"
+    },
+    {
+      "rank": 13,
+      "name": "Algorand",
+      "symbol": "ALGO",
+      "price_btc": 2.239097944823394e-06,
+      "timestamp": "2026-12-31 18:28"
+    },
+    {
+      "rank": 14,
+      "name": "Grass",
+      "symbol": "GRASS",
+      "price_btc": 6.784929790745453e-06,
+      "timestamp": "2026-12-31 18:28"
+    },
+    {
+      "rank": 15,
+      "name": "Stellar",
+      "symbol": "XLM",
+      "price_btc": 2.167361463678794e-06,
+      "timestamp": "2026-12-31 18:28"
+    }
   ]
 }
