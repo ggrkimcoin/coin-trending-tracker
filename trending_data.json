@@ -1053948,5 +1053948,112 @@
       "price_btc": 1.951669406142016e-06,
       "timestamp": "2026-12-31 02:14"
     }
+  ],
+  "2026-12-31 10:18": [
+    {
+      "rank": 1,
+      "name": "NEAR Protocol",
+      "symbol": "NEAR",
+      "price_btc": 5.187994326123139e-05,
+      "timestamp": "2026-12-31 10:18"
+    },
+    {
+      "rank": 2,
+      "name": "Starknet",
+      "symbol": "STRK",
+      "price_btc": 1.5512438771734485e-06,
+      "timestamp": "2026-12-31 10:18"
+    },
+    {
+      "rank": 3,
+      "name": "Magma Finance",
+      "symbol": "MAGMA",
+      "price_btc": 9.59283460872869e-05,
+      "timestamp": "2026-12-31 10:18"
+    },
+    {
+      "rank": 4,
+      "name": "Bittensor",
+      "symbol": "TAO",
+      "price_btc": 0.003053551686888008,
+      "timestamp": "2026-12-31 10:18"
+    },
+    {
+      "rank": 5,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "price_btc": 0.020641810701434702,
+      "timestamp": "2026-12-31 10:18"
+    },
+    {
+      "rank": 6,
+      "name": "Lighter",
+      "symbol": "LIT",
+      "price_btc": 4.942314805348513e-05,
+      "timestamp": "2026-12-31 10:18"
+    },
+    {
+      "rank": 7,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 1.0009185078682492,
+      "timestamp": "2026-12-31 10:18"
+    },
+    {
+      "rank": 8,
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "price_btc": 0.0007194456227111932,
+      "timestamp": "2026-12-31 10:18"
+    },
+    {
+      "rank": 9,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "price_btc": 0.03212158874107906,
+      "timestamp": "2026-12-31 10:18"
+    },
+    {
+      "rank": 10,
+      "name": "Chainlink",
+      "symbol": "LINK",
+      "price_btc": 0.00015119318710987318,
+      "timestamp": "2026-12-31 10:18"
+    },
+    {
+      "rank": 11,
+      "name": "Orbio.so",
+      "symbol": "ORBIO",
+      "price_btc": 3.4261254748774994e-07,
+      "timestamp": "2026-12-31 10:18"
+    },
+    {
+      "rank": 12,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.0011928026775459724,
+      "timestamp": "2026-12-31 10:18"
+    },
+    {
+      "rank": 13,
+      "name": "Pump.fun",
+      "symbol": "PUMP",
+      "price_btc": 7.057226434117906e-08,
+      "timestamp": "2026-12-31 10:18"
+    },
+    {
+      "rank": 14,
+      "name": "Ondo",
+      "symbol": "ONDO",
+      "price_btc": 2.8273963300430986e-06,
+      "timestamp": "2026-12-31 10:18"
+    },
+    {
+      "rank": 15,
+      "name": "Pons",
+      "symbol": "PONS",
+      "price_btc": 2.3261781246275194e-06,
+      "timestamp": "2026-12-31 10:18"
+    }
   ]
 }
