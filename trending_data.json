@@ -1053841,5 +1053841,112 @@
       "price_btc": 9.041555402364338e-07,
       "timestamp": "2026-12-30 21:51"
     }
+  ],
+  "2026-12-31 02:14": [
+    {
+      "rank": 1,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 0.9966225881359054,
+      "timestamp": "2026-12-31 02:14"
+    },
+    {
+      "rank": 2,
+      "name": "Starknet",
+      "symbol": "STRK",
+      "price_btc": 1.4966162900335802e-06,
+      "timestamp": "2026-12-31 02:14"
+    },
+    {
+      "rank": 3,
+      "name": "Bittensor",
+      "symbol": "TAO",
+      "price_btc": 0.0030758411332935023,
+      "timestamp": "2026-12-31 02:14"
+    },
+    {
+      "rank": 4,
+      "name": "Magma Finance",
+      "symbol": "MAGMA",
+      "price_btc": 7.848035618663037e-05,
+      "timestamp": "2026-12-31 02:14"
+    },
+    {
+      "rank": 5,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "price_btc": 0.01939310404126344,
+      "timestamp": "2026-12-31 02:14"
+    },
+    {
+      "rank": 6,
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "price_btc": 0.000725889496483737,
+      "timestamp": "2026-12-31 02:14"
+    },
+    {
+      "rank": 7,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "price_btc": 0.03220335675970747,
+      "timestamp": "2026-12-31 02:14"
+    },
+    {
+      "rank": 8,
+      "name": "Lighter",
+      "symbol": "LIT",
+      "price_btc": 4.895655780975804e-05,
+      "timestamp": "2026-12-31 02:14"
+    },
+    {
+      "rank": 9,
+      "name": "Succinct",
+      "symbol": "PROVE",
+      "price_btc": 2.7736249703433526e-06,
+      "timestamp": "2026-12-31 02:14"
+    },
+    {
+      "rank": 10,
+      "name": "Pump.fun",
+      "symbol": "PUMP",
+      "price_btc": 7.163385966430884e-08,
+      "timestamp": "2026-12-31 02:14"
+    },
+    {
+      "rank": 11,
+      "name": "Algorand",
+      "symbol": "ALGO",
+      "price_btc": 2.365942012554617e-06,
+      "timestamp": "2026-12-31 02:14"
+    },
+    {
+      "rank": 12,
+      "name": "Pepe",
+      "symbol": "PEPE",
+      "price_btc": 7.881889251501892e-11,
+      "timestamp": "2026-12-31 02:14"
+    },
+    {
+      "rank": 13,
+      "name": "Hedera",
+      "symbol": "HBAR",
+      "price_btc": 9.061516386885893e-07,
+      "timestamp": "2026-12-31 02:14"
+    },
+    {
+      "rank": 14,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.0011974210722517987,
+      "timestamp": "2026-12-31 02:14"
+    },
+    {
+      "rank": 15,
+      "name": "Canton",
+      "symbol": "CC",
+      "price_btc": 1.951669406142016e-06,
+      "timestamp": "2026-12-31 02:14"
+    }
   ]
 }
