@@ -1054269,5 +1054269,112 @@
       "price_btc": 0.00015005175228101705,
       "timestamp": "2027-01-01 00:02"
     }
+  ],
+  "2027-01-01 07:55": [
+    {
+      "rank": 1,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 0.9993655933476844,
+      "timestamp": "2027-01-01 07:55"
+    },
+    {
+      "rank": 2,
+      "name": "Starknet",
+      "symbol": "STRK",
+      "price_btc": 1.5855231761892686e-06,
+      "timestamp": "2027-01-01 07:55"
+    },
+    {
+      "rank": 3,
+      "name": "Magma Finance",
+      "symbol": "MAGMA",
+      "price_btc": 5.6330227907357264e-05,
+      "timestamp": "2027-01-01 07:55"
+    },
+    {
+      "rank": 4,
+      "name": "Bittensor",
+      "symbol": "TAO",
+      "price_btc": 0.0031344147751473615,
+      "timestamp": "2027-01-01 07:55"
+    },
+    {
+      "rank": 5,
+      "name": "NEAR Protocol",
+      "symbol": "NEAR",
+      "price_btc": 5.1796868412261647e-05,
+      "timestamp": "2027-01-01 07:55"
+    },
+    {
+      "rank": 6,
+      "name": "SkyAI",
+      "symbol": "SKYAI",
+      "price_btc": 3.131427428126985e-07,
+      "timestamp": "2027-01-01 07:55"
+    },
+    {
+      "rank": 7,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "price_btc": 0.02062084230296086,
+      "timestamp": "2027-01-01 07:55"
+    },
+    {
+      "rank": 8,
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "price_btc": 0.0007157048069065667,
+      "timestamp": "2027-01-01 07:55"
+    },
+    {
+      "rank": 9,
+      "name": "Zama",
+      "symbol": "ZAMA",
+      "price_btc": 7.777155303772257e-07,
+      "timestamp": "2027-01-01 07:55"
+    },
+    {
+      "rank": 10,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.0012174015048697282,
+      "timestamp": "2027-01-01 07:55"
+    },
+    {
+      "rank": 11,
+      "name": "Sui",
+      "symbol": "SUI",
+      "price_btc": 1.1172071288328448e-05,
+      "timestamp": "2027-01-01 07:55"
+    },
+    {
+      "rank": 12,
+      "name": "Flare",
+      "symbol": "FLR",
+      "price_btc": 7.40470388627068e-08,
+      "timestamp": "2027-01-01 07:55"
+    },
+    {
+      "rank": 13,
+      "name": "Turbo",
+      "symbol": "TURBO",
+      "price_btc": 1.1045789779793135e-08,
+      "timestamp": "2027-01-01 07:55"
+    },
+    {
+      "rank": 14,
+      "name": "peaq",
+      "symbol": "PEAQ",
+      "price_btc": 3.6904709751488146e-07,
+      "timestamp": "2027-01-01 07:55"
+    },
+    {
+      "rank": 15,
+      "name": "LayerZero",
+      "symbol": "ZRO",
+      "price_btc": 1.1503655551313115e-05,
+      "timestamp": "2027-01-01 07:55"
+    }
   ]
 }
