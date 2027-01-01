@@ -1054483,5 +1054483,112 @@
       "price_btc": 0.0014782941897711968,
       "timestamp": "2027-01-01 16:26"
     }
+  ],
+  "2027-01-01 22:34": [
+    {
+      "rank": 1,
+      "name": "Magma Finance",
+      "symbol": "MAGMA",
+      "price_btc": 7.174239082151002e-05,
+      "timestamp": "2027-01-01 22:34"
+    },
+    {
+      "rank": 2,
+      "name": "Official Trump",
+      "symbol": "TRUMP",
+      "price_btc": 1.4977261838198322e-05,
+      "timestamp": "2027-01-01 22:34"
+    },
+    {
+      "rank": 3,
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "price_btc": 0.0007802368825668395,
+      "timestamp": "2027-01-01 22:34"
+    },
+    {
+      "rank": 4,
+      "name": "NEAR Protocol",
+      "symbol": "NEAR",
+      "price_btc": 5.4327624184026545e-05,
+      "timestamp": "2027-01-01 22:34"
+    },
+    {
+      "rank": 5,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 1.0018865730993065,
+      "timestamp": "2027-01-01 22:34"
+    },
+    {
+      "rank": 6,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.0012444112521218238,
+      "timestamp": "2027-01-01 22:34"
+    },
+    {
+      "rank": 7,
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "price_btc": 0.001492954100773711,
+      "timestamp": "2027-01-01 22:34"
+    },
+    {
+      "rank": 8,
+      "name": "Starknet",
+      "symbol": "STRK",
+      "price_btc": 1.5876933325728867e-06,
+      "timestamp": "2027-01-01 22:34"
+    },
+    {
+      "rank": 9,
+      "name": "Bittensor",
+      "symbol": "TAO",
+      "price_btc": 0.003059529954436814,
+      "timestamp": "2027-01-01 22:34"
+    },
+    {
+      "rank": 10,
+      "name": "Quant",
+      "symbol": "QNT",
+      "price_btc": 0.0025641276764649655,
+      "timestamp": "2027-01-01 22:34"
+    },
+    {
+      "rank": 11,
+      "name": "Wiki Cat",
+      "symbol": "WKC",
+      "price_btc": 1.7276570842547605e-12,
+      "timestamp": "2027-01-01 22:34"
+    },
+    {
+      "rank": 12,
+      "name": "Kaspa",
+      "symbol": "KAS",
+      "price_btc": 4.410541048279427e-07,
+      "timestamp": "2027-01-01 22:34"
+    },
+    {
+      "rank": 13,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "price_btc": 0.020930738013437238,
+      "timestamp": "2027-01-01 22:34"
+    },
+    {
+      "rank": 14,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "price_btc": 0.0329536387129526,
+      "timestamp": "2027-01-01 22:34"
+    },
+    {
+      "rank": 15,
+      "name": "Pearl",
+      "symbol": "PEARL",
+      "price_btc": 2.9356236326398363e-05,
+      "timestamp": "2027-01-01 22:34"
+    }
   ]
 }
