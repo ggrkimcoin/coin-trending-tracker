@@ -1054162,5 +1054162,112 @@
       "price_btc": 2.167361463678794e-06,
       "timestamp": "2026-12-31 18:28"
     }
+  ],
+  "2027-01-01 00:02": [
+    {
+      "rank": 1,
+      "name": "Official Trump",
+      "symbol": "TRUMP",
+      "price_btc": 1.48914374726287e-05,
+      "timestamp": "2027-01-01 00:02"
+    },
+    {
+      "rank": 2,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "price_btc": 0.020481167757425263,
+      "timestamp": "2027-01-01 00:02"
+    },
+    {
+      "rank": 3,
+      "name": "Magma Finance",
+      "symbol": "MAGMA",
+      "price_btc": 5.9354679992456916e-05,
+      "timestamp": "2027-01-01 00:02"
+    },
+    {
+      "rank": 4,
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "price_btc": 0.0007037598847219018,
+      "timestamp": "2027-01-01 00:02"
+    },
+    {
+      "rank": 5,
+      "name": "Pump.fun",
+      "symbol": "PUMP",
+      "price_btc": 7.445944528168853e-08,
+      "timestamp": "2027-01-01 00:02"
+    },
+    {
+      "rank": 6,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 1.0009407246121627,
+      "timestamp": "2027-01-01 00:02"
+    },
+    {
+      "rank": 7,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.0012119289853715109,
+      "timestamp": "2027-01-01 00:02"
+    },
+    {
+      "rank": 8,
+      "name": "Bittensor",
+      "symbol": "TAO",
+      "price_btc": 0.0031669039201939887,
+      "timestamp": "2027-01-01 00:02"
+    },
+    {
+      "rank": 9,
+      "name": "Sui",
+      "symbol": "SUI",
+      "price_btc": 1.1116210917213114e-05,
+      "timestamp": "2027-01-01 00:02"
+    },
+    {
+      "rank": 10,
+      "name": "Canton",
+      "symbol": "CC",
+      "price_btc": 2.195549890528457e-06,
+      "timestamp": "2027-01-01 00:02"
+    },
+    {
+      "rank": 11,
+      "name": "Arbitrum",
+      "symbol": "ARB",
+      "price_btc": 1.918328776187182e-06,
+      "timestamp": "2027-01-01 00:02"
+    },
+    {
+      "rank": 12,
+      "name": "Polkadot",
+      "symbol": "DOT",
+      "price_btc": 1.0573503472892893e-05,
+      "timestamp": "2027-01-01 00:02"
+    },
+    {
+      "rank": 13,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "price_btc": 0.03239781299280068,
+      "timestamp": "2027-01-01 00:02"
+    },
+    {
+      "rank": 14,
+      "name": "Ethena",
+      "symbol": "ENA",
+      "price_btc": 2.4783428579970526e-06,
+      "timestamp": "2027-01-01 00:02"
+    },
+    {
+      "rank": 15,
+      "name": "Chainlink",
+      "symbol": "LINK",
+      "price_btc": 0.00015005175228101705,
+      "timestamp": "2027-01-01 00:02"
+    }
   ]
 }
