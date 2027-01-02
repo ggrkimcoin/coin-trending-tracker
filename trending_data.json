@@ -1054590,5 +1054590,112 @@
       "price_btc": 2.9356236326398363e-05,
       "timestamp": "2027-01-01 22:34"
     }
+  ],
+  "2027-01-02 03:08": [
+    {
+      "rank": 1,
+      "name": "Starknet",
+      "symbol": "STRK",
+      "price_btc": 1.508434258631171e-06,
+      "timestamp": "2027-01-02 03:08"
+    },
+    {
+      "rank": 2,
+      "name": "Magma Finance",
+      "symbol": "MAGMA",
+      "price_btc": 7.44643807309275e-05,
+      "timestamp": "2027-01-02 03:08"
+    },
+    {
+      "rank": 3,
+      "name": "Pi Network",
+      "symbol": "PI",
+      "price_btc": 1.234109002939555e-06,
+      "timestamp": "2027-01-02 03:08"
+    },
+    {
+      "rank": 4,
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "price_btc": 0.0007643107613266302,
+      "timestamp": "2027-01-02 03:08"
+    },
+    {
+      "rank": 5,
+      "name": "NEAR Protocol",
+      "symbol": "NEAR",
+      "price_btc": 5.350066194681796e-05,
+      "timestamp": "2027-01-02 03:08"
+    },
+    {
+      "rank": 6,
+      "name": "Pump.fun",
+      "symbol": "PUMP",
+      "price_btc": 7.439452640862624e-08,
+      "timestamp": "2027-01-02 03:08"
+    },
+    {
+      "rank": 7,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_btc": 0.9969573944288579,
+      "timestamp": "2027-01-02 03:08"
+    },
+    {
+      "rank": 8,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "price_btc": 0.020050815790482193,
+      "timestamp": "2027-01-02 03:08"
+    },
+    {
+      "rank": 9,
+      "name": "Pearl",
+      "symbol": "PEARL",
+      "price_btc": 2.8706390466205717e-05,
+      "timestamp": "2027-01-02 03:08"
+    },
+    {
+      "rank": 10,
+      "name": "Fartcoin",
+      "symbol": "FARTCOIN",
+      "price_btc": 1.4008859551583005e-06,
+      "timestamp": "2027-01-02 03:08"
+    },
+    {
+      "rank": 11,
+      "name": "Render",
+      "symbol": "RENDER",
+      "price_btc": 2.0100661246992807e-05,
+      "timestamp": "2027-01-02 03:08"
+    },
+    {
+      "rank": 12,
+      "name": "Sui",
+      "symbol": "SUI",
+      "price_btc": 1.1157619370872595e-05,
+      "timestamp": "2027-01-02 03:08"
+    },
+    {
+      "rank": 13,
+      "name": "Bittensor",
+      "symbol": "TAO",
+      "price_btc": 0.003111682429553683,
+      "timestamp": "2027-01-02 03:08"
+    },
+    {
+      "rank": 14,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_btc": 0.0012235616624531886,
+      "timestamp": "2027-01-02 03:08"
+    },
+    {
+      "rank": 15,
+      "name": "Grass",
+      "symbol": "GRASS",
+      "price_btc": 7.231369349633829e-06,
+      "timestamp": "2027-01-02 03:08"
+    }
   ]
 }
